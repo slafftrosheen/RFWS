@@ -7,7 +7,7 @@ import json, os, sys, time
 from playwright.sync_api import sync_playwright
 
 BASE = os.environ.get('RF_BASE', 'http://127.0.0.1:8080')
-AXE = open('/tmp/axe.min.js').read()
+AXE = open(os.environ.get('RF_AXE','/tmp/axe.min.js'), encoding='utf8').read()
 LANGS = ['', 'lv/', 'ru/', 'nl/', 'de/', 'sv/']
 ok = fail = 0
 def check(name, cond, info=''):
@@ -62,7 +62,30 @@ with sync_playwright() as p:
     check('pause stops lab', not e2['running'] and e1['sum'] == e2['sum'], (e1, e2))
     check('pause pressed', pg.locator('.mo-hero').get_attribute('aria-pressed') == 'true')
     pg.locator('.mo-hero').click(); pg.locator('#lab').scroll_into_view_if_needed(); time.sleep(.5); check('resume', pg.evaluate(S)['running'])
-    check('board lit after scroll', pg.evaluate("() => { document.querySelector('#node').scrollIntoView(); return new Promise(r => setTimeout(() => r(document.querySelector('[data-lg-board]').classList.contains('lit')), 900)); }"))
+    for view in ('boards','exploded','pair'):
+        pg.locator('[data-lg-view="'+view+'"]').click()
+        photo = pg.locator('[data-lg-image="'+view+'"]')
+        photo.evaluate('im=>Promise.all((im.matches("img") ? [im] : Array.from(im.querySelectorAll("img"))).map(i=>i.decode()))')
+        check('hardware ' + view, photo.is_visible() and pg.locator('[data-lg-image]:visible').count()==1)
+    remote = pg.locator('.lg-pair img').last
+    def pose(): return remote.evaluate('e=>getComputedStyle(e).transform')
+    before = pose()
+    remote.hover(position={'x':90,'y':100})
+    pg.wait_for_timeout(360)
+    check('product depth on pointer', pose() != before)
+    pg.locator('.mo-hero').click()
+    pg.wait_for_timeout(80)
+    frozen = pose()
+    pg.mouse.move(10,10)
+    pg.wait_for_timeout(220)
+    check('pause freezes products', frozen == pose())
+    pg.locator('.mo-hero').click()
+    pg.locator('[name=lg_model]').select_option('compact')
+    pg.locator('[data-lg-qty="1000"]').click()
+    pg.locator('.lg-request [type=submit]').click()
+    pg.wait_for_url('**/contact/**')
+    check('volume handoff', 'Compact Rev E × 1000' in pg.locator('[name=message]').input_value() and pg.locator('[data-profile]').input_value()=='research')
+    pg.go_back()
     check('flow powered', pg.evaluate("() => { document.querySelector('#system').scrollIntoView(); return new Promise(r => setTimeout(() => r(document.querySelector('[data-lg-flow]').classList.contains('in')), 900)); }"))
     errs = []
     pg.close()
@@ -71,13 +94,14 @@ with sync_playwright() as p:
     ctx = br.new_context(viewport={'width': 1440, 'height': 900}, reduced_motion='reduce'); pg = ctx.new_page(); errs = []
     pg.on('pageerror', lambda e: errs.append(str(e)))
     pg.goto(f'{BASE}/lumigrid/', wait_until='networkidle'); time.sleep(1)
+    check('RM flat product layers', pg.locator('.lg-pair img').last.evaluate('e=>getComputedStyle(e).transform')=='none')
     h = pg.evaluate(HERO); check('RM hero still + lit', h.get('lit', 0) > 150, h)
     pg.locator('#lab').scroll_into_view_if_needed(); time.sleep(.6)
     r1 = pg.evaluate(S); time.sleep(.5); r2 = pg.evaluate(S)
     check('RM lab still', not r1['running'] and r1['sum'] == r2['sum'] and r1['lit'] > 100, (r1, r2))
     pg.locator('[data-fx="scanner"]').click(); time.sleep(.3); r3 = pg.evaluate(S)
     check('RM lab redraws on choice', r3['fx'] == 'scanner' and r3['sum'] != r2['sum'] and r3['lit'] > 20, r3)
-    check('RM board lit', pg.locator('[data-lg-board].lit').count() == 1)
+    check('RM hardware visible', pg.locator('#node img').is_visible())
     check('RM no errors', not errs, errs)
     ctx.close()
 
@@ -99,7 +123,12 @@ with sync_playwright() as p:
     for href in set(pg.eval_on_selector_all('main a[href^="/"]', 'els => els.map(e => e.getAttribute("href"))')):
         rr = pg.request.get(BASE + href.split('#')[0]); check(f'link {href}', rr.status == 200, rr.status)
     check('github link', pg.locator('a[href="https://github.com/slafftrosheen/lumigrid"]').count() == 1)
-    sm = pg.request.get(BASE + '/sitemap.xml').text(); check('sitemap', 'reclamefabriek.eu/lumigrid/' in sm and '/sv/lumigrid/' in sm)
+    from xml.etree import ElementTree
+    from urllib.parse import urljoin
+    sm = ElementTree.fromstring(pg.request.get(BASE + '/sitemap.xml').text())
+    links = {e.text for e in sm.findall('.//{*}loc')}
+    canonical = pg.locator('link[rel=canonical]').get_attribute('href')
+    check('sitemap', all(urljoin(canonical, '/' + lp + 'lumigrid/') in links for lp in LANGS))
     sj = pg.request.get(BASE + '/search.json').text(); check('search entry', '/lumigrid/' in sj)
     pg.close()
 
@@ -110,6 +139,7 @@ with sync_playwright() as p:
             pg.add_init_script(f"try{{localStorage.setItem('rf-theme','{theme}')}}catch(e){{}}")
             pg.goto(f'{BASE}/{lp}lumigrid/', wait_until='networkidle'); time.sleep(1)
             pg.evaluate("() => { document.querySelectorAll('.lg-step,.lg-card').forEach(e=>e.classList.add('in')); }")
+            check(f'R10 button {theme} {lp or "en/"}', pg.locator('#r10 .btn').evaluate('b=>b.innerText.trim().length>0 && getComputedStyle(b).color!==getComputedStyle(b).backgroundColor'))
             pg.add_script_tag(content=AXE)
             res = pg.evaluate("() => axe.run(document, {runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}}).then(r => r.violations.map(v => [v.id, v.nodes.length, v.nodes.slice(0,3).map(n => n.target.join(' '))]))")
             check(f'axe {theme} {lp or "en/"}', not res, res)

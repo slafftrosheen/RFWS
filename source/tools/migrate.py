@@ -212,7 +212,7 @@ jw('pages/signage-research.json', {
                    ("Next-gen LED neon tubes", "The glow and flexibility of classic neon, with more durability, lower energy use and more design freedom. Ideal for intricate designs and long-lasting installations."),
                    ("CUBE LED DIGI controllers", "Developed in-house. Full control over LED lighting: colour changes, fades and animations, so a sign can adapt to its place and its audience in real time.")]]},
  'lumigrid': {'kicker': I("Made in-house"), 'title': I("LUMIGRID controller"), 'text': I("Our own LED controller for animated, addressable light: the next step after CUBE LED DIGI. See what it can do on its own page."),
-              'button': I("Open the LUMIGRID page"), 'url': 'https://algorhythmicdev.github.io/lumigrid-lander/',
+              'button': I("Open the LUMIGRID page"), 'url': '/lumigrid/',
               'title2': I("Leading the future of signage"), 'text2': I("We combine 3D printing, decorative coatings, custom painting and our own LED technology to set new standards for design, durability and interaction, and we keep exploring new materials, fabrication techniques and custom solutions.")},
  'cta': {'title': I("Have a sign nobody else can make?"), 'text': I("That’s the kind of brief our research team is for. Tell us the idea; we’ll tell you how we’d build it.")},
 })
@@ -237,7 +237,7 @@ jw('settings.json', {
               {'role': I("UK department"), 'name': 'Nikita Nikolaevs', 'phone': '+44 7447 048948', 'email': 'uk@reclamefabriek.eu'}],
  'social': [{'name': 'YouTube', 'url': 'https://www.youtube.com/@reclamefabriekLatvia'}, {'name': 'Instagram', 'url': 'https://www.instagram.com/reclame_fabriek/'},
             {'name': 'Facebook', 'url': 'https://www.facebook.com/RA.REKLAMAS.FABRIKA'}, {'name': 'LinkedIn', 'url': 'https://www.linkedin.com/company/reclame-fabriek'}],
- 'lumigrid_url': 'https://algorhythmicdev.github.io/lumigrid-lander/',
+ 'lumigrid_url': '/lumigrid/',
  'partner_logos': mids(['LIAA_logo_ansamblis-1.png', '20231220-1208-bilde3.png', 'AN.png']),
  'og_image': '/assets/brand/og-image.jpg', 'hero_phone': '+371 29 433 637',
 })
