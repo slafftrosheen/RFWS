@@ -1580,6 +1580,118 @@
    "nl": "Sleep of gebruik de pijltjestoetsen om te draaien.",
    "de": "Zum Drehen ziehen oder Pfeiltasten verwenden.",
    "sv": "Dra eller använd piltangenterna för att rotera."
+  },
+  "tryR10": {
+   "en": "Try the R10",
+   "lv": "Izmēģiniet R10",
+   "ru": "Попробовать R10",
+   "nl": "Probeer de R10",
+   "de": "R10 ausprobieren",
+   "sv": "Testa R10"
+  },
+  "sign": {
+   "en": "Virtual sign",
+   "lv": "Virtuālā izkārtne",
+   "ru": "Виртуальная вывеска",
+   "nl": "Virtueel lichtbord",
+   "de": "Virtuelles Leuchtschild",
+   "sv": "Virtuell skylt"
+  },
+  "gesture": {
+   "en": "Press a key on the remote. Drag the left dial to dim or press to mute. Turn the right dial to change the effect or colour.",
+   "lv": "Nospiediet pults taustiņu. Velciet kreiso regulatoru, lai mainītu spilgtumu, vai nospiediet, lai izslēgtu gaismu. Ar labo mainiet efektu vai krāsu.",
+   "ru": "Нажмите клавишу пульта. Поверните левую ручку для регулировки яркости или нажмите, чтобы выключить свет. Правой меняйте эффект или цвет.",
+   "nl": "Druk op een toets. Sleep de linkerknop om te dimmen of druk om het licht uit te zetten. Draai rechts voor effect of kleur.",
+   "de": "Taste auf der Fernbedienung drücken. Linken Knopf zum Dimmen ziehen oder zum Ausschalten drücken. Rechts den Effekt oder die Farbe ändern.",
+   "sv": "Tryck på en knapp. Dra i vänster vred för att dimra eller tryck för att släcka. Vrid höger vred för att byta effekt eller färg."
+  },
+  "letters": {
+   "en": "Letters",
+   "lv": "Burti",
+   "ru": "Буквы",
+   "nl": "Letters",
+   "de": "Buchstaben",
+   "sv": "Bokstäver"
+  },
+  "bars": {
+   "en": "Light bars",
+   "lv": "Gaismas joslas",
+   "ru": "Световые полосы",
+   "nl": "Lichtbalken",
+   "de": "Lichtleisten",
+   "sv": "Ljusramp"
+  },
+  "level": {
+   "en": "Brightness",
+   "lv": "Spilgtums",
+   "ru": "Яркость",
+   "nl": "Helderheid",
+   "de": "Helligkeit",
+   "sv": "Ljusstyrka"
+  },
+  "colour": {
+   "en": "Hue",
+   "lv": "Tonis",
+   "ru": "Тон",
+   "nl": "Tint",
+   "de": "Farbton",
+   "sv": "Nyans"
+  },
+  "sat": {
+   "en": "Saturation",
+   "lv": "Piesātinājums",
+   "ru": "Насыщенность",
+   "nl": "Verzadiging",
+   "de": "Sättigung",
+   "sv": "Mättnad"
+  },
+  "effects": {
+   "en": "Effect",
+   "lv": "Efekts",
+   "ru": "Эффект",
+   "nl": "Effect",
+   "de": "Effekt",
+   "sv": "Effekt"
+  },
+  "trim": {
+   "en": "Fine dimming",
+   "lv": "Precīza regulēšana",
+   "ru": "Точная настройка",
+   "nl": "Fijnregeling",
+   "de": "Feinregelung",
+   "sv": "Finjustering"
+  },
+  "mute": {
+   "en": "Mute",
+   "lv": "Izslēgt",
+   "ru": "Выключить",
+   "nl": "Uit",
+   "de": "Aus",
+   "sv": "Släck"
+  },
+  "unmute": {
+   "en": "Unmute",
+   "lv": "Ieslēgt",
+   "ru": "Включить",
+   "nl": "Aan",
+   "de": "Ein",
+   "sv": "Tänd"
+  },
+  "resetSign": {
+   "en": "Reset sign",
+   "lv": "Atiestatīt izkārtni",
+   "ru": "Сбросить настройки",
+   "nl": "Bord herstellen",
+   "de": "Schild zurücksetzen",
+   "sv": "Återställ skylt"
+  },
+  "hold": {
+   "en": "Hold the left dial for one second to restore the selected channel.",
+   "lv": "Turiet kreiso regulatoru vienu sekundi, lai atjaunotu izvēlēto kanālu.",
+   "ru": "Удерживайте левую ручку секунду, чтобы восстановить выбранный канал.",
+   "nl": "Houd de linkerknop één seconde ingedrukt om het gekozen kanaal te herstellen.",
+   "de": "Den linken Knopf eine Sekunde gedrückt halten, um den gewählten Kanal zurückzusetzen.",
+   "sv": "Håll in vänster vred i en sekund för att återställa vald kanal."
   }
  }
 }

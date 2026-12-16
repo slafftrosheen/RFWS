@@ -70,7 +70,7 @@ function lightTent() {
   return tex;
 }
 
-export async function mount(host) {
+export async function mount(host,demo) {
   const model=host.dataset.model, remote=model==='R10';
   const panel=host.querySelector('.lg-studio'), canvas=host.querySelector('canvas');
   const context=canvas.getContext('webgl2',{alpha:true,antialias:true,powerPreference:'low-power'});
@@ -92,7 +92,7 @@ export async function mount(host) {
   light(remote?0x5dffe7:0xffb35d,.68,-4,-1,-2);
   const pivot=new T.Group();
   scene.add(pivot);
-  const {scene:assembly}=await loader.loadAsync('/assets/lumigrid/'+model+'.glb');
+  const {scene:assembly}=await loader.loadAsync('/assets/lumigrid/'+model+'.glb'+(remote?'?v=sign1':''));
   pivot.add(assembly);
   const layers=[];
   assembly.traverse(o=>{
@@ -114,7 +114,7 @@ export async function mount(host) {
   if (layers.filter(Boolean).length!==offsets.length) throw Error('Incomplete model');
   const button=n=>panel.querySelector('[data-tool="'+n+'"]');
   const slider=panel.querySelector('input'), split=button('split');
-  const home=remote?[-.23,-.27,-.16]:[-.42,.24,.23];
+  const home=remote?[-.09,-.105,-.035]:[-.42,.24,.23];
   const open=remote?[.39,-1.14,-.27]:[.61,-.94,.18];
   let [tx,ty,tz]=home;
   let x=tx,y=ty,z=tz,spread=0,target=0,zoom=1,goalZoom=1;
@@ -136,9 +136,9 @@ export async function mount(host) {
     layers.forEach((o,i)=>o.position.z=offsets[i]*spread);
     assembly.position.z=remote?-5:-8;
     pivot.rotation.set(x,y,z,'YXZ');
-    const size=(remote?182+spread*66:125+spread*44)/zoom;
+    const size=(remote?157+spread*91:125+spread*44)/zoom;
     const ratio=canvas.clientWidth/Math.max(1,canvas.clientHeight)||1;
-    camera.top=size*Math.max(1,1/ratio)*.5;
+    camera.top=size*Math.max(1,(remote?.73+spread*.27:1)/ratio)*.5;
     camera.bottom=-camera.top;
     camera.right=camera.top*ratio;
     camera.left=-camera.right;
@@ -172,18 +172,131 @@ export async function mount(host) {
     ty+=dx; tz*=.95;
     draw();
   }
+
+  // The R10 GLB keeps the key caps and dials on their physical pivots.
+  const live=remote && demo && assembly.getObjectByName('Control-Left');
+  const sign=live && host.parentElement.querySelector('.lg-sign');
+  const controls=[], ray=new T.Raycaster(), point=new T.Vector3(), local=new T.Matrix4();
+  let gesture=null;
+  if (live) {
+    for(const n of [0,1,2,3,4,5,6,7,8,9,'Left','Right']) controls.push(assembly.getObjectByName('Control-'+n));
+    const display=document.createElement('canvas');
+    display.width=480; display.height=360;
+    const g=display.getContext('2d'), texture=new T.CanvasTexture(display);
+    texture.colorSpace=T.SRGBColorSpace;
+    const screen=new T.Mesh(new T.PlaneGeometry(40.8,30.6),new T.MeshBasicMaterial({map:texture}));
+    screen.position.set(0,36,9.24);
+    layers[2].add(screen);
+    assembly.traverse(o=>{if(o.material?.name==='studio') o.visible=false;});
+    const marker=new T.Mesh(new T.RingGeometry(6.45,6.85,48),new T.MeshBasicMaterial({color:0x75ffe2}));
+    layers[4].add(marker);
+    demo.subscribe(({selected,port,pct,mode,detail,value,alt})=>{
+      const key=controls[selected].position;
+      marker.position.set(key.x,key.y,12.46);
+      g.fillStyle='#06121a'; g.fillRect(0,0,480,360);
+      function label(txt,x,y,px,col,max=424) {
+        g.fillStyle=col; g.font='bold '+px+'px Arial,sans-serif';
+        g.fillText(txt,x,y,max);
+      }
+      label('COMPACT   /   REV E',24,51,32,'#91a7bb');
+      label(port,24,150,76,'#68ffdf',197);
+      label(pct,232,150,74,'#fff',222);
+      g.fillStyle='#24394a'; g.fillRect(24,178,432,14);
+      g.fillStyle='#62ffd8'; g.fillRect(24,178,432*value/1000,14);
+      label(mode+'   /   '+detail,24,258,45,'#ffd397');
+      label('R   →   '+alt,24,322,37,'#d7e8f4');
+      texture.needsUpdate=true;
+      draw();
+    });
+  }
+  function hit(e) {
+    if (!live || target || spread>.005) return -1;
+    const rect=canvas.getBoundingClientRect();
+    ray.setFromCamera({x:(e.clientX-rect.left)*2/rect.width-1,y:1-(e.clientY-rect.top)*2/rect.height},camera);
+    ray.ray.applyMatrix4(local.copy(assembly.matrixWorld).invert());
+    if (ray.ray.direction.z>-.44) return -1;
+    for(let i=11;i>=0;i--) {
+      const plane=i>=10 ? 26.56 : 12.43;
+      ray.ray.at((plane-ray.ray.origin.z)/ray.ray.direction.z,point);
+      const dx=point.x-controls[i].position.x, dy=point.y-controls[i].position.y;
+      if (i>=10 ? Math.hypot(dx,dy)<12.4 : Math.abs(dx)<7.5 && Math.abs(dy)<8) return i;
+    }
+    return -1;
+  }
+  function rotate(index,steps) {
+    controls[index].rotation.z-=steps*Math.PI/12;
+    demo.turn(index-10,steps);
+  }
+  function release(commit) {
+    if (gesture) {
+      const {id,moved,held,timer}=gesture;
+      clearTimeout(timer);
+      controls[id].position.z=0;
+      if(commit && !moved && !held) {
+        if(id<10) demo.select(id);
+        else demo.press(id-10);
+      }
+      draw();
+    }
+    pointer=gesture=null;
+  }
   canvas.onpointerdown=e=>{
-    if(!e.isPrimary || e.button!==0) return;
+    if(!e.isPrimary || e.button!==0 || pointer) return;
     canvas.setPointerCapture(e.pointerId);
     pointer=[e.clientX,e.clientY];
+    const id=hit(e);
+    if(id===-1) return;
+    const targetPos=controls[id].localToWorld(new T.Vector3(0,0,26.56)).project(camera);
+    const rect=canvas.getBoundingClientRect();
+    const cx=rect.left+rect.width*(targetPos.x+1)/2, cy=rect.top+rect.height*(1-targetPos.y)/2;
+    const angle=Math.atan2(e.clientY-cy,e.clientX-cx);
+    const radius=11*rect.height/(2*camera.top);
+    const circular=Math.hypot(e.clientX-cx,e.clientY-cy)>radius*.53;
+    gesture={id,cx,cy,angle,circular,delta:0,steps:0,moved:false,held:false};
+    controls[id].position.z=id<10?-.39:-1.45;
+    if(id===10) gesture.timer=setTimeout(()=>{
+      if(gesture && !gesture.moved){gesture.held=true;demo.press(0,true);}
+    },1000);
+    draw();
   };
   canvas.onpointermove=e=>{
-    if(!pointer||!canvas.hasPointerCapture(e.pointerId)) return;
-    turn((e.clientX-pointer[0])*.012,(e.clientY-pointer[1])*.012);
+    if(!pointer) {
+      if(live && e.pointerType==='mouse') {
+        const id=hit(e);
+        canvas.style.cursor=id<0?'grab':id<10?'pointer':'ew-resize';
+      }
+      return;
+    }
+    if(!canvas.hasPointerCapture(e.pointerId)) return;
+    const dx=e.clientX-pointer[0], dy=e.clientY-pointer[1];
+    if(gesture) {
+      const s=gesture;
+      if(s.held || (!s.moved && Math.hypot(dx,dy)<4)) return;
+      if(!s.moved) s.horizontal=Math.abs(dx)>Math.abs(dy);
+      s.moved=true;
+      if(s.id<10) return;
+      controls[s.id].position.z=0;
+      const angle=Math.atan2(e.clientY-s.cy,e.clientX-s.cx);
+      s.delta+=Math.atan2(Math.sin(angle-s.angle),Math.cos(angle-s.angle));
+      s.angle=angle;
+      const steps=Math.round(s.circular?s.delta*12/Math.PI:(s.horizontal?dx:-dy)/7);
+      if(steps!==s.steps) rotate(s.id,steps-s.steps);
+      s.steps=steps;
+      return;
+    }
+    turn(dx*.012,dy*.012);
     pointer=[e.clientX,e.clientY];
   };
-  canvas.onlostpointercapture=()=>{pointer=null;};
-  canvas.ondblclick=()=>{goalZoom=goalZoom===1?1.42:1;draw();};
+  canvas.onpointerup=e=>{if(e.isPrimary) release(true);};
+  canvas.onlostpointercapture=canvas.onpointercancel=e=>{if(e.isPrimary) release(false);};
+  if(live) canvas.addEventListener('wheel',e=>{
+    if(e.ctrlKey || !e.deltaY) return;
+    const id=hit(e);
+    if(id<10) return;
+    e.preventDefault();
+    rotate(id,-Math.sign(e.deltaY));
+  },{passive:false});
+  canvas.ondblclick=e=>{if(hit(e)<0){goalZoom=goalZoom===1?1.42:1;draw();}};
   canvas.onkeydown=e=>{
     const a=({ArrowUp:[0,-.24],ArrowDown:[0,.24],ArrowLeft:[-.32,0],ArrowRight:[.32,0]})[e.key];
     if(a){e.preventDefault();turn(...a);}
@@ -199,8 +312,10 @@ export async function mount(host) {
     dialog.setAttribute('aria-label',panel.getAttribute('aria-label'));
     document.body.append(dialog);
     dialog.append(panel);
+    if(sign) dialog.append(sign);
     dialog.addEventListener('close',()=>{
       host.append(panel);
+      if(sign) host.parentElement.prepend(sign);
       dialog.remove();
       dialog=null;
       button('enlarge').focus({preventScroll:true});

@@ -7,11 +7,13 @@ import struct
 import subprocess
 import tempfile
 import bpy
+from mathutils import Matrix
 from PIL import Image
 
 root = Path(__file__).resolve().parents[2]
 parser = argparse.ArgumentParser()
 parser.add_argument('blend', type=Path)
+parser.add_argument('--only', choices=['RevE', 'R10'])
 parser.add_argument('--gltfpack', type=Path, default=Path(__file__).parent / 'node_modules/gltfpack/cli.js')
 args = parser.parse_args()
 bpy.ops.wm.open_mainfile(filepath=str(args.blend.resolve()))
@@ -25,7 +27,7 @@ def pack(gltf, out):
     size = struct.unpack_from('<I', raw, 12)[0]
     doc = json.loads(raw[20:20+size])
     for node in doc['nodes']:
-        if not node.get('name', '').startswith('Layer-'):
+        if not node.get('name', '').startswith(('Layer-', 'Control-')):
             node.pop('name', None)
     for material in doc['materials']:
         material.pop('doubleSided', None)
@@ -52,6 +54,8 @@ with tempfile.TemporaryDirectory() as tmp:
         replacement = bpy.data.images.load(str(p))
         image.user_remap(replacement)
     for name in ['RevE', 'R10']:
+        if args.only and args.only != name:
+            continue
         assembly = bpy.data.objects[name + ' | move assembly']
         assembly.animation_data_clear()
         assembly.location = (0, 0, 0)
@@ -79,15 +83,36 @@ with tempfile.TemporaryDirectory() as tmp:
         for layer in assembly.children:
             bpy.ops.object.select_all(action='DESELECT')
             parts = [o for o in layer.children_recursive if o.type in ('MESH','CURVE') and not o.hide_render]
+            batches = {}
             for obj in parts:
-                obj.select_set(True)
-            bpy.context.view_layer.objects.active = parts[0]
-            bpy.ops.object.convert(target='MESH')
-            bpy.ops.object.join()
-            current = bpy.context.view_layer.objects.active
-            matrix = current.matrix_world.copy()
-            current.parent = layer
-            current.matrix_world = matrix
+                control = None
+                if name == 'R10':
+                    x, y, _ = obj.matrix_world.translation
+                    if layer.name.endswith('-6') and obj.name.startswith((
+                            'Skirt', 'Straight knurl', 'Diamond cut lip', 'Dial crown', 'Thumb disc', 'Position')):
+                        control = ('Left', -20, 2) if x < 0 else ('Right', 20, 2)
+                    elif layer.name.endswith('-5') and obj.name.startswith(('Emboss', 'key')):
+                        control = (str(round(x / 15) + 2 + (5 if y < -40 else 0)), round(x), round(y))
+                batches.setdefault(control, []).append(obj)
+            for control, group in batches.items():
+                bpy.ops.object.select_all(action='DESELECT')
+                for obj in group:
+                    obj.select_set(True)
+                bpy.context.view_layer.objects.active = group[0]
+                bpy.ops.object.convert(target='MESH')
+                if len(group) > 1:
+                    bpy.ops.object.join()
+                current = bpy.context.view_layer.objects.active
+                matrix = current.matrix_world.copy()
+                current.parent = layer
+                if control:
+                    key, cx, cy = control
+                    print('Control', key, cx, cy, len(group))
+                    current.name = 'Control-' + key
+                    pivot = Matrix.Translation((cx, cy, 0))
+                    current.data.transform(pivot.inverted() @ matrix)
+                    matrix = pivot
+                current.matrix_world = matrix
         bpy.ops.object.select_all(action='DESELECT')
         for obj in [assembly, *assembly.children_recursive]:
             if not obj.hide_render:
