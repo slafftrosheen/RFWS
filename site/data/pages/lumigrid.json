@@ -1508,6 +1508,78 @@
    "nl": "Rev E-firmware",
    "de": "Rev-E-Firmware",
    "sv": "Rev E-firmware"
+  },
+  "view3d": {
+   "en": "Explore in 3D",
+   "lv": "Apskatīt 3D",
+   "ru": "Смотреть в 3D",
+   "nl": "Bekijk in 3D",
+   "de": "In 3D ansehen",
+   "sv": "Visa i 3D"
+  },
+  "drag": {
+   "en": "Drag to rotate",
+   "lv": "Velciet, lai pagrieztu",
+   "ru": "Потяните для вращения",
+   "nl": "Sleep om te draaien",
+   "de": "Zum Drehen ziehen",
+   "sv": "Dra för att rotera"
+  },
+  "openCase": {
+   "en": "See inside",
+   "lv": "Skatīt iekšpusi",
+   "ru": "Заглянуть внутрь",
+   "nl": "Bekijk de binnenkant",
+   "de": "Innenleben",
+   "sv": "Se insidan"
+  },
+  "closeCase": {
+   "en": "Reassemble",
+   "lv": "Salikt kopā",
+   "ru": "Собрать",
+   "nl": "Samenvoegen",
+   "de": "Zusammenbauen",
+   "sv": "Sätt ihop"
+  },
+  "gap": {
+   "en": "Layer spacing",
+   "lv": "Slāņu attālums",
+   "ru": "Расстояние между слоями",
+   "nl": "Laagafstand",
+   "de": "Ebenenabstand",
+   "sv": "Lageravstånd"
+  },
+  "resetView": {
+   "en": "Reset view",
+   "lv": "Atiestatīt skatu",
+   "ru": "Сбросить вид",
+   "nl": "Herstel weergave",
+   "de": "Ansicht zurücksetzen",
+   "sv": "Återställ vy"
+  },
+  "enlarge": {
+   "en": "Full screen",
+   "lv": "Pilnekrāns",
+   "ru": "На весь экран",
+   "nl": "Volledig scherm",
+   "de": "Vollbild",
+   "sv": "Helskärm"
+  },
+  "closeView": {
+   "en": "Close",
+   "lv": "Aizvērt",
+   "ru": "Закрыть",
+   "nl": "Sluiten",
+   "de": "Schließen",
+   "sv": "Stäng"
+  },
+  "rotate": {
+   "en": "Drag or use the arrow keys to rotate.",
+   "lv": "Velciet vai izmantojiet bulttaustiņus.",
+   "ru": "Вращайте мышью или клавишами со стрелками.",
+   "nl": "Sleep of gebruik de pijltjestoetsen om te draaien.",
+   "de": "Zum Drehen ziehen oder Pfeiltasten verwenden.",
+   "sv": "Dra eller använd piltangenterna för att rotera."
   }
  }
 }

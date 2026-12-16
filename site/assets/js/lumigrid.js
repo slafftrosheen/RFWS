@@ -318,5 +318,21 @@
     new MutationObserver(queue).observe(B, {attributes:true, attributeFilter:['class']});
     queue();
   }
-  hero(); lab(); reveal(); depth();
+  // The static product shots remain available without WebGL or on a slow connection.
+  function studios() {
+    var devices = d.querySelectorAll('.lg-device[data-model]');
+    if (!devices.length || !window.WebGL2RenderingContext || !window.IntersectionObserver) return;
+    var lazy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        lazy.unobserve(entry.target);
+        import('/assets/js/lg-studio.min.js').then(function (viewer) {
+          return viewer.mount(entry.target);
+        }).catch(function () { entry.target.classList.add('lg-poster'); });
+      });
+    }, {rootMargin:'280px'});
+    devices.forEach(function (device) { lazy.observe(device); });
+  }
+
+  hero(); lab(); reveal(); depth(); studios();
 })();

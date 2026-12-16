@@ -17,7 +17,7 @@ if (PHP_SAPI === 'cli-server') {
         require __DIR__ . '/admin/index.php';
         return true;
     }
-    if (preg_match('#^/(?:favicon\.ico|(?:assets|admin/assets|uploads)/.+\.(?:css|js|json|woff2|webp|png|jpe?g|svg|ico))$#i', $path)
+    if (preg_match('#^/(?:favicon\.ico|(?:assets|admin/assets|uploads)/.+\.(?:css|js|json|glb|woff2|webp|png|jpe?g|svg|ico))$#i', $path)
         && is_file(__DIR__ . $path)) return false;
 }
 

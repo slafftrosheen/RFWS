@@ -69,7 +69,7 @@ The six localised versions of /lumigrid/ share site/data/pages/lumigrid.json. Ed
 
 The [Compact firmware guide](https://github.com/slafftrosheen/lumigrid/blob/main/LumigridLedNode/REV_E.md) covers 1.0.0-rev-e.1, five RMT pixel outputs and five LEDC dimmers. The lab uses 48 illustrative pixels per strip, 24 effects and 14 palettes. The R10 is a hardware preview. The quote selector opens an editable research enquiry with a model and quantity. It does not submit a request or place an order.
 
-Transparent Blender renders in site/assets/lumigrid supply the product layers. Full motion adds scroll depth, pointer lighting, a short reflection and a pixel wordmark. The site pause control freezes motion. Reduced motion keeps the product views and lab choices usable.
+The [3D viewer and animation sources](source/studio/) include export and build instructions. The two interactive models load as their sections approach. Transparent Blender renders in site/assets/lumigrid supply the product layers. Full motion adds scroll depth, pointer lighting, a short reflection and a pixel wordmark. The site pause control freezes motion. Reduced motion keeps the product views and lab choices usable.
 
 Run python source/tools/lumigrid_page.py to check the content. Rebuild the CSS and JS bundles after changes. For browser tests run python -u source/tools/lumigrid25.py with Python Playwright, Chromium, RF_BASE set to the preview origin and RF_AXE pointing to a local axe.min.js. Use RF_NO_MAIL=1 on the development server.
 

@@ -89,6 +89,23 @@
       el._a = a;
       a.addEventListener('DOMLoaded', function () {
         el.classList.add('is-on');
+        if (el.hasAttribute('data-lg-art')) {
+          // A complete, illuminated frame for still mode. Track visibility independently
+          // of the other site's hover and intro animations.
+          var still = function () { a.goToAndStop(62, true); };
+          if (MOTION !== 'full') { still(); return; }
+          var visible = false;
+          var sync = function () {
+            if (visible && !paused && !d.hidden && !RM) a.play();
+            else a.pause();
+          };
+          still();
+          new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; sync(); }).observe(el);
+          new MutationObserver(sync).observe(B, { attributes:true, attributeFilter:['class'] });
+          d.addEventListener('visibilitychange', sync);
+          a.addEventListener('complete', function () { a.goToAndStop(0, true); sync(); });
+          return;
+        }
         var last = a.totalFrames - 1, loopAt = el.hasAttribute('data-loop') ? parseInt(el.getAttribute('data-loop'), 10) : null;
         if (MOTION === 'off') { a.goToAndStop(last, true); return; }
         a.play();

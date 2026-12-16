@@ -1,0 +1,13 @@
+{
+  "name": "rfws-lumigrid-studio",
+  "private": true,
+  "scripts": {
+    "build": "esbuild viewer.js --bundle --format=esm --minify --target=es2020 --supported:template-literal=false --outfile=../../site/assets/js/lg-studio.min.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0",
+    "gltfpack": "0.24.0",
+    "meshoptimizer": "0.24.0",
+    "three": "0.180.0"
+  }
+}
