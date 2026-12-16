@@ -9,6 +9,10 @@ photos are in `site/uploads/`. The new **client portal** keeps requests, written
 - **Admin:** `/admin/`, entirely in Russian. A guide for editors is in `ADMIN-GUIDE-RU.md`.
 - **Client portal:** `/portal/` (and `/lv/portal/` …). The old WordPress `/my-account/` now leads there.
 
+## Vercel Git previews
+
+Git review builds run bash build.sh from the repository root. This stages only public media and the CSS and JavaScript bundles committed with the branch. Run node source/tools/build.mjs before committing asset changes. The PHP function renders public pages and the quote handoff from the same commit, with indexing, form submission and access to private areas disabled. Use the existing separate hosted deployment package for production. The main branch does not automatically publish a preview over the live site.
+
 ## Local development with Supabase
 
 Install PHP 8.1 or newer with `pdo_pgsql`, `mbstring`, `gd` (WebP), `zip` and `fileinfo`. On Windows, enable those extensions in `php.ini` and set `extension_dir` to PHP's `ext` directory. You also need Node.js 20 or newer, pnpm, and a running Docker-compatible container runtime such as Docker Desktop.

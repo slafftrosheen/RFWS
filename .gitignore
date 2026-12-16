@@ -8,3 +8,5 @@ node_modules/
 /site/data/pricelist.json
 /site/data/replies.json
 /site/assets/.rfws-build-*.css
+/public/
+/.vercel/
