@@ -1,5 +1,5 @@
 /* Reclame Fabriek website 2.5 · LUMIGRID page.
-   The effect maths is a direct port of LumigridLedNode/components/signage/EffectRenderer.cpp (firmware 1.0.0-rc2),
+   The effect maths is a direct port of LumigridLedNode/components/signage/EffectRenderer.cpp (Compact 1.0.0-rev-e.1),
    so the browser shows what the controller computes. No libraries, no network.
    Motion rules: one lit moment per screen; Calm / Off / reduced motion get still frames; the pause button stops everything. */
 (function () {
@@ -140,21 +140,21 @@
       buf = new Uint8Array(cells.length * 3);
       return cells.length > 0;
     }
-    var ctx = cv.getContext('2d'), IGN = 1700, start = 0, raf = 0, visible = true;
+    var ctx = cv.getContext('2d'), IGN = 780, start = 0, raf = 0, visible = true;
     function frame(t, ignite) {
       var n = cells.length; if (!n) return;
       if (ignite && t < IGN) {
         var pos = (t / IGN) * n, ph = 0;
         render('gradient', n, 0, 7000, 6, C1, C2, buf);
-        for (var i = 0; i < n; i++) { if (i > pos) { buf[i * 3] = buf[i * 3 + 1] = buf[i * 3 + 2] = 0; } else if (pos - i < 6) { var k = 1 - (pos - i) / 6; buf[i * 3] = Math.min(255, buf[i * 3] + 80 * k); buf[i * 3 + 1] = Math.min(255, buf[i * 3 + 1] + 120 * k); buf[i * 3 + 2] = Math.min(255, buf[i * 3 + 2] + 110 * k); } }
+        for (var i = 0; i < n; i++) { if (i > pos) { buf[i * 3] = 208; buf[i * 3 + 1] = 104; buf[i * 3 + 2] = 24; } else if (pos - i < 6) { var k = 1 - (pos - i) / 6; buf[i * 3] = Math.min(255, buf[i * 3] + 80 * k); buf[i * 3 + 1] = Math.min(255, buf[i * 3 + 1] + 120 * k); buf[i * 3 + 2] = Math.min(255, buf[i * 3 + 2] + 110 * k); } }
       } else render('gradient', n, ignite ? t - IGN : t, 7000, 6, C1, C2, buf);
       octx.setTransform(dpr, 0, 0, dpr, 0, 0); octx.clearRect(0, 0, W, H);
       var r = pitch * .36;
       for (var j = 0; j < n; j++) {
         var x = (cells[j][0] + .5) * pitch, y = (cells[j][1] + .5) * pitch, R = buf[j * 3], G = buf[j * 3 + 1], Bc = buf[j * 3 + 2];
-        if (R + G + Bc < 12) { dot(octx, x, y, r, 52, 54, 60, 1); continue; }
+        if (R < 64) { G = 33 + G * .5; R = 110 + R; Bc = 8; }
         // a floor keeps every lit pixel readable, like a real LED behind a diffuser
-        var m = Math.max(R, G, Bc), lf = Math.max(150, lift(m)) / m;
+        var m = Math.max(R, G, Bc), lf = Math.max(205, lift(m)) / m;
         dot(octx, x, y, r, Math.min(255, R * lf) | 0, Math.min(255, G * lf) | 0, Math.min(255, Bc * lf) | 0, 1);
       }
       ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height);
@@ -169,6 +169,7 @@
     }
     function go() {
       if (!layout()) return;
+      frame(0, true);
       host.classList.add('lg-on');
       if (MODE === 'off') { frame(2600, false); return; }
       if (isPaused()) { frame(2600, false); start = performance.now() - IGN - 2600; }
@@ -180,24 +181,24 @@
     var rz = 0; window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { if (layout()) frame(start ? performance.now() - start : 2600, MODE !== 'off'); }, 150); });
   }
 
-  /* ---------------- 2 · effect lab: 8 pixel strips + 8 dimmers ---------------- */
+  /* ---------------- 2 · effect lab: 5 RMT strips + 5 LEDC channels ---------------- */
   function lab() {
     var sec = d.querySelector('[data-lg-lab]'); if (!sec) return;
     var cv = sec.querySelector('[data-lg-stage]'), ctx = cv.getContext('2d'), cfg = {};
     try { cfg = JSON.parse(sec.getAttribute('data-cfg') || '{}'); } catch (e) {}
     var byId = {}; (cfg.fx || []).forEach(function (f) { byId[f.id] = f; });
     var st = { fx: 'gradient', pal: 6, sp: 50 };
-    var LANES = 8, NPX = 48, W = 960, H = 560, dpr = Math.min(2, window.devicePixelRatio || 1);
+    var LANES = 5, NPX = 48, W = 960, H = 560, dpr = Math.min(2, window.devicePixelRatio || 1);
     cv.width = W * dpr; cv.height = H * dpr;
     var off = d.createElement('canvas'); off.width = cv.width; off.height = cv.height; var o = off.getContext('2d');
     var lane = new Uint8Array(NPX * 3), one = new Uint8Array(3);
     var nameEl = sec.querySelector('[data-lg-name]'), descEl = sec.querySelector('[data-lg-desc]'), pwmEl = sec.querySelector('[data-lg-pwm]');
     function speed() { var base = SPEED[st.fx] || 3000, v = base * Math.pow(2, (50 - st.sp) / 25); return Math.max(MIN_SPEED[st.fx] || 300, Math.round(v)); }
     function draw(t) {
-      var sp = speed(), x0 = 70, pitch = (W - x0 - 24) / NPX, y0 = 58, rowH = 40, r = pitch * .34;
+      var sp = speed(), x0 = 70, pitch = (W - x0 - 24) / NPX, y0 = 58, rowH = 65, r = pitch * .34;
       o.setTransform(dpr, 0, 0, dpr, 0, 0); o.clearRect(0, 0, W, H);
       o.font = '600 15px "RF Condensed","Barlow Condensed",Arial,sans-serif'; o.textBaseline = 'middle';
-      o.fillStyle = '#9AA0A6'; o.fillText((cfg.strips || 'A1–A8').toUpperCase(), 24, 28);
+      o.fillStyle = '#9AA0A6'; o.fillText((cfg.strips || 'A1–A5').toUpperCase(), 24, 28);
       for (var L = 0; L < LANES; L++) {
         var y = y0 + L * rowH;
         render(st.fx, NPX, t - L * sp / 16, sp, st.pal, C1, C2, lane);
@@ -209,14 +210,14 @@
           dot(o, x, y, r, Math.min(255, R * lf) | 0, Math.min(255, G * lf) | 0, Math.min(255, Bc * lf) | 0, 1);
         }
       }
-      // dimmers: single-channel lamps, brightness only (warm white LED)
-      var yd = y0 + LANES * rowH + 54, gap = (W - x0 - 24) / 8;
-      o.fillStyle = '#9AA0A6'; o.fillText((cfg.dimmers || 'P1–P8').toUpperCase(), 24, yd - 44);
-      for (var p = 0; p < 8; p++) {
+      // dimmers: single-channel lamps, brightness only, illustrated as RGBWW
+      var yd = y0 + LANES * rowH + 54, gap = (W - x0 - 24) / LANES;
+      o.fillStyle = '#9AA0A6'; o.fillText((cfg.dimmers || 'P1–P5').toUpperCase(), 24, yd - 44);
+      for (var p = 0; p < LANES; p++) {
         var lv = render(st.fx, 1, t - p * sp / 16, sp, st.pal, C1, C2, one), cx = x0 + (p + .5) * gap, a = lift(lv) / 255;
-        o.fillStyle = '#6B6F76'; o.textAlign = 'center'; o.fillText('P' + (p + 1), cx, yd + 44); o.textAlign = 'start';
+        o.fillStyle = '#6B6F76'; o.textAlign = 'center'; o.fillText('P' + (p + 1) + '  ' + ['R','G','B','WW','CW'][p], cx, yd + 44); o.textAlign = 'start';
         o.fillStyle = '#1F2024'; o.beginPath(); o.roundRect ? o.roundRect(cx - gap * .36, yd - 13, gap * .72, 26, 13) : o.rect(cx - gap * .36, yd - 13, gap * .72, 26); o.fill();
-        if (a > .02) { o.fillStyle = 'rgba(255,214,160,' + a.toFixed(3) + ')'; o.beginPath(); o.roundRect ? o.roundRect(cx - gap * .36 + 3, yd - 10, gap * .72 - 6, 20, 10) : o.rect(cx - gap * .36 + 3, yd - 10, gap * .72 - 6, 20); o.fill(); }
+        if (a > .02) { o.fillStyle = 'rgba(' + ['255,80,85','102,241,140','90,150,255','255,214,160','202,235,255'][p] + ',' + a.toFixed(3) + ')'; o.beginPath(); o.roundRect ? o.roundRect(cx - gap * .36 + 3, yd - 10, gap * .72 - 6, 20, 10) : o.rect(cx - gap * .36 + 3, yd - 10, gap * .72 - 6, 20); o.fill(); }
       }
       ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = '#09090A'; ctx.fillRect(0, 0, cv.width, cv.height);
       glowPass(ctx, off, cv.width, cv.height, 7 * dpr);
@@ -257,5 +258,65 @@
     if (board) io.observe(board); if (flow) io.observe(flow); els.forEach(function (e) { io.observe(e); });
   }
 
-  hero(); lab(); reveal();
+  d.querySelectorAll('[data-lg-view]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      d.querySelectorAll('[data-lg-view]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      d.querySelectorAll('[data-lg-image]').forEach(function (im) { im.hidden = im.dataset.lgImage !== b.dataset.lgView; });
+    });
+  });
+  var quantity = d.querySelector('.lg-request input[type=number]');
+  if (quantity) {
+    var presets = d.querySelectorAll('[data-lg-qty]');
+    quantity.addEventListener('input', function () {
+      presets.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lgQty === quantity.value)); });
+    });
+    presets.forEach(function (b) {
+      b.addEventListener('click', function () {
+        quantity.value = b.dataset.lgQty;
+        quantity.dispatchEvent(new Event('input'));
+      });
+    });
+  }
+  // The key light follows the pointer. The two products have independent focal planes.
+  function depth() {
+    if (MODE !== 'full') return;
+    var planes = Array.from(d.querySelectorAll('.lg-photos, .lg-device'));
+    var raf = 0, active = null, x = 0, y = 0, aimX = 0, aimY = 0;
+    function queue() {
+      if (!raf && !isPaused() && !d.hidden) raf = requestAnimationFrame(paint);
+    }
+    function paint() {
+      raf = 0;
+      if (isPaused() || d.hidden) return;
+      x += (aimX - x) * .14; y += (aimY - y) * .14;
+      var boxes = planes.map(function (plane) { return plane.getBoundingClientRect(); });
+      planes.forEach(function (plane, i) {
+        var box = boxes[i];
+        if (box.bottom < 0 || box.top > innerHeight) return;
+        var travel = (innerHeight - box.top - box.bottom) / (innerHeight + box.height);
+        var u = active === plane ? x : 0, v = active === plane ? y : 0;
+        plane.style.setProperty('--dx', u.toFixed(3));
+        plane.style.setProperty('--dy', v.toFixed(3));
+        plane.style.setProperty('--drift', travel.toFixed(3));
+      });
+      if (Math.abs(aimX - x) + Math.abs(aimY - y) > .003) queue();
+    }
+    planes.forEach(function (plane) {
+      plane.addEventListener('pointermove', function (e) {
+        if (e.pointerType === 'touch') return;
+        var r = plane.getBoundingClientRect();
+        active = plane;
+        aimX = (e.clientX - r.left) / r.width * 2 - 1;
+        aimY = (e.clientY - r.top) / r.height * 2 - 1;
+        queue();
+      });
+      plane.addEventListener('pointerleave', function () { aimX = aimY = 0; queue(); });
+    });
+    window.addEventListener('scroll', queue, {passive:true});
+    window.addEventListener('resize', queue);
+    d.addEventListener('visibilitychange', queue);
+    new MutationObserver(queue).observe(B, {attributes:true, attributeFilter:['class']});
+    queue();
+  }
+  hero(); lab(); reveal(); depth();
 })();

@@ -1,6 +1,6 @@
 /* Reclame Fabriek website 2.5 · LUMIGRID page. Loaded only on /lumigrid/.
    Brand rules hold: Graphite + Paper carry the page, Lumen only for lit things on dark, no red except the header CTA.
-   One lit moment per screen: hero word switches on · board LEDs light once · the effect lab (user-driven). */
+   One lit moment per screen: hero word switches on · hardware gallery · the effect lab (user-driven). */
 
 /* hero: the word LUMIGRID made of LED pixels */
 .lg-hero{position:relative;background:#111214;color:var(--ink-on-dark);overflow:hidden}
@@ -28,26 +28,8 @@
 @media (max-width:900px){.lg-flow{grid-template-columns:1fr 1fr;row-gap:40px}.lg-flow::before,.lg-flow::after{display:none}}
 @media (max-width:560px){.lg-flow{grid-template-columns:1fr}}
 
-/* LEDNode board */
+/* Compact Rev E */
 .lg-node{align-items:center}
-.lg-board{margin:0}
-.lg-board svg{width:100%;height:auto;display:block}
-.lgb-pcb{fill:#24262B;stroke:#3A3B40;stroke-width:2}
-.lgb-traces path{fill:none;stroke:#3F4147;stroke-width:2}
-.lgb-chip{fill:#17181B;stroke:#4A4C52;stroke-width:1.5}
-.lgb-pca{fill:#17181B;stroke:#4A4C52;stroke-width:1.5}
-.lgb-c{fill:var(--paper);font:600 22px var(--f-head);text-anchor:middle;letter-spacing:.06em}
-.lgb-cs{fill:var(--alu);font:500 12px var(--f-body);text-anchor:middle;letter-spacing:.08em}
-.lgb-g{fill:var(--alu);font:600 12px var(--f-body);letter-spacing:.14em;text-transform:uppercase}
-.lgb-l{fill:var(--ink-2-on-dark);font:600 14px var(--f-head);text-anchor:middle;letter-spacing:.04em}
-.lgb-term{fill:#0F1012;stroke:#55585F;stroke-width:1.5}
-.lgb-wifi path{fill:none;stroke:var(--alu);stroke-width:2.5;stroke-linecap:round}.lgb-wifi circle{fill:var(--alu)}
-.lgb-led{fill:#3A3B40;stroke:#55585F;stroke-width:1}
-.lg-board.lit .lgb-led{fill:var(--lumen);stroke:#FFE2B0;filter:drop-shadow(0 0 5px rgba(255,181,71,.85))}
-.lg-board.lit .lgb-traces path{stroke:#5A5238}
-.js .motion-full .lg-board .lgb-led,.js .motion-calm .lg-board .lgb-led{transition:fill .25s,stroke .25s,filter .25s}
-.js .motion-full .lg-board.lit .lgb-t,.js .motion-calm .lg-board.lit .lgb-t{--d:calc(var(--i) * 70ms)}
-.js .motion-full .lg-board.lit .lgb-led,.js .motion-calm .lg-board.lit .lgb-led{transition-delay:var(--d,0ms)}
 .lg-specs{margin:26px 0 20px;border-top:1px solid var(--line-dark)}
 .lg-specs div{display:grid;grid-template-columns:minmax(120px,32%) 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line-dark)}
 .lg-specs dt{font:600 .8rem/1.4 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2-on-dark);padding-top:2px}
@@ -115,4 +97,93 @@
 
 /* motion off / reduced: everything still and complete */
 .motion-off .lg-flow::after{transform:scaleX(1)}
-@media (prefers-reduced-motion:reduce){.lg-flow::after{transform:scaleX(1);transition:none!important}.lg-board .lgb-led{transition:none!important}}
+@media (prefers-reduced-motion:reduce){.lg-flow::after{transform:scaleX(1);transition:none!important}[data-lg-image]{transition:none!important}}
+
+/* Prototype gallery and request handoff */
+.pg-lumigrid .lg-hero-in{padding-block:26px clamp(48px,5vw,86px)}
+.lg-intro,.lg-volume{display:grid;grid-template-columns: .92fr 1.08fr;align-items:center;gap:clamp(28px,5vw,76px)}
+.lg-intro{margin-top:clamp(24px,3vw,54px)}
+.lg-copy,.lg-deck,.lg-handset>*,.lg-node>*{min-width:0}
+.lg-mark{margin-block:14px 26px}
+.lg-hero .lg-h1{font-size:clamp(2rem,7vw,7.5rem)}
+.lg-hero .lg-tag{text-wrap:balance;font-size:clamp(1.7rem,2.7vw,3rem);line-height:1.04}
+.lg-hero .lead{max-width:36em;font-size:clamp(1.03rem,1.3vw,1.28rem);line-height:1.54}
+.lg-deck{padding:7px;background:#25272a;border-radius:26px;box-shadow:0 24px 64px #0003,inset 0 1px 0 #ffffff17}
+.lg-photos{aspect-ratio:7/5;background:radial-gradient(ellipse,#f1f3f5,#b6c1cb);border-radius:20px;overflow:hidden}
+.lg-photos img{display:block;width:100%;height:100%;object-fit:contain}
+.lg-photos [hidden]{display:none}
+.lg-controls,.lg-controls>div,.lg-presets{display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+.lg-controls{justify-content:space-between;padding:10px 7px 4px 13px;color:#cbd1d7;font-size:.81rem}
+.lg-controls button,.lg-presets button{border:0;cursor:pointer;background:transparent;color:#e3e7ec;padding:10px 13px;min-height:44px;font:inherit;border-radius:13px;transition:background .22s var(--ease),color .22s var(--ease)}
+.lg-controls button:hover,.lg-presets button:hover{background:#ffffff1a}
+.lg-controls button[aria-pressed=true],.lg-presets button[aria-pressed=true]{color:#111214;background:var(--lumen)}
+.lg-device{position:relative;isolation:isolate;border-radius:34px;background:radial-gradient(ellipse at 42% 34%,#fdfefe,#cad2d8 75%,#9faab5);box-shadow:inset 0 1px 0 #ffffff66}
+.lg-device img{display:block;width:100%;height:auto;filter:drop-shadow(0 22px 15px #10182240)}
+.lg-node .lg-device{position:sticky;top:106px;align-self:start}
+.lg-handset{align-items:center}
+.lg-handset h2{font-size:clamp(5rem,9vw,10rem);line-height:.96;margin-bottom:18px}
+.lg-handset h3{margin:0 0 18px;text-wrap:balance}
+.lg-hardware{padding-block:19px;border-block:1px solid var(--line);margin:24px 0 28px;font-weight:600}
+.lg-handset .btn{background:var(--lumen);color:#111214}
+.lg-handset .btn:hover{background:#ffcb78}
+.lg-guide{display:inline-flex;align-items:center;gap:8px;color:var(--lumen);margin-top:16px;text-decoration:underline;text-underline-offset:5px}
+.lg-specs dd{overflow-wrap:anywhere}
+.lg-volume{grid-template-columns:1.1fr 1fr}
+.lg-request{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px 12px;background:#222428;border-radius:24px;padding:clamp(18px,3vw,36px);color:#e6ebef;box-shadow:inset 0 1px 0 #ffffff21}
+.lg-request label{font-size:.92rem;font-weight:600;min-width:0}
+.lg-request select,.lg-request input{display:block;width:100%;margin-top:8px;font-size:1rem;color:#101214;background:#fff;border:0;border-radius:10px;padding:12px 9px;min-height:48px}
+.lg-presets,.lg-request>.btn{grid-column:1/-1}
+.lg-presets button{flex:1;background:#ffffff0b}
+#volume,#lab,#node,#r10{scroll-margin-top:100px}
+@media(min-width:901px) and (prefers-reduced-motion:no-preference){
+ .motion-full:not(.paused) .lg-photos>[data-lg-image]{animation:lg-focus .44s cubic-bezier(.16,1,.3,1)}
+ @keyframes lg-focus{from{opacity:.55;transform:scale(1.035)}to{opacity:1;transform:none}}
+}
+@media(max-width:900px){
+ .lg-intro,.lg-volume,.lg-node,.lg-handset{grid-template-columns:minmax(0,1fr)}
+ .lg-node .lg-device{position:relative;top:auto}
+ .lg-mark{max-width:510px;margin-block:8px 18px}
+ .lg-controls{padding:6px 0 0;justify-content:center}
+ .lg-controls>span{display:none}
+ .lg-controls button{padding-inline:10px}
+ .lg-device{max-width:550px;margin:auto}
+ .lg-hero .lead{margin-bottom:20px}
+}
+@media(max-width:450px){
+ .lg-request{grid-template-columns:1fr}
+ .lg-presets{display:grid;grid-template-columns:repeat(4,1fr)}
+ .lg-presets button{padding-inline:4px}
+ .lg-hero .hero-act{gap:9px}
+ .lg-hero .hero-act .btn{padding-inline:14px;font-size:.94rem}
+ .lg-specs div{grid-template-columns:minmax(0,36%) 1fr;gap:12px;overflow-wrap:anywhere}
+}
+
+/* Two separate, transparent Cycles renders share the illuminated stage. */
+.lg-photos,.lg-device{position:relative;isolation:isolate;overflow:hidden;--dx:0;--dy:0;--drift:0}
+.lg-photos{background:#16191d}
+.lg-photos>[data-lg-image=exploded]{background:radial-gradient(ellipse,#f1f3f5,#8f9ca8)}
+.lg-pair{position:absolute;inset:0;isolation:isolate;background:
+ radial-gradient(ellipse 52% 64% at 73% 36%,#7edcd966,transparent),
+ radial-gradient(ellipse 58% 65% at 27% 64%,#ed91326b,transparent),
+ linear-gradient(132deg,#191d23,#29333d 60%,#11161b)}
+.lg-pair:before{content:"";position:absolute;inset:-10%;background:radial-gradient(#fff3 .85px,transparent 1.15px) center/16px 16px;mask-image:linear-gradient(125deg,#000,transparent 52%,#000)}
+.lg-photos .lg-pair img{position:absolute;height:auto;filter:drop-shadow(0 16px 10px #0008)}
+.lg-pair img:first-child{width:63%;left:-6%;top:5%}
+.lg-pair img+img{width:74%;right:-9%;top:-4%}
+.lg-pair:after,.lg-device:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 45% 55% at calc(50% + 50% * var(--dx)) calc(30% + 45% * var(--dy)),#ffffff1c,transparent)}
+@media(prefers-reduced-motion:no-preference){
+ .motion-full .lg-pair:before{transform:translate(calc(-6px * var(--dx)),calc(-30px * var(--drift)))}
+ .motion-full .lg-pair img:first-child{transform:perspective(900px) translate(calc(5px * var(--dx)),calc(-5% * var(--drift) + 4px * var(--dy))) rotateY(calc(5deg * var(--dx))) rotateX(calc(-5deg * var(--dy)))}
+ .motion-full .lg-pair img+img,.motion-full .lg-device img{transform:perspective(950px) translate(calc(11px * var(--dx)),calc(5% * var(--drift) + 8px * var(--dy))) rotateY(calc(8deg * var(--dx))) rotateX(calc(-7deg * var(--dy))) rotateZ(calc(3deg * var(--drift)))}
+ .motion-full .lg-pair:after,.motion-full .lg-device:after{background:
+ radial-gradient(ellipse 50% 62% at calc(50% + 50% * var(--dx)) calc(30% + 45% * var(--dy)),#ffffff25,transparent),
+ linear-gradient(115deg,transparent 38%,#e2feff1f 49%,transparent 60%) 95% 0/300% 100%}
+ .motion-full .lg-pair:after{animation:lg-gleam 1.7s .3s ease-in-out both}
+ .motion-full.paused .lg-pair:after{animation-play-state:paused}
+ @keyframes lg-gleam{to{background-position:0 0,5% 0}}
+}
+
+@media(max-width:600px){
+ .lg-pair img+img{width:72%;right:-5%;top:-3%}
+ .lg-pair img:first-child{width:60%;left:-6%}
+}

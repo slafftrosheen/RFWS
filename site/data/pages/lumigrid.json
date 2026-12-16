@@ -1,30 +1,30 @@
 {
  "seo": {
   "title": {
-   "en": "LUMIGRID lighting control and LEDNode controller",
-   "lv": "LUMIGRID apgaismojuma vadība un LEDNode kontrolleris",
-   "ru": "Управление светом LUMIGRID и контроллер LEDNode",
-   "nl": "LUMIGRID-lichtsturing en LEDNode-controller",
-   "de": "LUMIGRID-Lichtsteuerung und LEDNode-Controller",
-   "sv": "LUMIGRID ljusstyrning och LEDNode-styrenhet"
+   "en": "LumiGrid Compact Rev E + R10",
+   "lv": "LumiGrid Compact Rev E + R10",
+   "ru": "LumiGrid Compact Rev E + R10",
+   "nl": "LumiGrid Compact Rev E + R10",
+   "de": "LumiGrid Compact Rev E + R10",
+   "sv": "LumiGrid Compact Rev E + R10"
   },
   "description": {
-   "en": "LUMIGRID by Reclame Fabriek: the LEDNode controller drives 8 pixel strips and 8 dimmers with 24 effects, scenes and schedules from a browser on your local network.",
-   "lv": "Reclame Fabriek LUMIGRID: LEDNode kontrolleris vada 8 pikseļu lentes un 8 regulatorus ar 24 efektiem, ainām un grafikiem no pārlūka lokālajā tīklā.",
-   "ru": "LUMIGRID от Reclame Fabriek: контроллер LEDNode управляет 8 пиксельными лентами и 8 диммерами — 24 эффекта, сцены и расписания из браузера в локальной сети.",
-   "nl": "LUMIGRID van Reclame Fabriek: de LEDNode-controller stuurt 8 pixelstrips en 8 dimmers aan met 24 effecten, scènes en schema’s vanuit een browser in uw netwerk.",
-   "de": "LUMIGRID von Reclame Fabriek: Der LEDNode-Controller steuert 8 Pixelstreifen und 8 Dimmer mit 24 Effekten, Szenen und Zeitplänen im Browser im lokalen Netz.",
-   "sv": "LUMIGRID från Reclame Fabriek: LEDNode-styrenheten driver 8 pixelslingor och 8 dimmers med 24 effekter, scener och scheman från en webbläsare i ditt nätverk."
+   "en": "Control five pixel strips and five PWM channels over local Wi-Fi. Explore the Compact controller, R10 remote and 24 effects. Request a project quote.",
+   "lv": "Vadiet piecas pikseļu lentes un piecus PWM kanālus vietējā Wi-Fi tīklā. Iepazīstiet Compact, R10 pulti un 24 efektus. Pieprasiet piedāvājumu.",
+   "ru": "Пять пиксельных лент и пять каналов ШИМ в локальной сети Wi-Fi. Оцените Compact, пульт R10 и 24 эффекта. Запросите расчёт.",
+   "nl": "Bedien vijf pixelstrips en vijf PWM-kanalen via lokale wifi. Ontdek Compact, de R10 en 24 effecten. Vraag een offerte aan.",
+   "de": "Fünf Pixelstreifen und fünf PWM-Kanäle im lokalen WLAN steuern. Compact, R10 und 24 Effekte entdecken und Angebot anfordern.",
+   "sv": "Styr fem pixelslingor och fem PWM-kanaler via lokalt wifi. Upptäck Compact, R10 och 24 effekter. Be om offert."
   }
  },
  "head": {
   "kicker": {
-   "en": "Signage Research · made in Daugavpils",
-   "lv": "Signage Research · ražots Daugavpilī",
-   "ru": "Signage Research · сделано в Даугавпилсе",
-   "nl": "Signage Research · gemaakt in Daugavpils",
-   "de": "Signage Research · made in Daugavpils",
-   "sv": "Signage Research · tillverkad i Daugavpils"
+   "en": "Compact Rev E   /   R10",
+   "lv": "Compact Rev E   /   R10",
+   "ru": "Compact Rev E   /   R10",
+   "nl": "Compact Rev E   /   R10",
+   "de": "Compact Rev E   /   R10",
+   "sv": "Compact Rev E   /   R10"
   },
   "title": {
    "en": "LUMIGRID",
@@ -35,36 +35,36 @@
    "sv": "LUMIGRID"
   },
   "tagline": {
-   "en": "Light that knows its cue.",
-   "lv": "Gaisma, kas zina savu brīdi.",
-   "ru": "Свет, который знает свой выход.",
-   "nl": "Licht dat zijn moment kent.",
-   "de": "Licht, das seinen Einsatz kennt.",
-   "sv": "Ljus som vet när det är dags."
+   "en": "One sign. A different look after dark.",
+   "lv": "Viena izkārtne. Cits izskats vakarā.",
+   "ru": "Одна вывеска. Новый облик с наступлением темноты.",
+   "nl": "Eén gevel. Een andere uitstraling na zonsondergang.",
+   "de": "Ein Schild. Ein neuer Look am Abend.",
+   "sv": "En skylt. Ett nytt uttryck efter mörkrets inbrott."
   },
   "lead": {
-   "en": "Our own lighting control for signs. The LEDNode controller runs the LUMIGRID firmware: 16 outputs for pixel strips and dimmable light, saved scenes and schedules, all controlled from a browser on site.",
-   "lv": "Mūsu pašu apgaismojuma vadība izkārtnēm. LEDNode kontrolleris darbina LUMIGRID programmatūru: 16 izejas pikseļu lentēm un regulējamai gaismai, saglabātas ainas un grafiki, viss vadāms no pārlūka uz vietas.",
-   "ru": "Наше собственное управление светом для вывесок. Контроллер LEDNode работает на прошивке LUMIGRID: 16 выходов для пиксельных лент и диммируемого света, сохранённые сцены и расписания, управление из браузера прямо на объекте.",
-   "nl": "Onze eigen lichtsturing voor signing. De LEDNode-controller draait de LUMIGRID-firmware: 16 uitgangen voor pixelstrips en dimbaar licht, opgeslagen scènes en schema’s, alles te bedienen vanuit een browser ter plaatse.",
-   "de": "Unsere eigene Lichtsteuerung für Werbeanlagen. Der LEDNode-Controller läuft mit der LUMIGRID-Firmware: 16 Ausgänge für Pixelstreifen und dimmbares Licht, gespeicherte Szenen und Zeitpläne, bedient im Browser vor Ort.",
-   "sv": "Vår egen ljusstyrning för skyltar. LEDNode-styrenheten kör LUMIGRID-firmwaren: 16 utgångar för pixelslingor och dimbart ljus, sparade scener och scheman, allt styrt från en webbläsare på plats."
+   "en": "Animate the lettering, dim the halo and schedule the change for closing time. One Compact controls five pixel strips and five PWM channels from a local browser.",
+   "lv": "Animējiet burtus, pieklusiniet fona gaismu un ieplānojiet maiņu slēgšanas laikā. Ar vienu Compact pārlūkā vadiet piecas pikseļu lentes un piecus PWM kanālus.",
+   "ru": "Анимируйте буквы, приглушите контражур и задайте смену сцены на время закрытия. Один Compact управляет пятью пиксельными лентами и пятью каналами ШИМ из браузера в локальной сети.",
+   "nl": "Laat de letters bewegen, dim de gloed en plan een scène voor sluitingstijd. Met één Compact bedien je vijf pixelstrips en vijf PWM-kanalen via je lokale browser.",
+   "de": "Buchstaben animieren, den Lichtkranz dimmen und zum Ladenschluss die Szene wechseln. Ein Compact steuert fünf Pixelstreifen und fünf PWM-Kanäle im lokalen Browser.",
+   "sv": "Animera bokstäverna, dämpa bakgrundsljuset och byt scen vid stängning. En Compact styr fem pixelslingor och fem PWM-kanaler i en lokal webbläsare."
   },
   "button": {
-   "en": "Plan a lit sign",
-   "lv": "Plānot izgaismotu izkārtni",
-   "ru": "Спланировать световую вывеску",
-   "nl": "Verlichte signing plannen",
-   "de": "Leuchtwerbung planen",
-   "sv": "Planera en ljusskylt"
+   "en": "Request a quote",
+   "lv": "Pieprasīt piedāvājumu",
+   "ru": "Запросить расчёт",
+   "nl": "Offerte aanvragen",
+   "de": "Angebot anfordern",
+   "sv": "Be om offert"
   },
   "button2": {
-   "en": "See the controller",
-   "lv": "Apskatīt kontrolleri",
-   "ru": "Посмотреть контроллер",
-   "nl": "Bekijk de controller",
-   "de": "Zum Controller",
-   "sv": "Se styrenheten"
+   "en": "Try the effects",
+   "lv": "Izmēģināt efektus",
+   "ru": "Проверить эффекты",
+   "nl": "Probeer de effecten",
+   "de": "Effekte testen",
+   "sv": "Prova effekterna"
   },
   "canvas": {
    "en": "The word LUMIGRID drawn in LED pixels that switch on",
@@ -78,14 +78,14 @@
  "stats": {
   "items": [
    {
-    "value": "16",
+    "value": "10",
     "label": {
-     "en": "outputs per LEDNode",
-     "lv": "izejas vienā LEDNode",
-     "ru": "выходов на один LEDNode",
-     "nl": "uitgangen per LEDNode",
-     "de": "Ausgänge pro LEDNode",
-     "sv": "utgångar per LEDNode"
+     "en": "outputs per Compact",
+     "lv": "izejas vienā Compact",
+     "ru": "выходов на Compact",
+     "nl": "uitgangen per Compact",
+     "de": "Ausgänge je Compact",
+     "sv": "utgångar per Compact"
     }
    },
    {
@@ -171,20 +171,20 @@
    {
     "icon": "controller",
     "title": {
-     "en": "LEDNode",
-     "lv": "LEDNode",
-     "ru": "LEDNode",
-     "nl": "LEDNode",
-     "de": "LEDNode",
-     "sv": "LEDNode"
+     "en": "Compact Rev E",
+     "lv": "Compact Rev E",
+     "ru": "Compact Rev E",
+     "nl": "Compact Rev E",
+     "de": "Compact Rev E",
+     "sv": "Compact Rev E"
     },
     "text": {
-     "en": "One controller inside the sign or its cabinet drives up to 16 outputs: 8 pixel strips and 8 dimmable channels.",
-     "lv": "Viens kontrolleris izkārtnē vai tās skapī vada līdz 16 izejām: 8 pikseļu lentes un 8 regulējamus kanālus.",
-     "ru": "Один контроллер в вывеске или её шкафу управляет 16 выходами: 8 пиксельных лент и 8 диммируемых каналов.",
-     "nl": "Eén controller in de signing of de kast stuurt tot 16 uitgangen aan: 8 pixelstrips en 8 dimbare kanalen.",
-     "de": "Ein Controller in der Anlage oder ihrem Schaltschrank steuert bis zu 16 Ausgänge: 8 Pixelstreifen und 8 dimmbare Kanäle.",
-     "sv": "En styrenhet i skylten eller dess skåp driver upp till 16 utgångar: 8 pixelslingor och 8 dimbara kanaler."
+     "en": "Run moving pixels alongside a steady halo. Give each light source its own level.",
+     "lv": "Apvienojiet kustīgus pikseļus un vienmērīgu fona gaismu. Regulējiet katru avotu atsevišķi.",
+     "ru": "Сочетайте бегущие пиксели и ровный контражур. Настройте яркость каждого источника.",
+     "nl": "Combineer bewegende pixels met een vaste gloed. Stel elke lichtbron apart in.",
+     "de": "Laufende Pixel mit konstantem Hintergrundlicht kombinieren. Jede Lichtquelle einzeln regeln.",
+     "sv": "Kombinera rörliga pixlar med ett fast sken. Justera varje ljuskälla för sig."
     }
    },
    {
@@ -217,12 +217,12 @@
      "sv": "Fler noder, mer ljus"
     },
     "text": {
-     "en": "Several LEDNodes on one network can play matching shows, and a lighting desk can take over through Art-Net or sACN.",
-     "lv": "Vairāki LEDNode vienā tīklā var atskaņot saskaņotas programmas, un gaismas pults var pārņemt vadību caur Art-Net vai sACN.",
-     "ru": "Несколько LEDNode в одной сети играют согласованные шоу, а световой пульт может взять управление через Art-Net или sACN.",
-     "nl": "Meerdere LEDNodes in één netwerk spelen bij elkaar passende shows, en een lichttafel kan het overnemen via Art-Net of sACN.",
-     "de": "Mehrere LEDNodes in einem Netz spielen abgestimmte Shows, und ein Lichtpult kann per Art-Net oder sACN übernehmen.",
-     "sv": "Flera LEDNoder i samma nätverk kan spela matchande shower, och ett ljusbord kan ta över via Art-Net eller sACN."
+     "en": "Several Compact controllers on one network can play matching shows, and a lighting desk can take over through Art-Net or sACN.",
+     "lv": "Vairāki Compact vienā tīklā var atskaņot saskaņotas programmas, un gaismas pults var pārņemt vadību caur Art-Net vai sACN.",
+     "ru": "Несколько Compact в одной сети играют согласованные шоу, а световой пульт может взять управление через Art-Net или sACN.",
+     "nl": "Meerdere Compact in één netwerk spelen bij elkaar passende shows, en een lichttafel kan het overnemen via Art-Net of sACN.",
+     "de": "Mehrere Compact in einem Netz spielen abgestimmte Shows, und ein Lichtpult kann per Art-Net oder sACN übernehmen.",
+     "sv": "Flera Compactr i samma nätverk kan spela matchande shower, och ett ljusbord kan ta över via Art-Net eller sACN."
     }
    }
   ]
@@ -237,15 +237,15 @@
    "sv": "Styrenheten"
   },
   "title": {
-   "en": "LEDNode",
-   "lv": "LEDNode",
-   "ru": "LEDNode",
-   "nl": "LEDNode",
-   "de": "LEDNode",
-   "sv": "LEDNode"
+   "en": "Compact Rev E",
+   "lv": "Compact Rev E",
+   "ru": "Compact Rev E",
+   "nl": "Compact Rev E",
+   "de": "Compact Rev E",
+   "sv": "Compact Rev E"
   },
   "text": {
-   "en": "A compact ESP32 controller that runs LUMIGRID. One board mixes two kinds of light: animated pixel strips and classic dimmable LED.",
+   "en": "Animate the lettering and dim the backlight independently. The same ESP32 controller runs both from a single saved scene.",
    "lv": "Kompakts ESP32 kontrolleris, kas darbina LUMIGRID. Viena plate apvieno divus gaismas veidus: animētas pikseļu lentes un klasisku regulējamu LED.",
    "ru": "Компактный контроллер на ESP32 с прошивкой LUMIGRID. Одна плата сочетает два вида света: анимированные пиксельные ленты и классический диммируемый LED.",
    "nl": "Een compacte ESP32-controller met LUMIGRID. Eén bord combineert twee soorten licht: geanimeerde pixelstrips en klassieke dimbare LED.",
@@ -263,12 +263,12 @@
      "sv": "Pixelutgångar"
     },
     "value": {
-     "en": "8 (A1–A8) · WS2812 RGB or SK6812 RGBW · up to 256 pixels each",
-     "lv": "8 (A1–A8) · WS2812 RGB vai SK6812 RGBW · līdz 256 pikseļiem katrā",
-     "ru": "8 (A1–A8) · WS2812 RGB или SK6812 RGBW · до 256 пикселей на каждом",
-     "nl": "8 (A1–A8) · WS2812 RGB of SK6812 RGBW · tot 256 pixels per uitgang",
-     "de": "8 (A1–A8) · WS2812 RGB oder SK6812 RGBW · bis zu 256 Pixel je Ausgang",
-     "sv": "8 (A1–A8) · WS2812 RGB eller SK6812 RGBW · upp till 256 pixlar var"
+     "en": "5 × A1–A5 · WS2812 RGB / SK6812 RGBW · 256 px max. / lane",
+     "lv": "5 × A1–A5 · WS2812 RGB / SK6812 RGBW · līdz 256 px katrai",
+     "ru": "5 × A1–A5 · WS2812 RGB / SK6812 RGBW · до 256 пикселей на выход",
+     "nl": "5 × A1–A5 · WS2812 RGB / SK6812 RGBW · tot 256 pixels per uitgang",
+     "de": "5 × A1–A5 · WS2812 RGB / SK6812 RGBW · bis zu 256 Pixel je Ausgang",
+     "sv": "5 × A1–A5 · WS2812 RGB / SK6812 RGBW · upp till 256 pixlar per utgång"
     }
    },
    {
@@ -281,12 +281,30 @@
      "sv": "Dimmerutgångar"
     },
     "value": {
-     "en": "8 (P1–P8) · independent PWM channels",
-     "lv": "8 (P1–P8) · neatkarīgi PWM kanāli",
-     "ru": "8 (P1–P8) · независимые ШИМ-каналы",
-     "nl": "8 (P1–P8) · onafhankelijke PWM-kanalen",
-     "de": "8 (P1–P8) · unabhängige PWM-Kanäle",
-     "sv": "8 (P1–P8) · oberoende PWM-kanaler"
+     "en": "5 × P1–P5 · R / G / B / WW / CW · LEDC 12-bit · 1 kHz",
+     "lv": "5 × P1–P5 · R / G / B / WW / CW · LEDC 12-bit · 1 kHz",
+     "ru": "5 × P1–P5 · R / G / B / WW / CW · LEDC 12-bit · 1 kHz",
+     "nl": "5 × P1–P5 · R / G / B / WW / CW · LEDC 12-bit · 1 kHz",
+     "de": "5 × P1–P5 · R / G / B / WW / CW · LEDC 12-bit · 1 kHz",
+     "sv": "5 × P1–P5 · R / G / B / WW / CW · LEDC 12-bit · 1 kHz"
+    }
+   },
+   {
+    "label": {
+     "en": "Supply",
+     "lv": "Barošana",
+     "ru": "Питание",
+     "nl": "Voeding",
+     "de": "Versorgung",
+     "sv": "Matning"
+    },
+    "value": {
+     "en": "5 / 12 / 24 V DC",
+     "lv": "5 / 12 / 24 V DC",
+     "ru": "5 / 12 / 24 V DC",
+     "nl": "5 / 12 / 24 V DC",
+     "de": "5 / 12 / 24 V DC",
+     "sv": "5 / 12 / 24 V DC"
     }
    },
    {
@@ -299,12 +317,12 @@
      "sv": "Processor"
     },
     "value": {
-     "en": "ESP32 · 8 MB flash",
-     "lv": "ESP32 · 8 MB zibatmiņa",
-     "ru": "ESP32 · 8 МБ флеш-памяти",
-     "nl": "ESP32 · 8 MB flash",
-     "de": "ESP32 · 8 MB Flash",
-     "sv": "ESP32 · 8 MB flash"
+     "en": "ESP32-WROOM-32UE-N8 · 8 MB",
+     "lv": "ESP32-WROOM-32UE-N8 · 8 MB",
+     "ru": "ESP32-WROOM-32UE-N8 · 8 MB",
+     "nl": "ESP32-WROOM-32UE-N8 · 8 MB",
+     "de": "ESP32-WROOM-32UE-N8 · 8 MB",
+     "sv": "ESP32-WROOM-32UE-N8 · 8 MB"
     }
    },
    {
@@ -396,15 +414,33 @@
      "de": "Ausgänge bleiben aus, bis der Controller bereit ist, dann Sanftstart in 0,5 s",
      "sv": "Utgångarna är avstängda tills styrenheten är redo och mjukstartar sedan på 0,5 s"
     }
+   },
+   {
+    "label": {
+     "en": "Case",
+     "lv": "Korpuss",
+     "ru": "Корпус",
+     "nl": "Behuizing",
+     "de": "Gehäuse",
+     "sv": "Hölje"
+    },
+    "value": {
+     "en": "72 × 76.2 × 24.6 mm",
+     "lv": "72 × 76.2 × 24.6 mm",
+     "ru": "72 × 76.2 × 24.6 mm",
+     "nl": "72 × 76.2 × 24.6 mm",
+     "de": "72 × 76.2 × 24.6 mm",
+     "sv": "72 × 76.2 × 24.6 mm"
+    }
    }
   ],
   "note": {
-   "en": "LEDNode is the controller. Power supplies, wiring and fusing are chosen for each installation, and the firmware keeps a power estimate for every output and supply.",
-   "lv": "LEDNode ir kontrolleris. Barošanas blokus, vadus un drošinātājus izvēlas katrai instalācijai, un programmatūra aprēķina jaudu katrai izejai un barošanas avotam.",
-   "ru": "LEDNode — это контроллер. Блоки питания, проводку и предохранители подбирают под каждую установку, а прошивка ведёт расчёт мощности по каждому выходу и источнику.",
-   "nl": "LEDNode is de controller. Voedingen, bekabeling en zekeringen worden per installatie gekozen, en de firmware houdt per uitgang en voeding een vermogensschatting bij.",
-   "de": "LEDNode ist der Controller. Netzteile, Verkabelung und Absicherung werden für jede Anlage gewählt, und die Firmware schätzt die Leistung je Ausgang und Netzteil.",
-   "sv": "LEDNode är styrenheten. Nätaggregat, kablage och säkringar väljs för varje installation, och firmwaren håller en effektuppskattning för varje utgång och aggregat."
+   "en": "Prototype · 1.0.0-rev-e.1 · 50 × 71 mm PCB. Use Rev E firmware only. Specify a separate supply and protection for the LEDs.",
+   "lv": "Prototips · 1.0.0-rev-e.1 · 50 × 71 mm plate. Tikai Rev E programmaparatūra. LED vajag atsevišķu barošanu un aizsardzību.",
+   "ru": "Прототип · 1.0.0-rev-e.1 · плата 50 × 71 мм. Только прошивка Rev E. Для лент нужны отдельное питание и защита.",
+   "nl": "Prototype · 1.0.0-rev-e.1 · printplaat 50 × 71 mm. Alleen Rev E-firmware. Kies aparte voeding en beveiliging voor de leds.",
+   "de": "Prototyp · 1.0.0-rev-e.1 · Platine 50 × 71 mm. Nur Rev-E-Firmware verwenden. LEDs separat versorgen und absichern.",
+   "sv": "Prototyp · 1.0.0-rev-e.1 · kretskort 50 × 71 mm. Använd endast Rev E-firmware. Ge lysdioderna separat matning och skydd."
   },
   "strips": {
    "en": "Pixel strips",
@@ -423,12 +459,12 @@
    "sv": "Dimmers"
   },
   "figure": {
-   "en": "Drawing of the LEDNode board: 8 pixel outputs, 8 dimmer outputs and the ESP32 module",
-   "lv": "LEDNode plates zīmējums: 8 pikseļu izejas, 8 regulējamās izejas un ESP32 modulis",
-   "ru": "Схема платы LEDNode: 8 пиксельных выходов, 8 диммерных выходов и модуль ESP32",
-   "nl": "Tekening van het LEDNode-bord: 8 pixeluitgangen, 8 dimuitgangen en de ESP32-module",
-   "de": "Zeichnung der LEDNode-Platine: 8 Pixelausgänge, 8 Dimmerausgänge und das ESP32-Modul",
-   "sv": "Ritning av LEDNode-kortet: 8 pixelutgångar, 8 dimmerutgångar och ESP32-modulen"
+   "en": "Compact Rev E · 72 × 76.2 × 24.6 mm",
+   "lv": "Compact Rev E · 72 × 76.2 × 24.6 mm",
+   "ru": "Compact Rev E · 72 × 76.2 × 24.6 mm",
+   "nl": "Compact Rev E · 72 × 76.2 × 24.6 mm",
+   "de": "Compact Rev E · 72 × 76.2 × 24.6 mm",
+   "sv": "Compact Rev E · 72 × 76.2 × 24.6 mm"
   }
  },
  "lab": {
@@ -449,20 +485,20 @@
    "sv": "24 effekter, direkt från firmwaren"
   },
   "text": {
-   "en": "Pick an effect and a palette. Your browser draws all 16 outputs with the same maths the controller uses.",
-   "lv": "Izvēlieties efektu un paleti. Jūsu pārlūks zīmē visas 16 izejas ar tiem pašiem aprēķiniem, ko izmanto kontrolleris.",
-   "ru": "Выберите эффект и палитру. Браузер рисует все 16 выходов по тем же формулам, что и контроллер.",
-   "nl": "Kies een effect en een palet. Uw browser tekent alle 16 uitgangen met dezelfde berekening als de controller.",
-   "de": "Wählen Sie einen Effekt und eine Palette. Ihr Browser zeichnet alle 16 Ausgänge mit derselben Mathematik wie der Controller.",
-   "sv": "Välj en effekt och en palett. Din webbläsare ritar alla 16 utgångar med samma matematik som styrenheten."
+   "en": "Pick a palette and change the speed. See five pixel strips move above five dimmer channels.",
+   "lv": "Izvēlieties paleti un ātrumu. Piecas pikseļu lentes virs pieciem PWM kanāliem.",
+   "ru": "Выберите палитру и скорость. Сверху пять пиксельных лент, снизу пять каналов ШИМ.",
+   "nl": "Kies een palet en pas het tempo aan. Vijf pixelstrips bewegen boven vijf dimkanalen.",
+   "de": "Palette wählen und Tempo ändern. Oben laufen fünf Pixelstreifen, darunter fünf Dimmerkanäle.",
+   "sv": "Välj palett och tempo. Fem pixelslingor rör sig ovanför fem dimmerkanaler."
   },
   "note": {
-   "en": "An illustration in your browser, not a connection to a controller. Real colour and brightness depend on the LEDs and the power supply. The eight strips run one effect, each a little later than the one above.",
-   "lv": "Ilustrācija jūsu pārlūkā, nevis savienojums ar kontrolleri. Īstā krāsa un spilgtums ir atkarīgi no LED un barošanas. Astoņas lentes rāda vienu efektu, katra nedaudz vēlāk par iepriekšējo.",
-   "ru": "Это иллюстрация в браузере, а не связь с контроллером. Настоящие цвет и яркость зависят от светодиодов и блока питания. Восемь лент играют один эффект, каждая чуть позже предыдущей.",
-   "nl": "Een illustratie in uw browser, geen verbinding met een controller. Echte kleur en helderheid hangen af van de LED’s en de voeding. De acht strips spelen één effect, elk iets later dan de vorige.",
-   "de": "Eine Darstellung im Browser, keine Verbindung zu einem Controller. Echte Farbe und Helligkeit hängen von den LEDs und dem Netzteil ab. Die acht Streifen spielen einen Effekt, jeder etwas später als der vorige.",
-   "sv": "En illustration i webbläsaren, ingen anslutning till en styrenhet. Verklig färg och ljusstyrka beror på lysdioderna och nätaggregatet. De åtta slingorna spelar en effekt, var och en lite senare än den ovan."
+   "en": "Browser simulation with staggered starts. Actual LEDs and power supplies affect the result.",
+   "lv": "Pārlūka simulācija ar nobīdi laikā. Rezultāts atkarīgs no LED un barošanas avota.",
+   "ru": "Симуляция в браузере со сдвигом по времени. Результат зависит от светодиодов и питания.",
+   "nl": "Browsersimulatie met verschoven starttijden. Leds en voeding bepalen het resultaat.",
+   "de": "Browsersimulation mit zeitversetztem Start. LEDs und Netzteil beeinflussen das Ergebnis.",
+   "sv": "Simulering med förskjuten start. Lysdioder och strömförsörjning påverkar resultatet."
   },
   "l_effect": {
    "en": "Effect",
@@ -505,28 +541,28 @@
    "sv": "Gjord för pixelslingor"
   },
   "l_strips": {
-   "en": "Pixel strips A1–A8",
-   "lv": "Pikseļu lentes A1–A8",
-   "ru": "Пиксельные ленты A1–A8",
-   "nl": "Pixelstrips A1–A8",
-   "de": "Pixelstreifen A1–A8",
-   "sv": "Pixelslingor A1–A8"
+   "en": "Pixel strips A1–A5",
+   "lv": "Pikseļu lentes A1–A5",
+   "ru": "Пиксельные ленты A1–A5",
+   "nl": "Pixelstrips A1–A5",
+   "de": "Pixelstreifen A1–A5",
+   "sv": "Pixelslingor A1–A5"
   },
   "l_dimmers": {
-   "en": "Dimmers P1–P8",
-   "lv": "Regulatori P1–P8",
-   "ru": "Диммеры P1–P8",
-   "nl": "Dimmers P1–P8",
-   "de": "Dimmer P1–P8",
-   "sv": "Dimmers P1–P8"
+   "en": "Dimmers P1–P5",
+   "lv": "Regulatori P1–P5",
+   "ru": "Диммеры P1–P5",
+   "nl": "Dimmers P1–P5",
+   "de": "Dimmer P1–P5",
+   "sv": "Dimmers P1–P5"
   },
   "l_canvas": {
-   "en": "Preview of the 16 outputs running the selected effect",
-   "lv": "16 izeju priekšskatījums ar izvēlēto efektu",
-   "ru": "Предпросмотр 16 выходов с выбранным эффектом",
-   "nl": "Voorbeeld van de 16 uitgangen met het gekozen effect",
-   "de": "Vorschau der 16 Ausgänge mit dem gewählten Effekt",
-   "sv": "Förhandsvisning av de 16 utgångarna med vald effekt"
+   "en": "Compact Rev E · A1–A5 / P1–P5",
+   "lv": "Compact Rev E · A1–A5 / P1–P5",
+   "ru": "Compact Rev E · A1–A5 / P1–P5",
+   "nl": "Compact Rev E · A1–A5 / P1–P5",
+   "de": "Compact Rev E · A1–A5 / P1–P5",
+   "sv": "Compact Rev E · A1–A5 / P1–P5"
   },
   "effects": [
    {
@@ -1183,12 +1219,12 @@
      "sv": "Anslut till installationsnätverket"
     },
     "text": {
-     "en": "A new LEDNode opens its own Wi-Fi, LumiGrid-Setup. Its unique password is shown during commissioning.",
-     "lv": "Jauns LEDNode atver savu Wi-Fi tīklu LumiGrid-Setup. Tā unikālā parole tiek parādīta nodošanas laikā.",
-     "ru": "Новый LEDNode открывает свою сеть Wi-Fi LumiGrid-Setup. Уникальный пароль показывается при пусконаладке.",
-     "nl": "Een nieuwe LEDNode opent een eigen wifi-netwerk, LumiGrid-Setup. Het unieke wachtwoord verschijnt bij de inbedrijfstelling.",
-     "de": "Ein neuer LEDNode öffnet ein eigenes WLAN, LumiGrid-Setup. Das individuelle Passwort wird bei der Inbetriebnahme angezeigt.",
-     "sv": "En ny LEDNode öppnar ett eget Wi-Fi, LumiGrid-Setup. Det unika lösenordet visas vid driftsättningen."
+     "en": "A new Compact opens its own Wi-Fi, LumiGrid-Setup. Its unique password is shown during commissioning.",
+     "lv": "Jauns Compact atver savu Wi-Fi tīklu LumiGrid-Setup. Tā unikālā parole tiek parādīta nodošanas laikā.",
+     "ru": "Новый Compact открывает свою сеть Wi-Fi LumiGrid-Setup. Уникальный пароль показывается при пусконаладке.",
+     "nl": "Een nieuwe Compact opent een eigen wifi-netwerk, LumiGrid-Setup. Het unieke wachtwoord verschijnt bij de inbedrijfstelling.",
+     "de": "Ein neuer Compact öffnet ein eigenes WLAN, LumiGrid-Setup. Das individuelle Passwort wird bei der Inbetriebnahme angezeigt.",
+     "sv": "En ny Compact öppnar ett eget Wi-Fi, LumiGrid-Setup. Det unika lösenordet visas vid driftsättningen."
     }
    },
    {
@@ -1323,40 +1359,40 @@
      "sv": "Var det står"
     },
     "text": {
-     "en": "LUMIGRID firmware 1.0 is a release candidate, in bench testing at our research department. Talk to us about what your project needs.",
-     "lv": "LUMIGRID programmatūra 1.0 ir laidiena kandidāts, ko testējam mūsu pētniecības nodaļā. Pastāstiet mums, kas vajadzīgs jūsu projektam.",
-     "ru": "Прошивка LUMIGRID 1.0 — релиз-кандидат, она проходит стендовые испытания в нашем исследовательском отделе. Расскажите нам, что нужно вашему проекту.",
-     "nl": "LUMIGRID-firmware 1.0 is een release candidate en wordt getest op de testbank van onze onderzoeksafdeling. Vertel ons wat uw project nodig heeft.",
-     "de": "Die LUMIGRID-Firmware 1.0 ist ein Release Candidate und wird in unserer Forschungsabteilung auf dem Prüfstand getestet. Sprechen Sie mit uns über Ihr Projekt.",
-     "sv": "LUMIGRID-firmware 1.0 är en releasekandidat som bänktestas på vår forskningsavdelning. Berätta vad ditt projekt behöver."
+     "en": "Compact firmware 1.0.0-rev-e.1 is in bench testing. The R10 is a hardware prototype. Ask us about pilot availability.",
+     "lv": "Compact 1.0.0-rev-e.1 tiek pārbaudīta stendā. R10 ir aparatūras prototips. Jautājiet par pilotprojektu.",
+     "ru": "Прошивка Compact 1.0.0-rev-e.1 проходит стендовые испытания. R10 — аппаратный прототип. Уточните доступность пилотной партии.",
+     "nl": "Compact-firmware 1.0.0-rev-e.1 wordt getest. De R10 is een hardwareprototype. Vraag naar een proefserie.",
+     "de": "Compact-Firmware 1.0.0-rev-e.1 wird am Prüfstand getestet. Der R10 ist ein Hardwareprototyp. Fragen Sie nach einer Pilotserie.",
+     "sv": "Compact 1.0.0-rev-e.1 bänktestas. R10 är en hårdvaruprototyp. Fråga om en pilotserie."
     }
    }
   ]
  },
  "cta": {
   "title": {
-   "en": "Planning a sign that should move?",
-   "lv": "Plānojat izkārtni, kurai jākustas?",
-   "ru": "Планируете вывеску, которая должна оживать?",
-   "nl": "Signing gepland die moet bewegen?",
-   "de": "Sie planen Werbung, die sich bewegen soll?",
-   "sv": "Planerar du en skylt som ska röra sig?"
+   "en": "One storefront or a thousand?",
+   "lv": "Viena vitrīna vai tūkstotis?",
+   "ru": "Одна витрина или тысяча?",
+   "nl": "Eén etalage of duizend?",
+   "de": "Ein Schaufenster oder tausend?",
+   "sv": "Ett skyltfönster eller tusen?"
   },
   "text": {
-   "en": "Tell us about the sign and how it should behave. Signage Research plans the light with you.",
-   "lv": "Pastāstiet par izkārtni un to, kā tai jāuzvedas. Signage Research kopā ar jums saplānos gaismu.",
-   "ru": "Расскажите о вывеске и о том, как она должна себя вести. Signage Research спланирует свет вместе с вами.",
-   "nl": "Vertel ons over de signing en hoe die zich moet gedragen. Signage Research plant het licht met u.",
-   "de": "Erzählen Sie uns von der Anlage und wie sie wirken soll. Signage Research plant das Licht mit Ihnen.",
-   "sv": "Berätta om skylten och hur den ska bete sig. Signage Research planerar ljuset med dig."
+   "en": "Choose a model and volume. Ask for pilot timing, a wiring review and pricing for your rollout.",
+   "lv": "Izvēlieties modeli un daudzumu. Jautājiet par izmēģinājuma termiņiem, pieslēgumu un cenām.",
+   "ru": "Выберите модель и количество. Уточните сроки пилотной партии, схему подключения и цену для вашей сети.",
+   "nl": "Kies model en aantal. Vraag naar een proefserie, advies over de aansluiting en volumeprijzen.",
+   "de": "Modell und Stückzahl wählen. Fragen Sie nach Pilottermin, Anschlussplanung und Staffelpreisen.",
+   "sv": "Välj modell och antal. Fråga om pilotstart, inkoppling och volympris."
   },
   "button": {
-   "en": "Talk to Signage Research",
-   "lv": "Sazināties ar Signage Research",
-   "ru": "Связаться с Signage Research",
-   "nl": "Neem contact op met Signage Research",
-   "de": "Signage Research kontaktieren",
-   "sv": "Kontakta Signage Research"
+   "en": "Request a quote",
+   "lv": "Pieprasīt piedāvājumu",
+   "ru": "Запросить расчёт",
+   "nl": "Offerte aanvragen",
+   "de": "Angebot anfordern",
+   "sv": "Be om offert"
   },
   "docs": {
    "en": "Technical guides on GitHub",
@@ -1367,5 +1403,111 @@
    "sv": "Tekniska guider på GitHub"
   },
   "docs_url": "https://github.com/slafftrosheen/lumigrid"
+ },
+ "products": {
+  "remote": {
+   "en": "R10",
+   "lv": "R10",
+   "ru": "R10",
+   "nl": "R10",
+   "de": "R10",
+   "sv": "R10"
+  },
+  "kicker": {
+   "en": "Handheld remote · prototype",
+   "lv": "Rokas pults · prototips",
+   "ru": "Ручной пульт · прототип",
+   "nl": "Afstandsbediening · prototype",
+   "de": "Fernbedienung · Prototyp",
+   "sv": "Fjärrkontroll · prototyp"
+  },
+  "title": {
+   "en": "Put the controls in your staff’s hands.",
+   "lv": "Vadība jūsu komandas rokās.",
+   "ru": "Управление под рукой у персонала.",
+   "nl": "Ge je team de bediening in handen.",
+   "de": "Die Steuerung für Ihr Team.",
+   "sv": "Ge personalen kontrollen."
+  },
+  "text": {
+   "en": "Designed for quick changes at the counter. Pick a rainbow key for a pixel strip or a labelled colour key for a dimmer. Turn one dial for brightness and the other to adjust the scene.",
+   "lv": "Ātrai vadībai pie letes. Ar varavīksnes pogu izvēlieties pikseļu lenti, ar krāsas pogu — dimmeri. Ar vienu regulatoru mainiet spilgtumu, ar otru — ainu.",
+   "ru": "Для быстрых изменений за стойкой. Клавиши с радугой выбирают ленту, цветные — канал диммера. Одной ручкой меняют яркость, второй настраивают сцену.",
+   "nl": "Voor snelle aanpassingen aan de balie. Kies een regenboogtoets voor een pixelstrip of een kleurtoets voor een dimmer. Met de ene knop regel je de helderheid, met de andere de scène.",
+   "de": "Für schnelle Änderungen am Tresen. Regenbogentasten wählen Pixelstreifen, Farbtasten die Dimmer. Ein Drehknopf regelt die Helligkeit, der andere die Szene.",
+   "sv": "För snabba ändringar vid disken. Regnbågsknappar väljer pixelslingor och färgknappar väljer dimrar. Ett vred styr ljusstyrkan och det andra justerar scenen."
+  },
+  "details": {
+   "en": "10 keys · 2 push encoders · 2″ display · rechargeable battery · USB-C",
+   "lv": "10 pogas · 2 spiežami regulatori · 2″ ekrāns · akumulators · USB-C",
+   "ru": "10 клавиш · 2 энкодера с нажатием · экран 2″ · аккумулятор · USB-C",
+   "nl": "10 toetsen · 2 draaiknoppen met drukfunctie · 2″ scherm · accu · USB-C",
+   "de": "10 Tasten · 2 Drehgeber mit Druckfunktion · 2″ Display · Akku · USB-C",
+   "sv": "10 knappar · 2 tryckvred · 2″ skärm · laddbart batteri · USB-C"
+  },
+  "status": {
+   "en": "Prototype preview",
+   "lv": "Prototipa apskats",
+   "ru": "Обзор прототипа",
+   "nl": "Prototype bekijken",
+   "de": "Prototyp ansehen",
+   "sv": "Visa prototyp"
+  },
+  "pair": {
+   "en": "Pair",
+   "lv": "Komplekts",
+   "ru": "Комплект",
+   "nl": "Set",
+   "de": "Set",
+   "sv": "Paket"
+  },
+  "boards": {
+   "en": "Boards",
+   "lv": "Plates",
+   "ru": "Платы",
+   "nl": "Printplaten",
+   "de": "Platinen",
+   "sv": "Kretskort"
+  },
+  "exploded": {
+   "en": "Assembly",
+   "lv": "Uzbūve",
+   "ru": "Сборка",
+   "nl": "Opbouw",
+   "de": "Aufbau",
+   "sv": "Montering"
+  },
+  "units": {
+   "en": "Quantity",
+   "lv": "Daudzums",
+   "ru": "Количество",
+   "nl": "Aantal",
+   "de": "Stückzahl",
+   "sv": "Antal"
+  },
+  "model": {
+   "en": "Model",
+   "lv": "Modelis",
+   "ru": "Модель",
+   "nl": "Model",
+   "de": "Modell",
+   "sv": "Modell"
+  },
+  "both": {
+   "en": "Compact + R10",
+   "lv": "Compact + R10",
+   "ru": "Compact + R10",
+   "nl": "Compact + R10",
+   "de": "Compact + R10",
+   "sv": "Compact + R10"
+  },
+  "guide": {
+   "en": "Rev E firmware guide",
+   "lv": "Rev E programmaparatūra",
+   "ru": "Прошивка Rev E",
+   "nl": "Rev E-firmware",
+   "de": "Rev-E-Firmware",
+   "sv": "Rev E-firmware"
+  }
  }
 }

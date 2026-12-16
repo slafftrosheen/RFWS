@@ -1,4 +1,5 @@
-# Reclame Fabriek website 2.5: the LUMIGRID page (system + LEDNode controller), on top of 2.4
+# Reclame Fabriek website 2.5 · LumiGrid Compact Rev E and R10
+
 
 A small PHP site with its own Russian admin. **No WordPress, no plugins.** Pages, profiles and stories are JSON files in `site/data/`,
 photos are in `site/uploads/`. The new **client portal** keeps requests, written quotes and messages in **PostgreSQL**
@@ -58,27 +59,15 @@ New-NetFirewallRule -DisplayName 'RFWS dev site (LAN)' -Direction Inbound -Actio
 
 On a PC on the same LAN, open `http://192.168.1.50:8080/portal/` for the client portal or `http://192.168.1.50:8080/admin/` for the admin sign-in. Verification and password reset links in the local outbox use the LAN URL.
 
-## New in 2.5: the LUMIGRID page
+## LumiGrid Compact and R10
 
-A new page at **`/lumigrid/`** (and `/lv/lumigrid/`, `/ru/lumigrid/` …), in all six languages, editable in the admin under **Страницы → LUMIGRID**.
-It replaces the old landing page (`algorhythmicdev.github.io/lumigrid-lander`), which no longer exists: the **menu item** and the **“Open the LUMIGRID page” button** on Signage Research now open this page.
+The six localised versions of /lumigrid/ share site/data/pages/lumigrid.json. Edit them in Страницы → LUMIGRID. Use the same effect identifiers and palette order as the firmware. The original controller page generator has been replaced with a read-only content check so rerunning it cannot overwrite edits.
 
-**Every fact comes from the LUMIGRID firmware repository** (LumigridLedNode 1.0.0-rc2, its docs and `SignageTypes.hpp`): 16 outputs (A1–A8 WS2812 RGB / SK6812 RGBW up to 256 pixels each, P1–P8 independent PWM dimmers on a PCA9685), ESP32 with 8 MB flash, 24 effects, 14 palettes, 32 scenes, 3 layers per output with 4 blend modes, 8 zones, timelines of 16 steps, 8 cue lists × 16, schedules, Art-Net/sACN (off by default), sync of up to 8 nodes, roles and 30-minute sessions, OTA with rollback, backup/restore, soft start, power estimate. The page keeps the firmware’s own honesty rules: no sync-accuracy, flicker or weather claims, power estimate called an estimate, and the firmware called a release candidate in bench testing.
+The [Compact firmware guide](https://github.com/slafftrosheen/lumigrid/blob/main/LumigridLedNode/REV_E.md) covers 1.0.0-rev-e.1, five RMT pixel outputs and five LEDC dimmers. The lab uses 48 illustrative pixels per strip, 24 effects and 14 palettes. The R10 is a hardware preview. The quote selector opens an editable research enquiry with a model and quantity. It does not submit a request or place an order.
 
-Sections: hero → figures → **the system** (sign → LEDNode → browser → more nodes / lighting desk) → **LEDNode** (board drawing + specifications) → **effect lab** → scenes, schedules and cues → first light in four steps → on your network → contact band with a link to the technical guides on GitHub.
+Transparent Blender renders in site/assets/lumigrid supply the product layers. Full motion adds scroll depth, pointer lighting, a short reflection and a pixel wordmark. The site pause control freezes motion. Reduced motion keeps the product views and lab choices usable.
 
-### Motion: one lit moment per screen
-- **Hero:** the word LUMIGRID is drawn in LED pixels. One serpentine “strip” runs through the letters and switches on in order, then a slow amber flow runs on it. The real H1 stays in the page for search and screen readers.
-- **LEDNode:** the 16 output LEDs on the board light once, one after another, when the drawing is seen. The system line powers up once.
-- **Effect lab:** the visitor picks one of the **24 firmware effects** and **14 palettes** and a speed; the browser draws 8 pixel strips and 8 dimmers. The maths is a **direct port of the firmware’s `EffectRenderer.cpp`**, so what is on screen is what the controller computes. Effects that also suit a dimmer are marked, as in the firmware catalogue. Flashing effects (strobe, lightning) are held well below three flashes a second.
-- **Calm, Off, reduced motion:** still frames everywhere. The lab still works: every choice draws a still frame at the effect’s most telling moment. The **pause button** stops everything; the animation also stops when the lab is off screen or the tab is hidden.
-- Weight: the page script is 14 KB (6 KB compressed) and the page CSS 8 KB; both load **only on this page**. No libraries, no video.
-
-### In the admin
-**Страницы → LUMIGRID**: every text in six languages, figures, the four system steps, LEDNode specifications, the lab labels, effect names and descriptions (the effect code must stay as it is), palette names (one line, comma-separated, in firmware order), cards with icons, the four setup steps, the bottom band and the GitHub link. The form stays under 1,000 fields, so it saves on hosts that keep PHP’s default limit.
-
-### Not used on purpose
-The old lander folder in the repository holds a few short video clips (named neon, halo, LED node promo, casino front, prop example and one after a film franchise). The current lander no longer uses them, and one is tied to a brand we have no rights to, so the new page does not use them either. Real photos of LUMIGRID installations can be added later.
+Run python source/tools/lumigrid_page.py to check the content. Rebuild the CSS and JS bundles after changes. For browser tests run python -u source/tools/lumigrid25.py with Python Playwright, Chromium, RF_BASE set to the preview origin and RF_AXE pointing to a local axe.min.js. Use RF_NO_MAIL=1 on the development server.
 
 ## New in 2.4
 
@@ -302,7 +291,7 @@ Run `node source/tools/build.mjs` from the repository root to rebuild the site, 
 - A quote acceptance records the name typed as a signature, the time and the IP address.
 
 ## Checked on 2.5
-- **LUMIGRID page** (`lumigrid25.py`): **102 / 102**: six languages (status, H1, nav marked current and internal, 24 effects, 14 palettes, no sideways scroll, no red button in the page, no console errors); the hero word is really lit (canvas pixels read back, warm colour); the lab animates, switches effect and palette, all 24 effects run, the live text follows; the pause button stops the loop and resumes; the board lights and the system line powers up once; **reduced motion**: still frames that are lit, a new still frame on every choice, no auto-play; phones at 390 and 360 px; links (Signage Research button in EN and RU, sitemap, search, GitHub); **axe-core WCAG 2.2 AA: 0 violations** in light and dark, EN and RU.
+- **LumiGrid page** checks cover six languages, the motion controls, gallery, effect lab, volume handoff, sitemap, mobile layout and axe scans.
 - **Admin:** the LUMIGRID editor opens, saves a Russian change without touching the other languages, keeps the effect codes, figures and GitHub link, and the site shows the change at once. The form sends 922 fields (under PHP's default limit of 1,000).
 - **Whole site crawl** (`qa.py`): **216 pages** (210 + the new page in six languages), 361 page loads, 353 internal links: **0 issues**.
 - **Header** (`hdr23.py`): **148 / 148**, now with the LUMIGRID menu item opening inside the site.
