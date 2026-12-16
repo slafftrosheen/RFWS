@@ -9,5 +9,5 @@ for file in site/assets/lumigrid/{Compact,R10,Exploded,Boards}.webp site/assets/
 done
 cp site/favicon.ico public/
 cd site
-find assets uploads -type f ! -path '*/.*' \( -name '*.css' -o -name '*.js' -o -name '*.json' -o -name '*.woff2' -o -name '*.webp' -o -name '*.png' -o -name '*.jpg' -o -name '*.jpeg' -o -name '*.svg' -o -name '*.ico' \) -print0 |
+find assets uploads -type f ! -path '*/.*' \( -name '*.css' -o -name '*.js' -o -name '*.json' -o -name '*.glb' -o -name '*.woff2' -o -name '*.webp' -o -name '*.png' -o -name '*.jpg' -o -name '*.jpeg' -o -name '*.svg' -o -name '*.ico' \) -print0 |
     tar -cf - --null -T - | tar -xf - -C ../public
