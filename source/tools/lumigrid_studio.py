@@ -56,7 +56,7 @@ with sync_playwright() as pw:
             assert slider.input_value() == '99'
             box.locator('[data-tool=enlarge]').click()
             dialog = p.locator('dialog.lg-immersive[open]')
-            dialog.locator('canvas').wait_for()
+            dialog.locator('.lg-orbit').wait_for()
             dialog.locator('[data-tool=resetView]').click()
             assert dialog.locator('input').input_value() == '0'
             if width < 600:

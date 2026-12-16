@@ -20,3 +20,11 @@ After editing site.js, lumigrid.js or CSS, run node source/tools/build.mjs from 
 Run python source/tools/lumigrid_studio.py from the repository root with Playwright and Chromium installed. RF_BASE can point to the local site or a hosted deployment. The checks use real WebGL draws, touch events, mouse drags, keyboard controls, motion pause, full-screen dialogs, layer spacing and fallback conditions. The wider site checks live in source/tools/lumigrid25.py.
 
 Drag a product or focus it and use the arrow keys. Double-click to magnify, use plus or minus to zoom and Home to reset. See inside separates the layers. Use the slider to vary their spacing. Escape closes the full-screen view.
+
+## R10 sign simulator
+
+Open /lumigrid/#try-r10. A1–A5 address the letters of LIGHT in order. The five PWM outputs illuminate separate bars. Drag from the centre of either knob horizontally or vertically, turn its rim in a circle, or scroll over it. Drag the enclosure to orbit. The controls are inactive while the case is open.
+
+The left dial adjusts level by two points per step. Press it to mute or restore, or hold it for one second to recall that channel’s initial settings. On a PWM output the right dial trims the level, with a press switching between 0.1 and 1 percentage point. On a pixel output the demo cycles through effects, hue and saturation modes with each right press. Choosing a solid colour is explicit. The scene picker is a browser demonstration of the proposed workflow. It uses the web port of the firmware effects, has no radio connection and does not model power limits or calibrated light output.
+
+Use the buttons and sliders beside the sign with a keyboard or without WebGL. The page motion setting also pauses the sign. Run python source/tools/lumigrid_remote.py to test the projected model, channel state, visible light changes and fallback. To refresh just the remote model, pass --only R10 to export.py. Preserve Control-0 through Control-9 and Control-Left and Control-Right with their local pivots.
