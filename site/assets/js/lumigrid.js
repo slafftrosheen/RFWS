@@ -197,6 +197,11 @@
       d.querySelectorAll('[data-lg-image]').forEach(function (im) { im.hidden = im.dataset.lgImage !== b.dataset.lgView; });
     });
   });
+  var pilot = d.querySelector('[data-mini-pilot]');
+  if (pilot) pilot.addEventListener('click', function () {
+    var model = d.querySelector('.lg-request select[name=lg_model]');
+    if (model) model.value = 'mini';
+  });
   var quantity = d.querySelector('.lg-request input[type=number]');
   if (quantity) {
     var presets = d.querySelectorAll('[data-lg-qty]');

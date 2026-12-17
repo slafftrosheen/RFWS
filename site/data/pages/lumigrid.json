@@ -1,12 +1,12 @@
 {
  "seo": {
   "title": {
-   "en": "LumiGrid Compact Rev E + R10",
-   "lv": "LumiGrid Compact Rev E + R10",
-   "ru": "LumiGrid Compact Rev E + R10",
-   "nl": "LumiGrid Compact Rev E + R10",
-   "de": "LumiGrid Compact Rev E + R10",
-   "sv": "LumiGrid Compact Rev E + R10"
+   "en": "LumiGrid Compact Rev E, R10, Mini M1 & R2",
+   "lv": "LumiGrid Compact Rev E, R10, Mini M1 & R2",
+   "ru": "LumiGrid Compact Rev E, R10, Mini M1 & R2",
+   "nl": "LumiGrid Compact Rev E, R10, Mini M1 & R2",
+   "de": "LumiGrid Compact Rev E, R10, Mini M1 & R2",
+   "sv": "LumiGrid Compact Rev E, R10, Mini M1 & R2"
   },
   "description": {
    "en": "Control five pixel strips and five PWM channels over local Wi-Fi. Explore the Compact controller, R10 remote and 24 effects. Request a project quote.",
@@ -1740,6 +1740,64 @@
    "nl": "Prisma",
    "de": "Prisma",
    "sv": "Prisma"
+  }
+ },
+ "mini": {
+  "tag": {
+   "en": "LumiGrid Mini prototypes",
+   "lv": "LumiGrid Mini prototipi",
+   "ru": "Прототипы LumiGrid Mini",
+   "nl": "LumiGrid Mini prototypes",
+   "de": "LumiGrid Mini Prototypen",
+   "sv": "LumiGrid Mini prototyper"
+  },
+  "title": {
+   "en": "One sign. Two kinds of light.",
+   "lv": "Viena izkārtne. Divi gaismas veidi.",
+   "ru": "Одна вывеска. Два типа света.",
+   "nl": "Eén bord. Twee soorten licht.",
+   "de": "Ein Schild. Zwei Lichtarten.",
+   "sv": "En skylt. Två slags ljus."
+  },
+  "m1": {
+   "en": "Animate the pixel outline on A1 and dim the lettering on P1. One controller runs both outputs over Wi-Fi.",
+   "lv": "Veidojiet pikseļu animāciju kontūrai ar A1 un regulējiet burtu spilgtumu ar P1. Abas izejas vada viens Wi-Fi kontrolieris.",
+   "ru": "Запустите анимацию контура на A1 и настройте яркость букв на P1. Один контроллер управляет обоими выходами по Wi-Fi.",
+   "nl": "Animeer de pixelrand op A1 en dim de letters op P1. Eén controller stuurt beide uitgangen aan via wifi.",
+   "de": "Animieren Sie die Pixelkontur über A1 und dimmen Sie die Buchstaben über P1. Ein Controller steuert beide Ausgänge per WLAN.",
+   "sv": "Animera pixelkonturen med A1 och dimra bokstäverna med P1. En styrenhet hanterar båda utgångarna via wifi."
+  },
+  "r2": {
+   "en": "Tap A1 or P1, then turn the dial. See the level on a 2-inch screen. Recharge over USB-C.",
+   "lv": "Nospiediet A1 vai P1 un pagrieziet regulatoru. Spilgtumu rāda 2 collu ekrāns. Uzlāde ar USB-C.",
+   "ru": "Выберите A1 или P1 и поверните ручку. Уровень яркости виден на 2-дюймовом экране. Зарядка через USB-C.",
+   "nl": "Kies A1 of P1 en draai aan de knop. Lees de stand af op het 2-inch scherm. Opladen via USB-C.",
+   "de": "A1 oder P1 wählen, dann am Regler drehen. Das 2-Zoll-Display zeigt die Helligkeit. Laden über USB-C.",
+   "sv": "Välj A1 eller P1 och vrid på ratten. Se ljusnivån på en 2-tumsskärm. Ladda via USB-C."
+  },
+  "limit": {
+   "en": "Engineering preview. The 40 A continuous PWM target still needs thermal and fault testing. Battery fit and wireless control are under evaluation.",
+   "lv": "Izstrādes prototipi. PWM mērķis ir 40 A nepārtrauktā režīmā. Vēl jāveic termiskie un avārijas testi, jāpārbauda akumulatora izmēri un bezvadu vadība.",
+   "ru": "Прототипы. Цель для ШИМ — 40 А непрерывно. Предстоят тепловые и аварийные испытания, проверка посадки аккумулятора и беспроводного управления.",
+   "nl": "Prototypes. Het doel van 40 A continu via PWM vereist nog thermische en fouttests. We testen ook de pasvorm van de accu en de draadloze bediening.",
+   "de": "Prototypen. Das Ziel von 40 A PWM-Dauerstrom erfordert noch Wärme- und Fehlertests. Akkupassung und Funksteuerung werden geprüft.",
+   "sv": "Prototyper. Målet på 40 A kontinuerlig PWM-ström kräver värme- och feltester. Batteriets passform och trådlös styrning utvärderas."
+  },
+  "ask": {
+   "en": "Discuss a Mini pilot",
+   "lv": "Apspriest Mini pilotprojektu",
+   "ru": "Обсудить пилотный проект Mini",
+   "nl": "Bespreek een Mini-pilot",
+   "de": "Mini-Pilotprojekt anfragen",
+   "sv": "Diskutera ett Mini-pilotprojekt"
+  },
+  "docs": {
+   "en": "Mini engineering files",
+   "lv": "Mini tehniskie faili",
+   "ru": "Технические файлы Mini",
+   "nl": "Technische bestanden Mini",
+   "de": "Technische Unterlagen Mini",
+   "sv": "Tekniska filer för Mini"
   }
  }
 }

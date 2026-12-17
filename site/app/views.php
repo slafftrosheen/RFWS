@@ -522,7 +522,7 @@ function lg_inquiry(): string {
     $model = $_GET['lg_model'] ?? '';
     $qty = $_GET['lg_qty'] ?? '';
     if (!is_string($model) || !is_string($qty) || !preg_match('/^[1-9][0-9]{0,5}$/D', $qty)) return '';
-    $models = ['compact' => 'Compact Rev E', 'remote' => 'R10', 'pair' => 'Compact Rev E + R10'];
+    $models = ['compact' => 'Compact Rev E', 'remote' => 'R10', 'pair' => 'Compact Rev E + R10', 'mini' => 'Mini M1 + R2', 'm1' => 'Mini M1', 'r2' => 'Mini R2'];
     return isset($models[$model]) ? 'LumiGrid · ' . $models[$model] . ' × ' . $qty . "\n" : '';
 }
 
@@ -606,10 +606,11 @@ function page_lumigrid(): string {
         }
         $switches .= '<button type="button" aria-pressed="' . ($active ? 'true' : 'false') . '" data-lg-view="' . $key . '">' . $label($key) . '</button>';
     }
+    $mini = fn($key) => e(tr($c['mini'][$key] ?? []));
     $body = '<section class="lg-hero" data-lg-hero><div class="wrap lg-hero-in">' . crumbs([[ui('nav.research'), '/signage-research/'], ['LUMIGRID', null]])
         . '<div class="lg-intro"><div class="lg-copy"><p class="k k-lit">' . e(tr($h['kicker'] ?? [])) . '</p><div class="lg-mark"><h1 class="h0 lg-h1">' . e(tr($h['title'] ?? []) ?: 'LUMIGRID') . '</h1><canvas class="lg-word" data-lg-word aria-hidden="true"></canvas></div>'
         . '<p class="lg-tag">' . e(tr($h['tagline'] ?? [])) . '</p><p class="lead">' . inline(tr($h['lead'] ?? [])) . '</p>'
-        . '<div class="hero-act"><a class="btn btn-light" href="#volume">' . e(tr($h['button'] ?? [])) . ' ' . icon('arrow', 'ic ic-s') . '</a><a class="btn btn-ghost-light" href="#lab">' . e(tr($h['button2'] ?? [])) . ' · R10</a></div></div>'
+        . '<div class="hero-act"><a class="btn btn-light" href="#volume">' . e(tr($h['button'] ?? [])) . ' ' . icon('arrow', 'ic ic-s') . '</a><a class="btn btn-ghost-light" href="#lab">' . e(tr($h['button2'] ?? [])) . ' · R10</a><a class="lg-m-jump" href="#mini">Mini M1 + R2 ↓</a></div></div>'
         . '<div class="lg-deck"><div class="lg-photos"><a class="lg-jump" href="#compact-3d"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M14 2 25 8v12l-11 6-11-6V8zM3 8l11 6 11-6M14 14v12M8 5l11 6"/></svg>' . $label('view3d') . '</a>' . $images . '</div><div class="lg-controls"><span>' . $label('status') . '</span><div role="group" aria-label="' . $label('status') . '">' . $switches . '</div></div></div></div></div>' . motion_btn('mo-hero') . '</section>'
         . ($st ? '<section class="stats"><div class="wrap"><ul>' . $st . '</ul></div></section>' : '')
         . '<section class="sec" id="system"><div class="wrap">' . sec_h($sy) . '<ol class="lg-flow" data-lg-flow>' . $flow . '</ol></div></section>'
@@ -617,13 +618,18 @@ function page_lumigrid(): string {
         . '<dl class="lg-specs">' . $specs . '</dl><p class="small lg-onote">' . inline(tr($n['note'] ?? [])) . '</p><a class="lg-guide" href="https://github.com/slafftrosheen/lumigrid/blob/main/LumigridLedNode/REV_E.md">' . $label('guide') . ' ' . icon('ext', 'ic ic-s') . '</a></div></div></section>'
         . '<section id="r10" class="sec sec-alt"><div class="wrap lg-handset"><div class="lg-r-head"><div><p class="k">' . $label('kicker') . '</p><h2 class="h2">' . $label('remote') . '</h2></div><div><h3 class="h3">' . $label('title') . '</h3><p class="lead">' . $label('gesture') . '</p></div></div>'
         . $demo . '<div class="lg-r-foot"><div><p>' . $label('text') . '</p><p class="lg-hardware">' . $label('details') . '</p></div><a class="btn" href="#volume">' . e(tr($h['button'] ?? [])) . ' ' . icon('arrow','ic ic-s') . '</a></div></div></section>'
+        . '<section class="sec lg-mini" id="mini" aria-labelledby="mini-title"><div class="wrap"><p class="k k-lit">' . $mini('tag') . '</p><h2 class="h2" id="mini-title">' . $mini('title') . '</h2>'
+        . '<div class="lg-m-row"><article><div><h3>M1</h3><b>A1 + P1</b><p>' . $mini('m1') . '</p></div><img src="/assets/lumigrid/M1.webp" width="1180" height="1180" alt="LumiGrid M1" loading="lazy"></article>'
+        . '<article><div><h3>R2</h3><b>2″ TFT / USB-C</b><p>' . $mini('r2') . '</p></div><img src="/assets/lumigrid/R2.webp" width="1180" height="1180" alt="LumiGrid R2" loading="lazy"></article></div>'
+        . '<div class="lg-m-foot"><p>' . $mini('limit') . '</p><a class="lg-guide" href="https://github.com/slafftrosheen/lumigrid/tree/main/hardware/mini">' . $mini('docs') . ' ' . icon('ext','ic ic-s') . '</a>'
+        . '<a class="btn btn-light" data-mini-pilot href="#volume">' . $mini('ask') . ' ' . icon('arrow','ic ic-s') . '</a></div></div></section>'
         . '<section class="sec" id="show"><div class="wrap">' . sec_h($sh) . '<ul class="lg-cards">' . $cards($sh['items'] ?? []) . '</ul></div></section>'
         . '<section class="sec sec-alt" id="setup"><div class="wrap split split-top"><div>' . sec_h($su) . '</div><ol class="lg-setup">' . $steps . '</ol></div></section>'
         . '<section class="sec" id="local"><div class="wrap">' . sec_h($lo) . '<ul class="lg-cards lg-cards-4">' . $cards($lo['items'] ?? []) . '</ul></div></section>'
         . '<section class="band band-dark" id="volume"><div class="wrap lg-volume"><div><p class="k k-lit">LUMIGRID / B2B</p><h2 class="h2">' . e(tr($ct['title'] ?? [])) . '</h2><p>' . e(tr($ct['text'] ?? [])) . '</p>'
         . ($gh ? '<a class="lg-guide" href="' . e($gh) . '"' . ext_attr($gh) . '>' . e(tr($ct['docs'] ?? [])) . ' ' . icon('ext', 'ic ic-s') . '</a>' : '') . '</div>'
         . '<form class="lg-request" method="get" action="' . e(url('/contact/')) . '#quote"><input type="hidden" name="profile" value="research">'
-        . '<label>' . $label('model') . '<select name="lg_model"><option value="pair">' . $label('both') . '</option><option value="compact">Compact Rev E</option><option value="remote">R10</option></select></label>'
+        . '<label>' . $label('model') . '<select name="lg_model"><option value="pair">' . $label('both') . '</option><option value="compact">Compact Rev E</option><option value="remote">R10</option><option value="mini">Mini M1 + R2</option><option value="m1">Mini M1</option><option value="r2">Mini R2</option></select></label>'
         . '<label>' . $label('units') . '<input type="number" min="1" max="999999" step="1" required name="lg_qty" value="10" inputmode="numeric"></label>'
         . '<div class="lg-presets">' . implode('',array_map(fn($q) => '<button type="button" data-lg-qty="' . $q . '" aria-pressed="' . ($q === 10 ? 'true' : 'false') . '">' . $q . '</button>', [1,10,100,1000])) . '</div>'
         . '<button type="submit" class="btn btn-light">' . e(tr($ct['button'] ?? [])) . ' ' . icon('arrow','ic ic-s') . '</button></form></div></section>';

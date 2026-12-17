@@ -384,3 +384,28 @@ body:has(.lg-immersive[open]){overflow:hidden}
  .lg-performance .lg-sign{position:sticky;top:76px;z-index:2}
  .lg-lab-title .lg-speed{margin-left:0}
 }
+
+/* Mini product studies */
+.lg-m-jump{align-self:center;color:#fff;font-weight:600;text-underline-offset:5px;padding:12px 4px}
+.lg-mini{background:#121519;color:#f8f8f6;overflow:hidden}
+.lg-mini .h2,.lg-mini h3{color:inherit}
+.lg-m-row,.lg-m-row article,.lg-m-foot{display:grid;align-items:center}
+.lg-m-row{grid-template-columns:repeat(2,minmax(0,1fr));margin:40px 0 28px;border-block:1px solid #47494c}
+.lg-m-row article{position:relative;grid-template-columns:42% 58%;padding:36px 0;isolation:isolate}
+.lg-m-row article:before{content:"";position:absolute;inset:0 -10%;z-index:-1;background:radial-gradient(ellipse 42% 62% at 65% 52%,#ffa4363d,transparent);transition:transform .65s}
+.lg-m-row article+article:before{background:radial-gradient(ellipse 40% 62% at 65% 52%,#62ffe632,transparent)}
+.lg-m-row h3{font-size:clamp(50px,5vw,86px);line-height:1;letter-spacing:-.06em;margin:0 0 15px}
+.lg-m-row b{color:#ffbc5f;font-size:14px;letter-spacing:.07em}
+.lg-m-row article+article b{color:#7dfadd}
+.lg-m-row p,.lg-m-foot p{color:#c6cbd0;font-size:16px;line-height:1.55;margin:13px 0 0}
+.lg-m-row img{width:100%;height:auto;filter:drop-shadow(0 24px 18px #0007)}
+.lg-m-foot{grid-template-columns:minmax(0,1fr) auto auto;gap:32px}
+.lg-m-foot p{max-width:65ch;font-size:14px}
+.lg-m-foot p,.lg-m-foot .lg-guide{margin:0}
+@media (prefers-reduced-motion:no-preference) and (hover:hover){
+.lg-m-row img{transition:transform .65s cubic-bezier(.22,.68,.26,1)}
+.lg-m-row article:hover img{transform:translateY(-8px) rotate(4deg) scale(1.055)}
+.lg-m-row article:hover:before{transform:scale(1.22)}
+}
+@media(max-width:1030px){.lg-m-row{grid-template-columns:1fr}.lg-m-row article+article{border-top:1px solid #47494c}.lg-m-row img{max-width:350px;justify-self:center}.lg-m-foot{grid-template-columns:1fr;justify-items:start;gap:20px}}
+@media(max-width:540px){.lg-m-row article{grid-template-columns:1fr 54%;padding:26px 0}.lg-m-row p{font-size:14px}.lg-m-row img{width:114%;max-width:none}.lg-m-row b{font-size:12px}}

@@ -4,7 +4,7 @@ cd "$(dirname "$0")"
 # Public assets come from this checkout, including the matching prebuilt bundles.
 # Never publish site/ directly. It also contains PHP and non-public application data.
 mkdir -p public
-for file in site/assets/lumigrid/{Compact,R10,Exploded,Boards}.webp site/assets/{js/lumigrid.min.js,css/lumigrid.min.css}; do
+for file in site/assets/lumigrid/{Compact,R10,Exploded,Boards,M1,R2}.webp site/assets/{js/lumigrid.min.js,css/lumigrid.min.css}; do
     test -s "$file" || { echo "Missing $file" >&2; exit 1; }
 done
 cp site/favicon.ico public/

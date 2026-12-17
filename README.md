@@ -1,4 +1,4 @@
-# Reclame Fabriek website 2.5 · LumiGrid Compact Rev E and R10
+# Reclame Fabriek website 2.5 · LumiGrid Compact Rev E, R10, Mini M1 and R2
 
 
 A small PHP site with its own Russian admin. **No WordPress, no plugins.** Pages, profiles and stories are JSON files in `site/data/`,
