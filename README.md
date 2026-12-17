@@ -9,9 +9,11 @@ photos are in `site/uploads/`. The new **client portal** keeps requests, written
 - **Admin:** `/admin/`, entirely in Russian. A guide for editors is in `ADMIN-GUIDE-RU.md`.
 - **Client portal:** `/portal/` (and `/lv/portal/` …). The old WordPress `/my-account/` now leads there.
 
-## Vercel Git previews
+## Production hosting
 
-Git review builds run bash build.sh from the repository root. This stages only public media and the CSS and JavaScript bundles committed with the branch. Run node source/tools/build.mjs before committing asset changes. The PHP function renders public pages and the quote handoff from the same commit, with indexing, form submission and access to private areas disabled. Use the existing separate hosted deployment package for production. The main branch does not automatically publish a preview over the live site.
+[reclamefabriek.eu](https://reclamefabriek.eu/) runs on DigitalOcean with nginx and a dedicated PHP-FPM pool. Supabase hosts the portal database, CMS changes and private attachments. The live application uses the RFWS hosted PHP package with its Supabase adapter. The local development front controller alone does not include that adapter.
+
+Vercel Git deployments are disabled for all branches. A Git push does not publish to production. Build assets with `node source/tools/build.mjs` and stage new releases privately on the droplet before switching the active release. Verify the public pages, portal login, admin, quote handoff and attachment authorization. Keep credentials and rollback copies outside the public directory and Git.
 
 ## Local development with Supabase
 
