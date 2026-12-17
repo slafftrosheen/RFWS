@@ -116,4 +116,25 @@ with sync_playwright() as pw:
     p.locator('[data-reset-sign]').press('Enter')
     assert p.locator('[data-level]').input_value()=='800'
     print('Animation, pause, keyboard and WebGL fallback passed')
+    assert p.locator('[data-lg-stage]').count()==1
+    p.locator('[data-lettering]').fill('HELLO')
+    p.locator('[data-scene=iceFx]').click()
+    assert p.locator('[data-fx=sparkle]').get_attribute('aria-pressed')=='true'
+    p.locator('[data-channel="1"]').click()
+    p.locator('[data-fx=gradient]').click()
+    p.locator('[data-pal="6"]').click()
+    p.locator('[data-lg-speed]').press('End')
+    s=still()
+    p.locator('[data-channel="9"]').click()
+    assert p.locator('[data-fx=rainbow]').is_disabled()
+    p.locator('[data-fx=breathe]').click()
+    p.locator('[data-channel="1"]').click()
+    assert p.locator('[data-lg-speed]').input_value()=='100'
+    assert p.locator('[data-fx=gradient]').get_attribute('aria-pressed')=='true'
+    assert p.locator('[data-pal="6"]').get_attribute('aria-pressed')=='true'
+    assert still()!=s
+    with p.expect_download() as download:
+        p.locator('[data-png]').click()
+    assert download.value.path().read_bytes()[:8]==bytes.fromhex('89504e470d0a1a0a')
+    print('Shared sign, scene, per-channel effects, PWM filtering, speed, palette and export passed')
     browser.close()

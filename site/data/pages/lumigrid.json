@@ -485,12 +485,12 @@
    "sv": "24 effekter, direkt från firmwaren"
   },
   "text": {
-   "en": "Pick a palette and change the speed. See five pixel strips move above five dimmer channels.",
-   "lv": "Izvēlieties paleti un ātrumu. Piecas pikseļu lentes virs pieciem PWM kanāliem.",
-   "ru": "Выберите палитру и скорость. Сверху пять пиксельных лент, снизу пять каналов ШИМ.",
-   "nl": "Kies een palet en pas het tempo aan. Vijf pixelstrips bewegen boven vijf dimkanalen.",
-   "de": "Palette wählen und Tempo ändern. Oben laufen fünf Pixelstreifen, darunter fünf Dimmerkanäle.",
-   "sv": "Välj palett och tempo. Fem pixelslingor rör sig ovanför fem dimmerkanaler."
+   "en": "Choose a channel and adjust its effect, palette and speed.",
+   "lv": "Izvēlieties kanālu, efektu, paleti un ātrumu.",
+   "ru": "Выберите канал, эффект, палитру и скорость.",
+   "nl": "Kies een kanaal, effect, palet en snelheid.",
+   "de": "Kanal, Effekt, Palette und Tempo wählen.",
+   "sv": "Välj kanal, effekt, palett och hastighet."
   },
   "note": {
    "en": "Browser simulation with staggered starts. Actual LEDs and power supplies affect the result.",
@@ -1692,6 +1692,54 @@
    "nl": "Houd de linkerknop één seconde ingedrukt om het gekozen kanaal te herstellen.",
    "de": "Den linken Knopf eine Sekunde gedrückt halten, um den gewählten Kanal zurückzusetzen.",
    "sv": "Håll in vänster vred i en sekund för att återställa vald kanal."
+  },
+  "lettering": {
+   "en": "Your sign · 1–5 characters",
+   "lv": "Jūsu izkārtne · 1–5 zīmes",
+   "ru": "Ваша вывеска · 1–5 знаков",
+   "nl": "Uw bord · 1–5 tekens",
+   "de": "Ihr Schild · 1–5 Zeichen",
+   "sv": "Din skylt · 1–5 tecken"
+  },
+  "savePNG": {
+   "en": "Save PNG",
+   "lv": "Saglabāt PNG",
+   "ru": "Скачать PNG",
+   "nl": "PNG opslaan",
+   "de": "PNG speichern",
+   "sv": "Spara PNG"
+  },
+  "studioScene": {
+   "en": "Lighting scene",
+   "lv": "Gaismas aina",
+   "ru": "Сценарий освещения",
+   "nl": "Lichtscène",
+   "de": "Lichtszene",
+   "sv": "Ljusscen"
+  },
+  "sunsetFx": {
+   "en": "Sunset",
+   "lv": "Saulriets",
+   "ru": "Закат",
+   "nl": "Zonsondergang",
+   "de": "Abendrot",
+   "sv": "Solnedgång"
+  },
+  "iceFx": {
+   "en": "Glacier",
+   "lv": "Ledājs",
+   "ru": "Ледник",
+   "nl": "Gletsjer",
+   "de": "Gletscher",
+   "sv": "Glaciär"
+  },
+  "discoFx": {
+   "en": "Prism",
+   "lv": "Prizma",
+   "ru": "Призма",
+   "nl": "Prisma",
+   "de": "Prisma",
+   "sv": "Prisma"
   }
  }
 }

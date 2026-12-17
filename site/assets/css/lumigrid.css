@@ -272,8 +272,6 @@ body:has(.lg-immersive[open]){overflow:hidden}
 }
 
 /* R10 instrument and the five-letter test installation */
-.lg-try{color:#74f6e2;font-weight:650;align-self:center;text-underline-offset:5px}
-.lg-try:hover{text-decoration:underline}
 .lg-r-head,.lg-r-foot{display:flex;align-items:center;justify-content:space-between;gap:6%;margin-bottom:28px}
 .lg-r-head>div+div{max-width:740px}
 .lg-r-head .lead,.lg-r-head h2,.lg-r-head h3{margin:0}
@@ -335,4 +333,54 @@ body:has(.lg-immersive[open]){overflow:hidden}
 @media(max-height:500px) and (orientation:landscape){
  .lg-immersive:has(.lg-sign)[open]{grid-template-columns:1fr 1fr;grid-template-rows:1fr}
  .lg-immersive .lg-sign canvas{max-height:60dvh}
+}
+
+.lg-workbench{scroll-margin-top:8px}
+.lg-personal,.lg-personal label,.lg-personal [role=group],.lg-personal button{display:flex;align-items:center;gap:12px}
+.lg-personal{justify-content:space-between;flex-wrap:wrap;margin-bottom:14px;font-size:.95rem;font-weight:600}
+.lg-personal button,.lg-personal input{padding:9px 16px;min-height:44px;background:transparent;color:inherit;border:1px solid currentColor;font:inherit;border-radius:22px;cursor:pointer;line-height:1.2}
+.lg-personal input{cursor:text;text-transform:uppercase;letter-spacing:.13em;color:#74f6e2;background:#11151a;width:8.5em;text-align:center;border-radius:12px;border-color:#11151a;font-size:1rem}
+.lg-personal button:is(:hover,[aria-pressed=true]){background:#151a20;color:#fff;border-color:#74f6e2}
+.lg-personal i{width:24px;height:16px;border-radius:20px;background:linear-gradient(115deg,#ff3c80,#ff8125,#ffdf94);box-shadow:0 0 0 1px #9995}
+.lg-personal [data-scene=iceFx] i{background:linear-gradient(115deg,#3b58ff,#28deff,#82ffce)}
+.lg-personal [data-scene=discoFx] i{background:linear-gradient(115deg,#ef2a85,#b956ff,#65eaff,#c7ff65)}
+.lg-sign canvas{cursor:crosshair}
+@media(max-width:980px){
+ .lg-personal{display:grid;grid-template-columns:1fr auto;gap:8px}
+ .lg-personal label{flex-wrap:wrap;gap:6px}
+ .lg-personal [role=group]{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+ .lg-personal button{padding-inline:10px;font-size:.83rem;gap:6px;justify-content:center}
+}
+@media(max-width:500px){
+ .lg-personal label{font-size:.77rem;display:grid}
+ .lg-personal input{width:100%;padding:6px 9px}
+ .lg-personal button{font-size:.76rem;padding-inline:4px}
+ .lg-personal [data-png]{align-self:end;padding-inline:10px}
+ .lg-personal i{width:14px;height:14px;flex-shrink:0}
+ .lg-personal button{overflow-wrap:anywhere}
+}
+
+#lab{scroll-margin-top:8px}
+.lg-desk .lg-lab{background:none;margin-top:12px;border-top:1px solid #fff2;padding-top:10px}
+.lg-lab-title,.lg-lab-title .lg-speed{display:flex;align-items:center;gap:8px}
+.lg-lab-title{flex-wrap:wrap;font-size:.85rem}
+.lg-lab-title strong{color:var(--lumen);text-transform:uppercase;letter-spacing:.06em}
+.lg-lab-title .lg-speed{margin-left:auto}
+.lg-speed input{width:90px;min-height:28px}
+.lg-rail{min-width:0;display:grid;grid-template-columns:30px minmax(0,1fr) 30px;border:0;gap:5px;margin:6px 0;padding:0}
+.lg-rail legend{position:absolute;clip-path:inset(100%)}
+.lg-rail>div{display:flex;gap:5px;overflow-x:auto;scrollbar-width:none;padding:3px}
+.lg-rail button{white-space:nowrap;min-height:34px;padding:4px 10px;font-size:.8rem;flex-shrink:0}
+.lg-rail button:focus-visible{outline-offset:0}
+.lg-rail button:disabled{opacity:.5;cursor:default}
+.lg-rail button[data-shift]{font-size:1.55rem;padding:0;border:none;background:none;color:#74f6e2}
+.lg-explain{font-size:.8rem;color:#c1cbd4;line-height:1.35;margin:5px 0;min-height:2.7em}
+.lg-explain [data-lg-pwm]{color:#ffcb78}
+.lg-performance .lg-desk{padding-block:14px}
+.lg-performance .lg-dials{margin:8px 0;padding-top:10px}
+.lg-performance .lg-device{position:sticky;top:88px;align-self:start;height:min(81svh,810px)}
+@media(max-width:940px){
+ .lg-performance .lg-device{height:clamp(340px,51svh,510px);position:relative;top:auto}
+ .lg-performance .lg-sign{position:sticky;top:76px;z-index:2}
+ .lg-lab-title .lg-speed{margin-left:0}
 }

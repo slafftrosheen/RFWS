@@ -544,14 +544,13 @@ function page_lumigrid(): string {
     $pn = array_map('trim', explode(',', tr($lb['palette_names'] ?? []))); $pe = array_map('trim', explode(',', tr($lb['palette_names'] ?? [], 'en')));
     $pals = ''; for ($i = 0; $i < 14; $i++) $pals .= '<button type="button" class="lg-pal lg-pal-' . $i . '" data-pal="' . $i . '" aria-pressed="' . ($i === 6 ? 'true' : 'false') . '"><span class="lg-sw" aria-hidden="true"></span>' . e(($pn[$i] ?? '') ?: (($pe[$i] ?? '') ?: '#' . $i)) . '</button>';
     $cfg = json_encode(['fx' => $fx, 'yes' => tr($lb['l_pwm_yes'] ?? []), 'no' => tr($lb['l_pwm_no'] ?? []), 'strips' => tr($lb['l_strips'] ?? []), 'dimmers' => tr($lb['l_dimmers'] ?? [])], JSON_UNESCAPED_UNICODE);
-    $first = $fx[array_search('gradient', array_column($fx, 'id')) ?: 0] ?? ['n' => '', 't' => '', 'pwm' => false];
-    $lab = '<section class="sec lg-lab" id="lab" data-lg-lab data-cfg="' . e($cfg) . '"><div class="wrap">' . sec_h($lb, '', true)
-        . '<div class="lg-lab-in"><div class="lg-stage"><canvas data-lg-stage width="960" height="560" role="img" aria-label="' . e(tr($lb['l_canvas'] ?? [])) . '"></canvas>'
-        . '<p class="lg-now" aria-live="polite" data-lg-now><b data-lg-name>' . e($first['n']) . '</b> <span data-lg-desc>' . e($first['t']) . '</span> <em class="lg-tagpwm" data-lg-pwm>' . e(tr($first['pwm'] ? ($lb['l_pwm_yes'] ?? []) : ($lb['l_pwm_no'] ?? []))) . '</em></p></div>'
-        . '<div class="lg-ctl"><fieldset><legend class="k">' . e(tr($lb['l_effect'] ?? [])) . '</legend><div class="lg-fxs">' . $chips . '</div><p class="small lg-key"><i class="lg-pwm" aria-hidden="true"></i> ' . e(tr($lb['l_pwm_yes'] ?? [])) . '</p></fieldset>'
-        . '<fieldset><legend class="k">' . e(tr($lb['l_palette'] ?? [])) . '</legend><div class="lg-pals">' . $pals . '</div></fieldset>'
-        . '<label class="lg-speed"><span class="k">' . e(tr($lb['l_speed'] ?? [])) . '</span><input type="range" min="0" max="100" value="50" data-lg-speed></label></div></div>'
-        . '<p class="small lg-note">' . inline(tr($lb['note'] ?? [])) . '</p></div></section>';
+    $rail = static fn($key,$buttons) => '<fieldset class="lg-rail"><legend>' . e(tr($lb[$key] ?? [])) . '</legend>'
+        . '<button type="button" data-shift="-1" aria-label="← ' . e(tr($lb[$key] ?? [])) . '">‹</button><div>' . $buttons . '</div>'
+        . '<button type="button" data-shift="1" aria-label="' . e(tr($lb[$key] ?? [])) . ' →">›</button></fieldset>';
+    $lab = '<div class="lg-lab"><div class="lg-lab-title"><strong>' . e(tr($lb['kicker'] ?? [])) . '</strong><span data-lg-name></span>'
+        . '<label class="lg-speed">' . e(tr($lb['l_speed'] ?? [])) . '<input type="range" min="0" max="100" value="50" data-lg-speed></label></div>'
+        . $rail('l_effect',$chips) . $rail('l_palette',$pals)
+        . '<p class="lg-explain"><span data-lg-desc></span> <span data-lg-pwm></span></p></div>';
     $gh = (string)($ct['docs_url'] ?? '');
     $p = $c['products'] ?? [];
     $label = fn($key) => e(tr($p[$key] ?? []));
@@ -581,16 +580,21 @@ function page_lumigrid(): string {
     }
     $strings = [];
     foreach (['level','colour','sat','effects','trim','mute','unmute'] as $key) $strings[$key] = tr($p[$key] ?? []);
-    $demo = '<div class="lg-performance" id="try-r10" data-remote="' . e(json_encode($strings)) . '">'
-        . '<div class="lg-sign"><canvas width="1000" height="460" role="img" aria-label="LIGHT · ' . $label('sign') . '"></canvas>'
+    $demo = '<div id="lab"><div id="try-r10" class="lg-workbench" data-lg-lab data-cfg="' . e($cfg) . '"><div class="lg-personal">'
+        . '<label><span>' . $label('lettering') . '</span><input type="text" data-lettering value="LIGHT" maxlength="5" autocomplete="off" spellcheck="false"></label>'
+        . '<div role="group" aria-label="' . $label('studioScene') . '">'
+        . implode('',array_map(fn($k) => '<button type="button" data-scene="' . $k . '" aria-pressed="false"><i aria-hidden="true"></i>' . $label($k) . '</button>', ['sunsetFx','iceFx','discoFx'])) . '</div>'
+        . '<button type="button" data-png><span aria-hidden="true">↓</span> ' . $label('savePNG') . '</button></div>'
+        . '<div class="lg-performance"  data-remote="' . e(json_encode($strings)) . '">'
+        . '<div class="lg-sign"><canvas data-lg-stage width="1000" height="460" role="img" aria-label="LIGHT · ' . $label('sign') . '"></canvas>'
         . '<div class="lg-monitor"><span>' . $label('sign') . '</span><output aria-live="polite"></output></div></div>'
-        . '<div class="lg-desk"><div class="lg-keys">' . $keys . '</div><div class="lg-dials">'
+        . '<div class="lg-desk"><div class="lg-keys">' . $keys . '</div>' . $lab . '<div class="lg-dials">'
         . '<label><span>' . $label('level') . '</span><input type="range" min="0" max="1000" step="1" data-level></label>'
         . '<button type="button" data-mute>' . $label('mute') . '</button>'
         . '<label><span data-mode>' . $label('effects') . '</span><input type="range" data-adjust></label>'
         . '<button type="button" data-push>' . $label('colour') . '</button></div>'
         . '<div class="lg-release"><span>' . $label('hold') . '</span><button type="button" data-reset-sign>' . $label('resetSign') . '</button></div></div>'
-        . $viewer('R10','LumiGrid R10 · A1–A5 / R G B WW CW') . '</div>';
+        . $viewer('R10','LumiGrid R10 · A1–A5 / R G B WW CW') . '</div></div><p class="small lg-note">' . inline(tr($lb['note'] ?? [])) . '</p></div>';
     $views = ['pair' => 'LumiGrid', 'boards' => 'Boards', 'exploded' => 'Exploded'];
     $images = $switches = '';
     foreach ($views as $key => $asset) {
@@ -605,7 +609,7 @@ function page_lumigrid(): string {
     $body = '<section class="lg-hero" data-lg-hero><div class="wrap lg-hero-in">' . crumbs([[ui('nav.research'), '/signage-research/'], ['LUMIGRID', null]])
         . '<div class="lg-intro"><div class="lg-copy"><p class="k k-lit">' . e(tr($h['kicker'] ?? [])) . '</p><div class="lg-mark"><h1 class="h0 lg-h1">' . e(tr($h['title'] ?? []) ?: 'LUMIGRID') . '</h1><canvas class="lg-word" data-lg-word aria-hidden="true"></canvas></div>'
         . '<p class="lg-tag">' . e(tr($h['tagline'] ?? [])) . '</p><p class="lead">' . inline(tr($h['lead'] ?? [])) . '</p>'
-        . '<div class="hero-act"><a class="btn btn-light" href="#volume">' . e(tr($h['button'] ?? [])) . ' ' . icon('arrow', 'ic ic-s') . '</a><a class="btn btn-ghost-light" href="#lab">' . e(tr($h['button2'] ?? [])) . '</a><a class="lg-try" href="#try-r10">' . $label('tryR10') . ' ↘</a></div></div>'
+        . '<div class="hero-act"><a class="btn btn-light" href="#volume">' . e(tr($h['button'] ?? [])) . ' ' . icon('arrow', 'ic ic-s') . '</a><a class="btn btn-ghost-light" href="#lab">' . e(tr($h['button2'] ?? [])) . ' · R10</a></div></div>'
         . '<div class="lg-deck"><div class="lg-photos"><a class="lg-jump" href="#compact-3d"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M14 2 25 8v12l-11 6-11-6V8zM3 8l11 6 11-6M14 14v12M8 5l11 6"/></svg>' . $label('view3d') . '</a>' . $images . '</div><div class="lg-controls"><span>' . $label('status') . '</span><div role="group" aria-label="' . $label('status') . '">' . $switches . '</div></div></div></div></div>' . motion_btn('mo-hero') . '</section>'
         . ($st ? '<section class="stats"><div class="wrap"><ul>' . $st . '</ul></div></section>' : '')
         . '<section class="sec" id="system"><div class="wrap">' . sec_h($sy) . '<ol class="lg-flow" data-lg-flow>' . $flow . '</ol></div></section>'
@@ -613,7 +617,6 @@ function page_lumigrid(): string {
         . '<dl class="lg-specs">' . $specs . '</dl><p class="small lg-onote">' . inline(tr($n['note'] ?? [])) . '</p><a class="lg-guide" href="https://github.com/slafftrosheen/lumigrid/blob/main/LumigridLedNode/REV_E.md">' . $label('guide') . ' ' . icon('ext', 'ic ic-s') . '</a></div></div></section>'
         . '<section id="r10" class="sec sec-alt"><div class="wrap lg-handset"><div class="lg-r-head"><div><p class="k">' . $label('kicker') . '</p><h2 class="h2">' . $label('remote') . '</h2></div><div><h3 class="h3">' . $label('title') . '</h3><p class="lead">' . $label('gesture') . '</p></div></div>'
         . $demo . '<div class="lg-r-foot"><div><p>' . $label('text') . '</p><p class="lg-hardware">' . $label('details') . '</p></div><a class="btn" href="#volume">' . e(tr($h['button'] ?? [])) . ' ' . icon('arrow','ic ic-s') . '</a></div></div></section>'
-        . $lab
         . '<section class="sec" id="show"><div class="wrap">' . sec_h($sh) . '<ul class="lg-cards">' . $cards($sh['items'] ?? []) . '</ul></div></section>'
         . '<section class="sec sec-alt" id="setup"><div class="wrap split split-top"><div>' . sec_h($su) . '</div><ol class="lg-setup">' . $steps . '</ol></div></section>'
         . '<section class="sec" id="local"><div class="wrap">' . sec_h($lo) . '<ul class="lg-cards lg-cards-4">' . $cards($lo['items'] ?? []) . '</ul></div></section>'
@@ -624,7 +627,7 @@ function page_lumigrid(): string {
         . '<label>' . $label('units') . '<input type="number" min="1" max="999999" step="1" required name="lg_qty" value="10" inputmode="numeric"></label>'
         . '<div class="lg-presets">' . implode('',array_map(fn($q) => '<button type="button" data-lg-qty="' . $q . '" aria-pressed="' . ($q === 10 ? 'true' : 'false') . '">' . $q . '</button>', [1,10,100,1000])) . '</div>'
         . '<button type="submit" class="btn btn-light">' . e(tr($ct['button'] ?? [])) . ' ' . icon('arrow','ic ic-s') . '</button></form></div></section>';
-    $v = fn($f) => @filemtime(ROOT . '/assets/' . $f) ?: 'r10sign1';
+    $v = fn($f) => @filemtime(ROOT . '/assets/' . $f) ?: 'studio17';
     $css = is_file(ROOT . '/assets/css/lumigrid.min.css') ? 'lumigrid.min.css' : 'lumigrid.css'; $js = is_file(ROOT . '/assets/js/lumigrid.min.js') ? 'lumigrid.min.js' : 'lumigrid.js';
     return layout(tr($c['seo']['title'] ?? []) ?: 'LUMIGRID', tr($c['seo']['description'] ?? []), '/lumigrid/', $body,
         ['css' => '<link rel="stylesheet" href="/assets/css/' . $css . '?v=' . $v('css/' . $css) . '">', 'js' => '<script src="/assets/js/' . $js . '?v=' . $v('js/' . $js) . '" defer></script>', 'body' => 'pg-lumigrid']);

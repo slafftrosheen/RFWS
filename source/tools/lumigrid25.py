@@ -111,7 +111,12 @@ with sync_playwright() as p:
         pg.goto(f'{BASE}/de/lumigrid/', wait_until='networkidle'); time.sleep(1.5)
         check(f'{w} no hscroll', pg.evaluate('document.documentElement.scrollWidth <= innerWidth'), pg.evaluate('document.documentElement.scrollWidth'))
         h = pg.evaluate(HERO); check(f'{w} hero lit', h.get('lit', 0) > 80, h)
-        wide = pg.evaluate("() => [...document.querySelectorAll('main *')].filter(e => e.getBoundingClientRect().right > innerWidth + 1 && getComputedStyle(e).position !== 'fixed').map(e => e.className).slice(0,5)")
+        # Horizontal effect and palette rows intentionally scroll inside the desk.
+        wide = pg.evaluate("""() => [...document.querySelectorAll('main *')].filter(e => {
+            if(e.getBoundingClientRect().right<=innerWidth+1 || getComputedStyle(e).position==='fixed') return false;
+            const rail=e.closest('.lg-rail>div');
+            return !rail || rail.getBoundingClientRect().right>innerWidth+1 || getComputedStyle(rail).overflowX!=='auto';
+        }).map(e=>e.className).slice(0,5)""")
         check(f'{w} nothing overflows', not wide, wide)
         pg.close()
 
