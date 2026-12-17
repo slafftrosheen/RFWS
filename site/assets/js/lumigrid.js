@@ -282,11 +282,65 @@
     const letters = studio.querySelector('[data-lettering]');
     const scenes = studio.querySelectorAll('[data-scene]');
     const original = board.getAttribute('aria-label');
+    // R2 uses the two outputs in its ArtDMX frame. Demo levels start lit.
+    const family=root.closest('#r10'), tabs=family.querySelectorAll('[data-family]');
+    const miniKeys=root.querySelectorAll('[data-r2-key]');
+    const miniLevel=find('[data-r2-level]'), miniPush=find('[data-r2-push]');
+    const palette=['#009bff','#ff701e','#b428ff','#ffffff'];
+    let isMini=false, miniListener, word='LIGHT';
+    const initial=()=>({port:0,levels:[76,58],colour:0,muted:false});
+    let r2=initial();
+    function miniUpdate() {
+      if(!isMini) return;
+      const i=r2.port, port=i?'P1':'A1', value=r2.levels[i];
+      const detail=i ? (r2.muted ? ui.unmute : ui.mute) : (r2.colour+1)+'/4';
+      const visible=[r2.levels[0],r2.muted?0:r2.levels[1]];
+      const pct=visible[i]+'%', tint=palette[r2.colour];
+      miniKeys.forEach((b,j)=>{
+        b.setAttribute('aria-pressed',String(i===j));
+        b.querySelector('b').textContent=visible[j]+'%';
+      });
+      miniLevel.value=value;
+      miniLevel.setAttribute('aria-valuetext',value+'%');
+      miniPush.textContent=i ? detail : miniPush.dataset.next;
+      miniPush.style.setProperty('--swatch',i?'#ffe6ad':tint);
+      readout.textContent=port+'   /   '+pct+'   /   '+(i?'PWM':'RGB · '+detail);
+      miniSign(board,word,tint,visible);
+      if(miniListener) miniListener({selected:i,port,pct,mode:i?'PWM':'RGB',detail:i?value+'%':detail,
+        value:visible[i]*10,alt:miniPush.textContent});
+    }
+    const mini={
+      select(i){r2.port=i; miniUpdate();},
+      turn(side,steps){r2.levels[r2.port]=limit(r2.levels[r2.port]+steps*2,100); miniUpdate();},
+      press(){
+        if(r2.port) r2.muted=!r2.muted;
+        else r2.colour=(r2.colour+1)%palette.length;
+        miniUpdate();
+      },
+      clear(){r2.levels=[0,0]; r2.muted=false; miniUpdate();},
+      subscribe(fn){miniListener=fn; miniUpdate();}
+    };
+    function choose(useMini) {
+      isMini=useMini;
+      family.classList.toggle('is-mini',isMini);
+      tabs.forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.family==='mini')===isMini)));
+      const model=d.querySelector('.lg-request select[name=lg_model]');
+      if(model) model.value=isMini?'mini':'pair';
+      update();
+    }
+    for(const tab of tabs) tab.onclick=()=>choose(tab.dataset.family==='mini');
+    d.querySelector('[data-try-mini]').onclick=()=>choose(true);
+    d.querySelector('[data-try-compact]').onclick=()=>choose(false);
+    miniKeys.forEach((b,i)=>b.onclick=()=>mini.select(i));
+    miniLevel.oninput=()=>{r2.levels[r2.port]=Number(miniLevel.value); miniUpdate();};
+    miniPush.onclick=mini.press;
+    find('[data-r2-off]').onclick=mini.clear;
+    find('[data-r2-reset]').onclick=()=>{r2=initial(); letters.value='LIGHT'; reletter();};
     let paint = neon(board);
     let clock=1480, previous=0, frameId=0, visible=true;
     function frame(time) {
       frameId=0;
-      if (!visible || d.hidden || MODE!=='full' || isPaused()) { previous=0; return; }
+      if (isMini || !visible || d.hidden || MODE!=='full' || isPaused()) { previous=0; return; }
       if (!channels.some((c,i)=>c.fx && c.value)) { previous=0; return; }
       if (!previous || time-previous>=40) {
         if (previous) clock+=Math.min(120,time-previous);
@@ -316,6 +370,7 @@
     palettes.forEach(b=>b.onclick=()=>edit({palette:Number(b.dataset.pal)}));
     speed.oninput=()=>edit({speed:Number(speed.value)});
     function update() {
+      if(isMini) return miniUpdate();
       const c=channels[selected], pixel=selected<5, animated=pixel && !!c.fx;
       const pct=(c.value/10)+'%', fx=effects[c.fx];
       const mode=!pixel ? 'trim' : animated ? 'effects' : c.editSat ? 'sat' : 'colour';
@@ -416,7 +471,7 @@
       clock=1480; setScene(b); update();
     });
     function reletter() {
-      const word=Array.from(letters.value.trim().normalize('NFC').toUpperCase()).slice(0,5).join('') || 'LIGHT';
+      word=Array.from(letters.value.trim().normalize('NFC').toUpperCase()).slice(0,5).join('') || 'LIGHT';
       board.setAttribute('aria-label',original.replace('LIGHT',()=>word));
       paint=neon(board,word);
       update();
@@ -429,6 +484,7 @@
     };
     d.querySelectorAll('[data-try-sign]').forEach(link => {
       link.addEventListener('click', () => {
+        choose(false);
         const [word, effect, hue, sat, speed, levels] = examples[link.dataset.trySign];
         channels=names.map((_,i) => Object.assign(make(i), i<5 ?
           {hue,sat,speed,fx:effects.indexOf(effect),value:860,last:860} :
@@ -447,6 +503,7 @@
       const r=board.getBoundingClientRect(), scale=Math.min(r.width/1000,r.height/460);
       const x=(e.clientX-r.left-r.width/2)/scale+500, y=(e.clientY-r.top-r.height/2)/scale+230;
       if(x<0||x>1000||y<0||y>460) return;
+      if(isMini) return mini.select(x>105 && x<895 && y>100 && y<360 ? 1 : 0);
       select(limit(Math.round((x-130)/185),4)+(y>318?5:0));
     };
     studio.querySelector('[data-png]').onclick=()=>{
@@ -474,7 +531,39 @@
       const c=channels[selected];
       return {lit,sum,fx:effects[c.fx],pal:c.palette,running:!!frameId};
     };
-    return {select,press,turn,subscribe(fn){ listener=fn; update(); }};
+    return {mini,select,press,turn,subscribe(fn){ listener=fn; update(); }};
+  }
+
+  // The R2 controls a single, uniform pixel wash around dimmable white letters.
+  function miniSign(board,word,tint,[edge,face]) {
+    const g=board.getContext('2d');
+    g.save();
+    const bg=g.createLinearGradient(0,0,0,460);
+    bg.addColorStop(0,'#1b2029'); bg.addColorStop(1,'#080a10');
+    g.fillStyle=bg; g.fillRect(0,0,1000,460);
+    g.strokeStyle='#ffffff0b'; g.lineWidth=2;
+    for(let x=0;x<1000;x+=62) g.strokeRect(x,0,62,460);
+    const frame=new Path2D();
+    frame.roundRect(68,61,864,338,62);
+    g.lineWidth=20; g.strokeStyle='#06080c'; g.stroke(frame);
+    g.lineWidth=10; g.strokeStyle='#333840'; g.stroke(frame);
+    g.save();
+    g.globalAlpha=edge/100; g.shadowColor=g.strokeStyle=tint;
+    for(const blur of [65,25,9]){g.shadowBlur=blur; g.stroke(frame);}
+    g.strokeStyle='#fff'; g.lineWidth=5; g.lineCap='round';
+    g.setLineDash([1,15]); g.stroke(frame);
+    g.restore();
+    g.textAlign='center'; g.textBaseline='alphabetic';
+    g.font='900 215px Arial,sans-serif';
+    const bounds=g.measureText(word);
+    const baseline=230+((bounds.actualBoundingBoxAscent||150)-(bounds.actualBoundingBoxDescent||0))/2;
+    g.fillStyle='#050609'; g.fillText(word,500,baseline+10,750);
+    g.fillStyle='#36363a'; g.fillText(word,500,baseline,750);
+    g.globalAlpha=face/100;
+    g.shadowColor='#ffbc63'; g.fillStyle='#ffda91';
+    g.shadowBlur=56; g.fillText(word,500,baseline,750);
+    g.shadowBlur=18; g.fillStyle='#fff9dc'; g.fillText(word,500,baseline,750);
+    g.restore();
   }
 
   // Sample each bent tube by arc length. The fixed chassis is drawn once.
@@ -631,7 +720,7 @@
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
         lazy.unobserve(entry.target);
-        import('/assets/js/lg-studio.min.js?v=sign1').then(function (viewer) {
+        import('/assets/js/lg-studio.min.js?v=dual2').then(function (viewer) {
           return viewer.mount(entry.target,demo);
         }).catch(function () { entry.target.classList.add('lg-poster'); });
       });

@@ -1,6 +1,6 @@
 # LumiGrid product studio
 
-The controller and handset use the [packed Blender assembly](https://github.com/slafftrosheen/lumigrid/blob/d868f637e76836740840f57b8f72f714c054168f/hardware/enclosures/LumiGrid.blend). The interactive models are display assets. Use the mechanical STEP files for dimensions and print files for prototypes.
+The Compact and R10 share a packed Blender assembly. The R2 and M1 Rev B use separate source scenes. The interactive models are display assets. Use the mechanical STEP files for dimensions and print files for prototypes.
 
 ## Rebuild
 
@@ -8,10 +8,12 @@ Run the following from source/studio with Node 20+, Python 3.11, bpy 4.5.3, Pill
 
     npm ci
     python export.py path/to/LumiGrid.blend
+    python export.py path/to/LumiGrid-Mini.blend --only R2
+    python export.py path/to/M1B.blend --only M1B
     python motion.py
     npm run build
 
-The exporter uses the original millimetre coordinates and Z-up orientation. It bakes the Blender modifiers, joins parts by mechanical layer and retains the layer nodes for motion. Mesh compression and quantized attributes are decoded by the viewer. Keep the two GLBs, five lg_*.json files and lg-studio.min.js with the site. No browser-side CDN is required.
+The exporter uses the original millimetre coordinates and Z-up orientation. It bakes the Blender modifiers, joins parts by mechanical layer and retains the layer nodes for motion. Mesh compression and quantized attributes are decoded by the viewer. Keep the four GLBs, five lg_*.json files and lg-studio.min.js with the site. No browser-side CDN is required.
 
 After editing site.js, lumigrid.js or CSS, run node source/tools/build.mjs from the repository root. The studio bundle has a separate build so the other pages do not load Three.js. The hosted release uses the same public assets alongside its production PHP package.
 
@@ -36,3 +38,9 @@ The /lumigrid/#mini section uses M1B.webp from the single-board M1 Rev B housing
 ## Sign examples
 
 The three workshop photos in #signs illustrate possible uses. The links load sample lettering, colour, motion and brightness into the existing R10 and Compact simulator. The channel descriptions are suggested installation layouts. The simulator shows the look on its sample letters and bars and sends no commands to hardware. Edit the descriptions in the LumiGrid admin under Применение в вывесках. Keep all six translations in sync.
+
+## Mini sign simulator
+
+Select Mini + R2 at /lumigrid/#lab. A1 controls the pixel border and P1 controls the white lettering. The browser starts with both outputs lit. Turning adjusts the selected level in two percentage point steps. Press the encoder to cycle four A1 colours or mute and restore P1. Touch both model keys together or use All off to clear both levels. The lettering is shared and each family retains its own settings.
+
+The model inspection section at /lumigrid/#mini also supports rotation, layer spacing and full screen. Keep the three layers of each Mini and the R2 nodes Control-0, Control-1 and Control-Left. Run python source/tools/lumigrid_mini.py to check the sign and both models.

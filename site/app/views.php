@@ -10,9 +10,11 @@ function icon(string $n, string $cls = 'ic'): string {
 }
 /** Lottie slot: the static icon shows first (and stays for no-JS / reduced motion), the animation replaces it when visible. */
 function lottie(string $name, string $label = '', string $cls = '', string $fallback = '', array $o = []): string {
-    $f = ROOT . '/assets/lottie/' . $name . '.json'; if (!is_file($f)) return $fallback;
+    $f = ROOT . '/assets/lottie/' . $name . '.json'; // Hosted PHP and public assets can be deployed separately.
+    $version = @filemtime($f) ?: ($o['assetVersion'] ?? null);
+    if (!$version) return $fallback;
     if (preg_match('/^rf_(svc|step)_|^rf_(sent|proof|success|loader)$/', $name)) $cls .= ' lt-ink';
-    return '<div class="lt ' . e($cls) . '" data-lottie="/assets/lottie/' . e($name) . '.json?v=' . filemtime($f) . '"' . (isset($o['loop']) ? ' data-loop="' . (int)$o['loop'] . '"' : '') . (!empty($o['hover']) ? ' data-hover' : '')
+    return '<div class="lt ' . e($cls) . '" data-lottie="/assets/lottie/' . e($name) . '.json?v=' . e((string)$version) . '"' . (isset($o['loop']) ? ' data-loop="' . (int)$o['loop'] . '"' : '') . (!empty($o['hover']) ? ' data-hover' : '')
         . ($label ? ' role="img" aria-label="' . e($label) . '"' : ' aria-hidden="true"') . '>' . $fallback . '</div>';
 }
 const SVC_LOTTIE = ['box-letter' => 'rf_svc_letters', 'letters' => 'rf_svc_letters', 'cnc' => 'rf_svc_cnc', 'lab' => 'rf_svc_lab', 'chair' => 'rf_svc_chair'];
@@ -48,7 +50,7 @@ function layout(string $title, string $desc, string $path, string $body, array $
         . ($og ? '<meta property="og:image" content="' . e($og) . '">' : '') . '<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1C1D20">'
         . '<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">'
         . '<link rel="preload" href="/assets/fonts/' . ($l === 'ru' ? 'pt-sans-narrow-700-cyrillic' : 'barlow-condensed-600-latin') . '.woff2" as="font" type="font/woff2" crossorigin>'
-        . $pre . ($css === 'site.css' ? '<link rel="stylesheet" href="/assets/css/fonts.css">' : '') . '<link rel="stylesheet" href="/assets/css/' . $css . '?v=' . @filemtime(ROOT . '/assets/css/' . $css) . '">' . ($o['css'] ?? '') . $vt
+        . $pre . ($css === 'site.css' ? '<link rel="stylesheet" href="/assets/css/fonts.css">' : '') . '<link rel="stylesheet" href="/assets/css/' . $css . '?v=' . (@filemtime(ROOT . '/assets/css/' . $css) ?: 'svc1') . '">' . ($o['css'] ?? '') . $vt
         . '<script src="/assets/js/' . $js . '?v=' . (@filemtime(ROOT . '/assets/js/' . $js) ?: 'studio1') . '" defer></script>' . ($o['js'] ?? '') . '</head>'
         . '<body class="motion-' . e($mo) . (!empty($o['body']) ? ' ' . e($o['body']) : '') . '" data-i18n="' . e($i18n) . '">' . $preview . header_html($path, $o['cta'] ?? true) . '<main id="main">' . $body . '</main>' . footer_html() . '</body></html>';
 }
@@ -309,7 +311,18 @@ function signpv_html(array $o): string {
 function page_home(): string {
     $c = page_data('home'); $h = $c['hero'] ?? [];
     $st = ''; foreach ($c['stats']['items'] ?? [] as $x) $st .= '<li><b data-count>' . e($x['value'] ?? '') . '</b><span>' . e(tr($x['label'] ?? [])) . '</span></li>';
-    $sv = ''; foreach ($c['services']['items'] ?? [] as $x) { $u = $x['link_url'] ?? ''; $ic = ICON_ALIAS[$x['icon'] ?? ''] ?? ($x['icon'] ?? 'lightbox'); $sv .= '<li class="svc' . (media($x['image'] ?? null) ? ' svc-photo' : '') . '">' . (media($x['image'] ?? null) ? '<figure class="svc-img">' . img($x['image'], tr($x['title'] ?? []), '', false, '(min-width: 1100px) 25vw, (min-width: 640px) 50vw, 100vw') . '</figure>' : '') . '<span class="svc-ic">' . (isset(SVC_LOTTIE[$ic]) ? lottie(SVC_LOTTIE[$ic], '', 'lt-svc', icon($ic, 'ic ic-draw'), ['hover' => 1]) : icon($ic, 'ic ic-draw')) . '</span><h3 class="h3">' . e(tr($x['title'] ?? [])) . '</h3><p>' . inline(tr($x['text'] ?? [])) . '</p>' . ($u ? '<a class="lnk" href="' . e(link_url($u)) . '"' . ext_attr($u) . '>' . e(tr($x['link_label'] ?? [])) . ' ' . icon(ext_attr($u) ? 'ext' : 'arrow', 'ic ic-s') . '</a>' : '') . '</li>'; }
+    $sv = '';
+    foreach ($c['services']['items'] ?? [] as $x) {
+        $u = $x['link_url'] ?? '';
+        $ic = ICON_ALIAS[$x['icon'] ?? ''] ?? ($x['icon'] ?? 'lightbox');
+        $art = SVC_LOTTIE[$ic] ?? '';
+        $photo = !$art && media($x['image'] ?? null);
+        $sv .= '<li class="svc' . ($photo ? ' svc-photo' : '') . '">'
+            . ($photo ? '<figure class="svc-img">' . img($x['image'], tr($x['title'] ?? []), '', false, '(min-width: 1100px) 25vw, (min-width: 640px) 50vw, 100vw') . '</figure>' : '')
+            . ($art ? '<div aria-hidden="true" class="svc-art">' . lottie($art, '', 'lt-svc', icon($ic, 'ic ic-draw'), ['hover' => 1, 'assetVersion' => 'svc1']) : '<div class="svc-ic">' . icon($ic, 'ic ic-draw'))
+            . '</div><h3 class="h3">' . e(tr($x['title'] ?? [])) . '</h3><p>' . inline(tr($x['text'] ?? [])) . '</p>'
+            . ($u ? '<a class="lnk" href="' . e(link_url($u)) . '"' . ext_attr($u) . '>' . e(tr($x['link_label'] ?? [])) . ' ' . icon(ext_attr($u) ? 'ext' : 'arrow', 'ic ic-s') . '</a>' : '') . '</li>';
+    }
     $cl = $c['clients'] ?? []; $pr = $c['profiles'] ?? []; $sp = $c['special'] ?? []; $fa = $c['factory'] ?? []; $tm = $c['team'] ?? []; $sb = $c['subscribe'] ?? [];
     $letters = pick('profiles', $pr['letters'] ?? []); $boxes = pick('profiles', $pr['lightboxes'] ?? []);
     $mach = ''; foreach ($fa['machines'] ?? [] as $m) $mach .= '<li>' . e(tr($m['text'] ?? [])) . '</li>';
@@ -553,20 +566,20 @@ function page_lumigrid(): string {
         . '<label class="lg-speed">' . e(tr($lb['l_speed'] ?? [])) . '<input type="range" min="0" max="100" value="50" data-lg-speed></label></div>'
         . $rail('l_effect',$chips) . $rail('l_palette',$pals)
         . '<p class="lg-explain"><span data-lg-desc></span> <span data-lg-pwm></span></p></div>';
-    $gh = (string)($ct['docs_url'] ?? '');
+    $mini = fn($key) => e(tr($c['mini'][$key] ?? []));
     $p = $c['products'] ?? [];
     $label = fn($key) => e(tr($p[$key] ?? []));
     $hero = '/assets/lumigrid/';
-    $viewer = static function(string $model, string $alt) use ($label, $hero): string {
-        $id = $model === 'R10' ? 'R10' : 'RevE';
-        $name = $id === 'R10' ? 'R10' : 'Compact Rev E';
+    $viewer = static function(string $model, string $alt, string $suffix = '') use ($label, $hero): string {
+        $id = $model === 'Compact' ? 'RevE' : $model;
+        $name = ['RevE' => 'Compact Rev E', 'M1B' => 'M1 Rev B'][$id] ?? $id;
         $paths = [
             'resetView' => 'M4 10a8 8 0 1 1 1.5 7M4 4v6h6',
             'enlarge' => 'M4 9V4h5M15 4h5v5M4 15v5h5M15 20h5v-5',
             'closeView' => 'M5 5l14 14M5 19 19 5',
         ];
         $tool = static fn(string $k) => '<button type="button" class="lg-tool" data-tool="' . $k . '" aria-label="' . $label($k) . '" title="' . $label($k) . '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' . $paths[$k] . '"/></svg></button>';
-        return '<div class="lg-device" id="' . ($id === 'R10' ? 'r10-3d' : 'compact-3d') . '" data-model="' . $id . '"><div class="lg-studio" role="group" aria-label="' . $name . ' 3D">'
+        return '<div class="lg-device" id="' . strtolower($model) . '-3d' . $suffix . '" data-model="' . $id . '"><div class="lg-studio" role="group" aria-label="' . $name . ' 3D">'
             . '<div class="lg-turntable"><img loading="lazy" width="1760" height="1760" src="' . $hero . $model . '.webp" alt="' . e($alt) . '">'
             . '<canvas class="lg-orbit" tabindex="0" aria-label="' . $name . ' · ' . $label('rotate') . '"></canvas></div>'
             . '<div class="lg-tools"><span>3D &nbsp; / &nbsp; ' . $name . '</span>' . $tool('resetView') . $tool('enlarge') . $tool('closeView') . '</div>'
@@ -582,21 +595,31 @@ function page_lumigrid(): string {
     }
     $strings = [];
     foreach (['level','colour','sat','effects','trim','mute','unmute'] as $key) $strings[$key] = tr($p[$key] ?? []);
-    $demo = '<div id="lab" tabindex="-1"><div id="try-r10" class="lg-workbench" data-lg-lab data-cfg="' . e($cfg) . '"><div class="lg-personal">'
+    $demo = '<div id="lab" tabindex="-1"><div id="try-r10" class="lg-workbench" data-lg-lab data-cfg="' . e($cfg) . '"><div class="lg-family" role="group" aria-label="' . $label('model') . '">'
+        . '<button type="button" data-family="compact" aria-pressed="true">Compact <span>+ R10</span></button>'
+        . '<button type="button" data-family="mini" aria-pressed="false">Mini <span>+ R2</span></button></div>'
+        . '<div class="lg-personal">'
         . '<label><span>' . $label('lettering') . '</span><input type="text" data-lettering value="LIGHT" maxlength="5" autocomplete="off" spellcheck="false"></label>'
-        . '<div role="group" aria-label="' . $label('studioScene') . '">'
+        . '<div class="lg-compact-only" role="group" aria-label="' . $label('studioScene') . '">'
         . implode('',array_map(fn($k) => '<button type="button" data-scene="' . $k . '" aria-pressed="false"><i aria-hidden="true"></i>' . $label($k) . '</button>', ['sunsetFx','iceFx','discoFx'])) . '</div>'
         . '<button type="button" data-png><span aria-hidden="true">↓</span> ' . $label('savePNG') . '</button></div>'
         . '<div class="lg-performance"  data-remote="' . e(json_encode($strings)) . '">'
         . '<div class="lg-sign"><canvas data-lg-stage width="1000" height="460" role="img" aria-label="LIGHT · ' . $label('sign') . '"></canvas>'
         . '<div class="lg-monitor"><span>' . $label('sign') . '</span><output aria-live="polite"></output></div></div>'
-        . '<div class="lg-desk"><div class="lg-keys">' . $keys . '</div>' . $lab . '<div class="lg-dials">'
+        . '<div class="lg-desk lg-compact-only"><div class="lg-keys">' . $keys . '</div>' . $lab . '<div class="lg-dials">'
         . '<label><span>' . $label('level') . '</span><input type="range" min="0" max="1000" step="1" data-level></label>'
         . '<button type="button" data-mute>' . $label('mute') . '</button>'
         . '<label><span data-mode>' . $label('effects') . '</span><input type="range" data-adjust></label>'
         . '<button type="button" data-push>' . $label('colour') . '</button></div>'
         . '<div class="lg-release"><span>' . $label('hold') . '</span><button type="button" data-reset-sign>' . $label('resetSign') . '</button></div></div>'
-        . $viewer('R10','LumiGrid R10 · A1–A5 / R G B WW CW') . '</div></div><p class="small lg-note">' . inline(tr($lb['note'] ?? [])) . '</p></div>';
+        . '<div class="lg-desk lg-mini-only lg-r2-panel"><div class="lg-r2-keys">'
+        . '<button type="button" data-r2-key="0">A1 · ' . $mini('edge') . '<b></b></button>'
+        . '<button type="button" data-r2-key="1">P1 · ' . $label('letters') . '<b></b></button></div>'
+        . '<label>' . $label('level') . '<input type="range" min="0" max="100" step="2" data-r2-level></label>'
+        . '<button type="button" data-r2-push data-next="' . $mini('next') . '">' . $mini('next') . '</button>'
+        . '<div class="lg-release"><button type="button" data-r2-off>' . $mini('off') . '</button><button type="button" data-r2-reset>' . $label('resetSign') . '</button></div></div>'
+        . $viewer('R10','LumiGrid R10 · A1–A5 / R G B WW CW') . $viewer('R2','LumiGrid R2 · A1 / P1')
+        . '</div></div><p class="small lg-note lg-compact-only">' . inline(tr($lb['note'] ?? [])) . '</p><p class="small lg-note lg-mini-only">' . $mini('note') . '</p></div>';
     $views = ['pair' => 'LumiGrid', 'boards' => 'Boards', 'exploded' => 'Exploded'];
     $images = $switches = '';
     foreach ($views as $key => $asset) {
@@ -628,35 +651,34 @@ function page_lumigrid(): string {
         . '<div><p class="k">' . $sign('kicker') . '</p><h2 class="h2" id="lg-use-title">' . $sign('title') . '</h2></div>'
         . '<figure><div>' . $photos . '</div><figcaption>' . $sign('caption') . '</figcaption></figure>'
         . '<div class="lg-plans">' . $plans . '</div></div></section>';
-    $mini = fn($key) => e(tr($c['mini'][$key] ?? []));
     $body = '<section class="lg-hero" data-lg-hero><div class="wrap lg-hero-in">' . crumbs([[ui('nav.research'), '/signage-research/'], ['LUMIGRID', null]])
         . '<div class="lg-intro"><div class="lg-copy"><p class="k k-lit">' . e(tr($h['kicker'] ?? [])) . '</p><div class="lg-mark"><h1 class="h0 lg-h1">' . e(tr($h['title'] ?? []) ?: 'LUMIGRID') . '</h1><canvas class="lg-word" data-lg-word aria-hidden="true"></canvas></div>'
         . '<p class="lg-tag">' . e(tr($h['tagline'] ?? [])) . '</p><p class="lead">' . inline(tr($h['lead'] ?? [])) . '</p>'
-        . '<div class="hero-act"><a class="btn btn-light" href="#volume">' . e(tr($h['button'] ?? [])) . ' ' . icon('arrow', 'ic ic-s') . '</a><a class="btn btn-ghost-light" href="#lab">' . e(tr($h['button2'] ?? [])) . ' · R10</a><a class="lg-m-jump" href="#mini">Mini M1 + R2 ↓</a></div></div>'
+        . '<div class="hero-act"><a class="btn btn-light" href="#volume">' . e(tr($h['button'] ?? [])) . ' ' . icon('arrow', 'ic ic-s') . '</a><a class="btn btn-ghost-light" data-try-compact href="#lab">' . e(tr($h['button2'] ?? [])) . ' · R10</a><a class="lg-m-jump" href="#mini">Mini M1 + R2 ↓</a></div></div>'
         . '<div class="lg-deck"><div class="lg-photos"><a class="lg-jump" href="#compact-3d"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M14 2 25 8v12l-11 6-11-6V8zM3 8l11 6 11-6M14 14v12M8 5l11 6"/></svg>' . $label('view3d') . '</a>' . $images . '</div><div class="lg-controls"><span>' . $label('status') . '</span><div role="group" aria-label="' . $label('status') . '">' . $switches . '</div></div></div></div></div>' . motion_btn('mo-hero') . '</section>'
         . ($st ? '<section class="stats"><div class="wrap"><ul>' . $st . '</ul></div></section>' : '')
         . $signage
         . '<section class="sec" id="system"><div class="wrap">' . sec_h($sy) . '<ol class="lg-flow" data-lg-flow>' . $flow . '</ol></div></section>'
         . '<section class="sec sec-dark" id="node" data-spot><div class="wrap split lg-node">' . $viewer('Compact',tr($n['figure'] ?? [])) . '<div><p class="k k-lit">' . e(tr($n['kicker'] ?? [])) . '</p><h2 class="h2">' . e(tr($n['title'] ?? [])) . '</h2><p>' . inline(tr($n['text'] ?? [])) . '</p>'
-        . '<dl class="lg-specs">' . $specs . '</dl><p class="small lg-onote">' . inline(tr($n['note'] ?? [])) . '</p><a class="lg-guide" href="https://github.com/slafftrosheen/lumigrid/blob/main/LumigridLedNode/REV_E.md">' . $label('guide') . ' ' . icon('ext', 'ic ic-s') . '</a></div></div></section>'
-        . '<section id="r10" class="sec sec-alt"><div class="wrap lg-handset"><div class="lg-r-head"><div><p class="k">' . $label('kicker') . '</p><h2 class="h2">' . $label('remote') . '</h2></div><div><h3 class="h3">' . $label('title') . '</h3><p class="lead">' . $label('gesture') . '</p></div></div>'
-        . $demo . '<div class="lg-r-foot"><div><p>' . $label('text') . '</p><p class="lg-hardware">' . $label('details') . '</p></div><a class="btn" href="#volume">' . e(tr($h['button'] ?? [])) . ' ' . icon('arrow','ic ic-s') . '</a></div></div></section>'
+        . '<dl class="lg-specs">' . $specs . '</dl><p class="small lg-onote">' . inline(tr($n['note'] ?? [])) . '</p><a class="lg-guide" href="#setup">' . $label('guide') . ' ' . icon('arrow', 'ic ic-s') . '</a></div></div></section>'
+        . '<section id="r10" class="sec sec-alt"><div class="wrap lg-handset"><div class="lg-r-head"><div><p class="k">' . $label('kicker') . '</p><h2 class="h2 lg-compact-only">' . $label('remote') . '</h2><h2 class="h2 lg-mini-only">R2</h2></div><div><h3 class="h3">' . $label('title') . '</h3><p class="lead lg-mini-only">' . $mini('gesture') . '</p><p class="lead lg-compact-only">' . $label('gesture') . '</p></div></div>'
+        . $demo . '<div class="lg-r-foot"><div class="lg-mini-only"><p>' . $mini('r2') . '</p><p class="lg-hardware">Mini M1 Rev B · A1 + P1</p></div><div class="lg-compact-only"><p>' . $label('text') . '</p><p class="lg-hardware">' . $label('details') . '</p></div><a class="btn" href="#volume">' . e(tr($h['button'] ?? [])) . ' ' . icon('arrow','ic ic-s') . '</a></div></div></section>'
         . '<section class="sec lg-mini" id="mini" aria-labelledby="mini-title"><div class="wrap"><p class="k k-lit">' . $mini('tag') . '</p><h2 class="h2" id="mini-title">' . $mini('title') . '</h2>'
-        . '<div class="lg-m-row"><article><div><h3>M1 <small>Rev B</small></h3><b>A1 + P1</b><span class="lg-size">29.6 × 141 × 21.5 mm</span><p>' . $mini('m1') . '</p></div><img src="/assets/lumigrid/M1B.webp" width="1180" height="1180" alt="LumiGrid M1 Rev B" loading="lazy"></article>'
-        . '<article><div><h3>R2</h3><b>2″ TFT / USB-C</b><p>' . $mini('r2') . '</p></div><img src="/assets/lumigrid/R2.webp" width="1180" height="1180" alt="LumiGrid R2" loading="lazy"></article></div>'
-        . '<div class="lg-m-foot"><p>' . $mini('limit') . '</p><a class="lg-guide" href="https://github.com/slafftrosheen/lumigrid/tree/main/hardware/mini/R2">' . $mini('docs') . ' ' . icon('ext','ic ic-s') . '</a>'
+        . '<div class="lg-m-row"><article><div><h3>M1 <small>Rev B</small></h3><b>A1 + P1</b><span class="lg-size">29.6 × 141 × 21.5 mm</span><p>' . $mini('m1') . '</p></div>' . $viewer('M1B','LumiGrid M1 Rev B') . '</article>'
+        . '<article><div><h3>R2</h3><b>2″ TFT / USB-C</b><p>' . $mini('r2') . '</p></div>' . $viewer('R2','LumiGrid R2','-inspect') . '</article></div>'
+        . '<div class="lg-m-foot"><p>' . $mini('limit') . '</p><a class="lg-guide" data-try-mini href="#lab">' . $mini('docs') . ' ' . icon('arrow','ic ic-s') . '</a>'
         . '<a class="btn btn-light" data-mini-pilot href="#volume">' . $mini('ask') . ' ' . icon('arrow','ic ic-s') . '</a></div></div></section>'
         . '<section class="sec" id="show"><div class="wrap">' . sec_h($sh) . '<ul class="lg-cards">' . $cards($sh['items'] ?? []) . '</ul></div></section>'
         . '<section class="sec sec-alt" id="setup"><div class="wrap split split-top"><div>' . sec_h($su) . '</div><ol class="lg-setup">' . $steps . '</ol></div></section>'
         . '<section class="sec" id="local"><div class="wrap">' . sec_h($lo) . '<ul class="lg-cards lg-cards-4">' . $cards($lo['items'] ?? []) . '</ul></div></section>'
         . '<section class="band band-dark" id="volume"><div class="wrap lg-volume"><div><p class="k k-lit">LUMIGRID / B2B</p><h2 class="h2">' . e(tr($ct['title'] ?? [])) . '</h2><p>' . e(tr($ct['text'] ?? [])) . '</p>'
-        . ($gh ? '<a class="lg-guide" href="' . e($gh) . '"' . ext_attr($gh) . '>' . e(tr($ct['docs'] ?? [])) . ' ' . icon('ext', 'ic ic-s') . '</a>' : '') . '</div>'
+        . '<a class="lg-guide" href="#setup">' . e(tr($ct['docs'] ?? [])) . ' ' . icon('arrow', 'ic ic-s') . '</a></div>'
         . '<form class="lg-request" method="get" action="' . e(url('/contact/')) . '#quote"><input type="hidden" name="profile" value="research">'
         . '<label>' . $label('model') . '<select name="lg_model"><option value="pair">' . $label('both') . '</option><option value="compact">Compact Rev E</option><option value="remote">R10</option><option value="mini">Mini M1 Rev B + R2</option><option value="m1">Mini M1 Rev B</option><option value="r2">Mini R2</option></select></label>'
         . '<label>' . $label('units') . '<input type="number" min="1" max="999999" step="1" required name="lg_qty" value="10" inputmode="numeric"></label>'
         . '<div class="lg-presets">' . implode('',array_map(fn($q) => '<button type="button" data-lg-qty="' . $q . '" aria-pressed="' . ($q === 10 ? 'true' : 'false') . '">' . $q . '</button>', [1,10,100,1000])) . '</div>'
         . '<button type="submit" class="btn btn-light">' . e(tr($ct['button'] ?? [])) . ' ' . icon('arrow','ic ic-s') . '</button></form></div></section>';
-    $v = fn($f) => @filemtime(ROOT . '/assets/' . $f) ?: 'signage20';
+    $v = fn($f) => @filemtime(ROOT . '/assets/' . $f) ?: 'dual2';
     $css = is_file(ROOT . '/assets/css/lumigrid.min.css') ? 'lumigrid.min.css' : 'lumigrid.css'; $js = is_file(ROOT . '/assets/js/lumigrid.min.js') ? 'lumigrid.min.js' : 'lumigrid.js';
     return layout(tr($c['seo']['title'] ?? []) ?: 'LUMIGRID', tr($c['seo']['description'] ?? []), '/lumigrid/', $body,
         ['css' => '<link rel="stylesheet" href="/assets/css/' . $css . '?v=' . $v('css/' . $css) . '">', 'js' => '<script src="/assets/js/' . $js . '?v=' . $v('js/' . $js) . '" defer></script>', 'body' => 'pg-lumigrid']);

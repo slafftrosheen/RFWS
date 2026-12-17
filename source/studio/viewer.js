@@ -71,7 +71,8 @@ function lightTent() {
 }
 
 export async function mount(host,demo) {
-  const model=host.dataset.model, remote=model==='R10';
+  const model=host.dataset.model, r2=model==='R2', slim=model==='M1B', remote=model==='R10'||r2;
+  if(r2) demo=host.closest('.lg-performance') ? demo?.mini : null;
   const panel=host.querySelector('.lg-studio'), canvas=host.querySelector('canvas');
   const context=canvas.getContext('webgl2',{alpha:true,antialias:true,powerPreference:'low-power'});
   if (!context) { host.classList.add('lg-poster'); return; }
@@ -110,12 +111,12 @@ export async function mount(host,demo) {
       m.transparent=true; m.opacity=.09; m.depthWrite=false;
     }
   });
-  const offsets=remote?[-79,-46,-14,19,50,78]:[-38,-5,-5,38];
+  const offsets=r2?[-36,0,36]:slim?[-42,0,42]:remote?[-79,-46,-14,19,50,78]:[-38,-5,-5,38];
   if (layers.filter(Boolean).length!==offsets.length) throw Error('Incomplete model');
   const button=n=>panel.querySelector('[data-tool="'+n+'"]');
   const slider=panel.querySelector('input'), split=button('split');
-  const home=remote?[-.09,-.105,-.035]:[-.42,.24,.23];
-  const open=remote?[.39,-1.14,-.27]:[.61,-.94,.18];
+  const home=slim?[-.33,.41,-.29]:remote?[-.09,-.105,-.035]:[-.42,.24,.23];
+  const open=slim?[.35,-1.08,-.08]:remote?[.39,-1.14,-.27]:[.61,-.94,.18];
   let [tx,ty,tz]=home;
   let x=tx,y=ty,z=tz,spread=0,target=0,zoom=1,goalZoom=1;
   let visible=true,raf=0,pointer=null,prev=0;
@@ -136,7 +137,7 @@ export async function mount(host,demo) {
     layers.forEach((o,i)=>o.position.z=offsets[i]*spread);
     assembly.position.z=remote?-5:-8;
     pivot.rotation.set(x,y,z,'YXZ');
-    const size=(remote?157+spread*91:125+spread*44)/zoom;
+    const size=(slim?174+spread*26:r2?123+spread*35:remote?157+spread*91:125+spread*44)/zoom;
     const ratio=canvas.clientWidth/Math.max(1,canvas.clientHeight)||1;
     camera.top=size*Math.max(1,(remote?.73+spread*.27:1)/ratio)*.5;
     camera.bottom=-camera.top;
@@ -173,7 +174,7 @@ export async function mount(host,demo) {
     draw();
   }
 
-  // The R10 GLB keeps the key caps and dials on their physical pivots.
+  // Each remote keeps the key caps and dials on their physical pivots.
   const live=remote && demo && assembly.getObjectByName('Control-Left');
   const sign=live && host.parentElement.querySelector('.lg-sign');
   const controls=[], ray=new T.Raycaster(), point=new T.Vector3(), local=new T.Matrix4();
@@ -185,11 +186,11 @@ export async function mount(host,demo) {
     const g=display.getContext('2d'), texture=new T.CanvasTexture(display);
     texture.colorSpace=T.SRGBColorSpace;
     const screen=new T.Mesh(new T.PlaneGeometry(40.8,30.6),new T.MeshBasicMaterial({map:texture}));
-    screen.position.set(0,36,9.24);
+    screen.position.set(0,r2?22:36,r2?11.8:9.24);
     layers[2].add(screen);
     assembly.traverse(o=>{if(o.material?.name==='studio') o.visible=false;});
-    const marker=new T.Mesh(new T.RingGeometry(6.45,6.85,48),new T.MeshBasicMaterial({color:0x75ffe2}));
-    layers[4].add(marker);
+    const marker=new T.Mesh(new T.RingGeometry(r2?8:6.45,r2?8.45:6.85,48),new T.MeshBasicMaterial({color:0x75ffe2}));
+    layers[r2?2:4].add(marker);
     demo.subscribe(({selected,port,pct,mode,detail,value,alt})=>{
       const key=controls[selected].position;
       marker.position.set(key.x,key.y,12.46);
@@ -198,13 +199,13 @@ export async function mount(host,demo) {
         g.fillStyle=col; g.font='bold '+px+'px Arial,sans-serif';
         g.fillText(txt,x,y,max);
       }
-      label('COMPACT   /   REV E',24,51,32,'#91a7bb');
+      label(r2?'MINI   /   M1 REV B':'COMPACT   /   REV E',24,51,32,'#91a7bb');
       label(port,24,150,76,'#68ffdf',197);
       label(pct,232,150,74,'#fff',222);
       g.fillStyle='#24394a'; g.fillRect(24,178,432,14);
       g.fillStyle='#62ffd8'; g.fillRect(24,178,432*value/1000,14);
       label(mode+'   /   '+detail,24,258,45,'#ffd397');
-      label('R   →   '+alt,24,322,37,'#d7e8f4');
+      label((r2?'→   ':'R   →   ')+alt,24,322,37,'#d7e8f4');
       texture.needsUpdate=true;
       draw();
     });
@@ -216,6 +217,7 @@ export async function mount(host,demo) {
     ray.ray.applyMatrix4(local.copy(assembly.matrixWorld).invert());
     if (ray.ray.direction.z>-.44) return -1;
     for(let i=11;i>=0;i--) {
+      if(!controls[i]) continue;
       const plane=i>=10 ? 26.56 : 12.43;
       ray.ray.at((plane-ray.ray.origin.z)/ray.ray.direction.z,point);
       const dx=point.x-controls[i].position.x, dy=point.y-controls[i].position.y;
@@ -241,6 +243,11 @@ export async function mount(host,demo) {
     pointer=gesture=null;
   }
   canvas.onpointerdown=e=>{
+    if(r2 && !e.isPrimary && gesture && gesture.id<2 && hit(e)===1-gesture.id) {
+      gesture.held=true;
+      demo.clear();
+      return;
+    }
     if(!e.isPrimary || e.button!==0 || pointer) return;
     canvas.setPointerCapture(e.pointerId);
     pointer=[e.clientX,e.clientY];
@@ -254,7 +261,7 @@ export async function mount(host,demo) {
     const circular=Math.hypot(e.clientX-cx,e.clientY-cy)>radius*.53;
     gesture={id,cx,cy,angle,circular,delta:0,steps:0,moved:false,held:false};
     controls[id].position.z=id<10?-.39:-1.45;
-    if(id===10) gesture.timer=setTimeout(()=>{
+    if(!r2 && id===10) gesture.timer=setTimeout(()=>{
       if(gesture && !gesture.moved){gesture.held=true;demo.press(0,true);}
     },1000);
     draw();

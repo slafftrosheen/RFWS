@@ -1,4 +1,4 @@
-"""Validate the editable six-language Compact/R10 page without regenerating it."""
+"""Validate the editable six-language LumiGrid page without regenerating it."""
 import json
 from pathlib import Path
 
@@ -28,4 +28,7 @@ if len(page["lab"]["effects"]) != 24 or any(
 for asset in ("Compact", "R10", "Boards", "Exploded", "M1B", "R2"):
     if not (site / f"assets/lumigrid/{asset}.webp").is_file():
         raise FileNotFoundError(asset)
-print("LumiGrid content and product images checked")
+for model in ("RevE", "R10", "M1B", "R2"):
+    if not (site / f"assets/lumigrid/{model}.glb").is_file():
+        raise FileNotFoundError(model)
+print("LumiGrid content, product images and models checked")

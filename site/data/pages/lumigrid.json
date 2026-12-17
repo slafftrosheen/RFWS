@@ -1395,14 +1395,13 @@
    "sv": "Be om offert"
   },
   "docs": {
-   "en": "Technical guides on GitHub",
-   "lv": "Tehniskās pamācības GitHub",
-   "ru": "Техническая документация на GitHub",
-   "nl": "Technische handleidingen op GitHub",
-   "de": "Technische Anleitungen auf GitHub",
-   "sv": "Tekniska guider på GitHub"
-  },
-  "docs_url": "https://github.com/slafftrosheen/lumigrid"
+   "en": "Compact setup guide",
+   "lv": "Compact iestatīšana",
+   "ru": "Настройка Compact",
+   "nl": "Compact instellen",
+   "de": "Compact einrichten",
+   "sv": "Ställ in Compact"
+  }
  },
  "products": {
   "remote": {
@@ -1502,12 +1501,12 @@
    "sv": "Compact + R10"
   },
   "guide": {
-   "en": "Rev E firmware guide",
-   "lv": "Rev E programmaparatūra",
-   "ru": "Прошивка Rev E",
-   "nl": "Rev E-firmware",
-   "de": "Rev-E-Firmware",
-   "sv": "Rev E-firmware"
+   "en": "Compact setup guide",
+   "lv": "Compact iestatīšana",
+   "ru": "Настройка Compact",
+   "nl": "Compact instellen",
+   "de": "Compact einrichten",
+   "sv": "Ställ in Compact"
   },
   "view3d": {
    "en": "Explore in 3D",
@@ -1792,12 +1791,52 @@
    "sv": "Diskutera ett Mini-pilotprojekt"
   },
   "docs": {
-   "en": "R2 design files",
-   "lv": "R2 projekta faili",
-   "ru": "Файлы проекта R2",
-   "nl": "R2-ontwerpbestanden",
-   "de": "R2-Projektdaten",
-   "sv": "Ritningar för R2"
+   "en": "Try the R2",
+   "lv": "Izmēģināt R2",
+   "ru": "Попробовать R2",
+   "nl": "Probeer de R2",
+   "de": "R2 ausprobieren",
+   "sv": "Prova R2"
+  },
+  "gesture": {
+   "en": "Select A1 for the pixel border or P1 for the letters. Drag the dial to dim. Press it to cycle four border colours or mute the letters.",
+   "lv": "Izvēlies A1 pikseļu apmalei vai P1 burtiem. Velc regulatoru, lai mainītu spilgtumu. Nospied to, lai mainītu vienu no četrām apmales krāsām vai izslēgtu burtus.",
+   "ru": "Выберите A1 для пиксельной рамки или P1 для букв. Вращайте ручку для изменения яркости. Нажмите на неё, чтобы сменить один из четырёх цветов рамки или погасить буквы.",
+   "nl": "Kies A1 voor de pixelrand of P1 voor de letters. Sleep de knop om te dimmen. Druk om door vier randkleuren te bladeren of de letters uit te zetten.",
+   "de": "A1 wählt den Pixelrahmen, P1 die Buchstaben. Zum Dimmen am Regler ziehen. Drücken wechselt zwischen vier Rahmenfarben oder schaltet die Buchstaben aus.",
+   "sv": "Välj A1 för pixelramen eller P1 för bokstäverna. Dra i ratten för att dimra. Tryck för att växla mellan fyra ramfärger eller släcka bokstäverna."
+  },
+  "edge": {
+   "en": "Pixel border",
+   "lv": "Pikseļu apmale",
+   "ru": "Пиксельная рамка",
+   "nl": "Pixelrand",
+   "de": "Pixelrahmen",
+   "sv": "Pixelram"
+  },
+  "next": {
+   "en": "Next colour",
+   "lv": "Nākamā krāsa",
+   "ru": "Следующий цвет",
+   "nl": "Volgende kleur",
+   "de": "Nächste Farbe",
+   "sv": "Nästa färg"
+  },
+  "off": {
+   "en": "All off",
+   "lv": "Izslēgt visu",
+   "ru": "Выключить всё",
+   "nl": "Alles uit",
+   "de": "Alles aus",
+   "sv": "Släck allt"
+  },
+  "note": {
+   "en": "R2 simulation starts with both outputs lit. Hold A1 and P1 together to clear both levels.",
+   "lv": "Simulācijā abas izejas sākumā ir ieslēgtas. Turi A1 un P1 kopā, lai abus līmeņus atiestatītu uz nulli.",
+   "ru": "В симуляторе оба выхода включены. Удерживайте A1 и P1 одновременно, чтобы обнулить оба уровня.",
+   "nl": "De simulatie begint met beide uitgangen aan. Houd A1 en P1 tegelijk ingedrukt om beide niveaus op nul te zetten.",
+   "de": "In der Simulation sind beide Ausgänge anfangs an. A1 und P1 gleichzeitig gedrückt halten, um beide Werte auf null zu setzen.",
+   "sv": "Simuleringen börjar med båda utgångarna tända. Håll in A1 och P1 samtidigt för att nollställa båda nivåerna."
   }
  },
  "signs": {
