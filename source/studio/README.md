@@ -31,4 +31,8 @@ Use the buttons and sliders beside the sign with a keyboard or without WebGL. Th
 
 ## Mini engineering previews
 
-The /lumigrid/#mini section displays the M1 and R2 case renders from [the Mini case project](https://github.com/slafftrosheen/lumigrid/tree/main/hardware/mini/cases). Regenerate with render.py and copy M1.webp and R2.webp to site/assets/lumigrid. The two illustrations are static product studies. The ten-channel simulator remains an R10 and Compact demo. Keep the 40 A goal clearly identified as a design target until physical qualification. The volume form accepts mini, m1 and r2 in addition to the earlier model codes. Translation fields are editable under LumiGrid Mini in the admin.
+The /lumigrid/#mini section uses M1B.webp from the single-board M1 Rev B housing study and R2.webp from the [R2 case project](https://github.com/slafftrosheen/lumigrid/tree/main/hardware/mini/cases). The original M1 and P40 dimensions do not apply to Rev B. Keep 20 A clearly identified as a design target until physical qualification. The 29.6 × 141 × 21.5 mm housing dimensions exclude terminals, wiring and antenna hardware. The volume form accepts mini, m1 and r2. Both M1 options identify Rev B in the inquiry.
+
+## Sign examples
+
+The three workshop photos in #signs illustrate possible uses. The links load sample lettering, colour, motion and brightness into the existing R10 and Compact simulator. The channel descriptions are suggested installation layouts. The simulator shows the look on its sample letters and bars and sends no commands to hardware. Edit the descriptions in the LumiGrid admin under Применение в вывесках. Keep all six translations in sync.

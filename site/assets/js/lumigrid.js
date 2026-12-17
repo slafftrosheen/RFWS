@@ -421,6 +421,26 @@
       paint=neon(board,word);
       update();
     }
+    // Illustrative looks on the existing ten-channel virtual sign.
+    const examples = {
+      letters: ['OPEN','solid',36,32,50,[0,0,0,640,120]],
+      neon: ['CAFE','sweep',193,93,26,[0,0,540,450,0]],
+      stage: ['SHOW','chase',25,78,56,[430,0,30,550,0]]
+    };
+    d.querySelectorAll('[data-try-sign]').forEach(link => {
+      link.addEventListener('click', () => {
+        const [word, effect, hue, sat, speed, levels] = examples[link.dataset.trySign];
+        channels=names.map((_,i) => Object.assign(make(i), i<5 ?
+          {hue,sat,speed,fx:effects.indexOf(effect),value:860,last:860} :
+          {value:levels[i-5],last:levels[i-5] || 640}));
+        selected=0;
+        clock=1480;
+        letters.value=word;
+        setScene(null);
+        reletter();
+        studio.closest('#lab').focus({preventScroll:true});
+      });
+    });
     letters.oninput=reletter;
     letters.onfocus=()=>letters.select();
     board.onclick=e=>{
@@ -619,5 +639,15 @@
     devices.forEach(function (device) { lazy.observe(device); });
   }
 
+  const plans = d.querySelectorAll('[data-sign-plan]');
+  plans.forEach(plan => {
+    plan.addEventListener('toggle', () => {
+      if (!plan.open) return;
+      plans.forEach(other => { if (other !== plan) other.open=false; });
+      d.querySelectorAll('[data-sign-photo]').forEach(img => {
+        img.setAttribute('aria-hidden', String(img.dataset.signPhoto !== plan.dataset.signPlan));
+      });
+    });
+  });
   hero(); reveal(); depth(); studios(remoteSign());
 })();

@@ -1379,12 +1379,12 @@
    "sv": "Ett skyltfönster eller tusen?"
   },
   "text": {
-   "en": "Choose a model and volume. Ask for pilot timing, a wiring review and pricing for your rollout.",
-   "lv": "Izvēlieties modeli un daudzumu. Jautājiet par izmēģinājuma termiņiem, pieslēgumu un cenām.",
-   "ru": "Выберите модель и количество. Уточните сроки пилотной партии, схему подключения и цену для вашей сети.",
-   "nl": "Kies model en aantal. Vraag naar een proefserie, advies over de aansluiting en volumeprijzen.",
-   "de": "Modell und Stückzahl wählen. Fragen Sie nach Pilottermin, Anschlussplanung und Staffelpreisen.",
-   "sv": "Välj modell och antal. Fråga om pilotstart, inkoppling och volympris."
+   "en": "Send a drawing or photo, the sign dimensions and LED voltage. Tell us which parts should move, which should stay lit and how many sites you’re planning. We’ll review the layout before quoting.",
+   "lv": "Atsūtiet zīmējumu vai fotoattēlu, izkārtnes izmērus un LED spriegumu. Norādiet, kur gaismai jākustas, kur jāspīd vienmērīgi un cik objektu plānojat. Pirms piedāvājuma pārbaudīsim izkārtojumu.",
+   "ru": "Пришлите чертёж или фото, размеры вывески и напряжение светодиодов. Укажите, где нужна анимация, где постоянный свет и сколько объектов в проекте. Перед расчётом мы проверим схему.",
+   "nl": "Stuur een tekening of foto, de afmetingen en de ledspanning. Vertel wat moet bewegen, wat continu moet branden en om hoeveel locaties het gaat. We bekijken de indeling voor we een offerte maken.",
+   "de": "Schicken Sie eine Zeichnung oder ein Foto, die Maße und die LED-Spannung. Was soll sich bewegen, was soll dauerhaft leuchten und wie viele Standorte planen Sie? Vor dem Angebot prüfen wir die Aufteilung.",
+   "sv": "Skicka en ritning eller bild, skyltens mått och LED-spänningen. Berätta vad som ska röra sig, vad som ska lysa stadigt och hur många platser det gäller. Vi granskar upplägget inför offerten."
   },
   "button": {
    "en": "Request a quote",
@@ -1752,20 +1752,20 @@
    "sv": "LumiGrid Mini prototyper"
   },
   "title": {
-   "en": "One sign. Two kinds of light.",
-   "lv": "Viena izkārtne. Divi gaismas veidi.",
-   "ru": "Одна вывеска. Два типа света.",
-   "nl": "Eén bord. Twee soorten licht.",
-   "de": "Ein Schild. Zwei Lichtarten.",
-   "sv": "En skylt. Två slags ljus."
+   "en": "Two outputs in a slim profile",
+   "lv": "Divas izejas šaurā korpusā",
+   "ru": "Два выхода в узком корпусе",
+   "nl": "Twee uitgangen in een smal profiel",
+   "de": "Zwei Ausgänge im schmalen Profil",
+   "sv": "Två utgångar i ett smalt format"
   },
   "m1": {
-   "en": "Animate the pixel outline on A1 and dim the lettering on P1. One controller runs both outputs over Wi-Fi.",
-   "lv": "Veidojiet pikseļu animāciju kontūrai ar A1 un regulējiet burtu spilgtumu ar P1. Abas izejas vada viens Wi-Fi kontrolieris.",
-   "ru": "Запустите анимацию контура на A1 и настройте яркость букв на P1. Один контроллер управляет обоими выходами по Wi-Fi.",
-   "nl": "Animeer de pixelrand op A1 en dim de letters op P1. Eén controller stuurt beide uitgangen aan via wifi.",
-   "de": "Animieren Sie die Pixelkontur über A1 und dimmen Sie die Buchstaben über P1. Ein Controller steuert beide Ausgänge per WLAN.",
-   "sv": "Animera pixelkonturen med A1 och dimra bokstäverna med P1. En styrenhet hanterar båda utgångarna via wifi."
+   "en": "One board drives a moving pixel edge on A1 and dims the letters on P1. The 29.6 mm wide case is designed for narrow sign profiles.",
+   "lv": "Viena plate vada kustīgu pikseļu kontūru ar A1 un regulē burtu spilgtumu ar P1. 29,6 mm platais korpuss paredzēts šauriem izkārtņu profiliem.",
+   "ru": "Одна плата управляет анимацией контура на A1 и яркостью букв на P1. Корпус шириной 29,6 мм рассчитан на узкие профили вывесок.",
+   "nl": "Eén printplaat stuurt de bewegende pixelrand op A1 aan en dimt de letters op P1. De behuizing van 29,6 mm breed is ontworpen voor smalle profielen.",
+   "de": "Eine Platine animiert die Pixelkontur an A1 und dimmt die Buchstaben an P1. Das 29,6 mm breite Gehäuse ist für schmale Profile ausgelegt.",
+   "sv": "Ett kretskort animerar pixelkanten på A1 och dimrar bokstäverna på P1. Det 29,6 mm breda höljet är avsett för smala skyltprofiler."
   },
   "r2": {
    "en": "Tap A1 or P1, then turn the dial. See the level on a 2-inch screen. Recharge over USB-C.",
@@ -1776,12 +1776,12 @@
    "sv": "Välj A1 eller P1 och vrid på ratten. Se ljusnivån på en 2-tumsskärm. Ladda via USB-C."
   },
   "limit": {
-   "en": "Engineering preview. The 40 A continuous PWM target still needs thermal and fault testing. Battery fit and wireless control are under evaluation.",
-   "lv": "Izstrādes prototipi. PWM mērķis ir 40 A nepārtrauktā režīmā. Vēl jāveic termiskie un avārijas testi, jāpārbauda akumulatora izmēri un bezvadu vadība.",
-   "ru": "Прототипы. Цель для ШИМ — 40 А непрерывно. Предстоят тепловые и аварийные испытания, проверка посадки аккумулятора и беспроводного управления.",
-   "nl": "Prototypes. Het doel van 40 A continu via PWM vereist nog thermische en fouttests. We testen ook de pasvorm van de accu en de draadloze bediening.",
-   "de": "Prototypen. Das Ziel von 40 A PWM-Dauerstrom erfordert noch Wärme- und Fehlertests. Akkupassung und Funksteuerung werden geprüft.",
-   "sv": "Prototyper. Målet på 40 A kontinuerlig PWM-ström kräver värme- och feltester. Batteriets passform och trådlös styrning utvärderas."
+   "en": "M1 Rev B prototype. The 20 A continuous PWM target awaits thermal and fault testing. Allow extra room for terminals, cables and antenna. R2 battery fit and radio tests are pending.",
+   "lv": "M1 Rev B prototips. 20 A nepārtrauktas PWM strāvas mērķim vēl jāveic termiskie un avārijas režīmu testi. Atstājiet vietu spailēm, vadiem un antenai. R2 akumulatora un radiosakaru pārbaudes turpināsies.",
+   "ru": "Прототип M1 Rev B. Целевой длительный ток ШИМ 20 А требует тепловых и аварийных испытаний. Оставьте место для клемм, проводов и антенны. Посадку аккумулятора и радиосвязь R2 ещё предстоит проверить.",
+   "nl": "Prototype M1 Rev B. De beoogde continue PWM-stroom van 20 A vereist nog warmte- en fouttests. Houd ruimte vrij voor aansluitingen, kabels en antenne. De accupassing en radioverbinding van R2 moeten nog worden getest.",
+   "de": "Prototyp M1 Rev B. Für den angestrebten PWM-Dauerstrom von 20 A stehen Wärme- und Fehlerprüfungen aus. Platz für Klemmen, Kabel und Antenne einplanen. Akkusitz und Funkverbindung des R2 sind noch zu prüfen.",
+   "sv": "Prototyp M1 Rev B. Målet på 20 A kontinuerlig PWM-ström återstår att verifiera med värme- och felprov. Lämna plats för plintar, kablar och antenn. Batteriets passform och radiolänken i R2 ska också testas."
   },
   "ask": {
    "en": "Discuss a Mini pilot",
@@ -1792,12 +1792,118 @@
    "sv": "Diskutera ett Mini-pilotprojekt"
   },
   "docs": {
-   "en": "Mini engineering files",
-   "lv": "Mini tehniskie faili",
-   "ru": "Технические файлы Mini",
-   "nl": "Technische bestanden Mini",
-   "de": "Technische Unterlagen Mini",
-   "sv": "Tekniska filer för Mini"
+   "en": "R2 design files",
+   "lv": "R2 projekta faili",
+   "ru": "Файлы проекта R2",
+   "nl": "R2-ontwerpbestanden",
+   "de": "R2-Projektdaten",
+   "sv": "Ritningar för R2"
+  }
+ },
+ "signs": {
+  "kicker": {
+   "en": "Lighting for signs",
+   "lv": "Izkārtņu apgaismojums",
+   "ru": "Подсветка вывесок",
+   "nl": "Licht voor reclame",
+   "de": "Licht für Werbeanlagen",
+   "sv": "Ljus för skyltar"
+  },
+  "title": {
+   "en": "What should light up first?",
+   "lv": "Ko izgaismot vispirms?",
+   "ru": "Что зажечь первым?",
+   "nl": "Wat licht er als eerste op?",
+   "de": "Was soll zuerst leuchten?",
+   "sv": "Vad ska lysa först?"
+  },
+  "caption": {
+   "en": "Sign examples from our workshop. Try the lighting ideas in the simulator.",
+   "lv": "Izkārtnes no mūsu darbnīcas. Izmēģiniet apgaismojuma idejas simulatorā.",
+   "ru": "Вывески из нашей мастерской. Попробуйте варианты подсветки в симуляторе.",
+   "nl": "Voorbeelden uit onze werkplaats. Probeer de lichtideeën in de simulator.",
+   "de": "Beispiele aus unserer Werkstatt. Testen Sie die Lichtideen im Simulator.",
+   "sv": "Skyltar från vår verkstad. Prova ljusidéerna i simulatorn."
+  },
+  "cta": {
+   "en": "Try this look",
+   "lv": "Izmēģināt efektu",
+   "ru": "Попробовать эффект",
+   "nl": "Probeer dit effect",
+   "de": "Effekt ausprobieren",
+   "sv": "Prova effekten"
+  },
+  "letters": {
+   "en": "Shopfront letters",
+   "lv": "Fasādes burti",
+   "ru": "Буквы на фасаде",
+   "nl": "Gevelletters",
+   "de": "Fassadenbuchstaben",
+   "sv": "Fasadbokstäver"
+  },
+  "letters_text": {
+   "en": "Keep the name easy to read from across the street. Put the letter faces on one dimmer and the halo on another. Save a softer scene for closing time and schedule the change on Compact.",
+   "lv": "Lai nosaukumu varētu izlasīt no ielas otras puses, regulējiet burtu priekšpuses un fona gaismu atsevišķi. Saglabājiet mierīgāku ainu vakaram un iestatiet pārslēgšanās laiku Compact kontrolierī.",
+   "ru": "Чтобы название читалось с другой стороны улицы, регулируйте яркость лицевой и контражурной подсветки отдельно. Сохраните приглушённую сцену и задайте на Compact время перехода после закрытия.",
+   "nl": "Houd de naam leesbaar vanaf de overkant. Geef de voorzijde en de gloed op de muur elk een eigen dimmer. Sla een zachtere scène op en laat Compact bij sluitingstijd omschakelen.",
+   "de": "Der Name soll auch von der anderen Straßenseite lesbar sein. Dimmen Sie Front und Lichtkranz getrennt. Speichern Sie eine dezente Szene und lassen Sie Compact zum Ladenschluss umschalten.",
+   "sv": "Gör namnet lätt att läsa från andra sidan gatan. Dimra bokstävernas framsida och ljuset mot väggen var för sig. Spara en mjukare scen och låt Compact växla vid stängning."
+  },
+  "letters_key": {
+   "en": "P1  Letter faces   /   P2  Halo",
+   "lv": "P1  Burtu priekšpuse   /   P2  Fons",
+   "ru": "P1  Лицевая часть   /   P2  Ореол",
+   "nl": "P1  Voorzijde   /   P2  Lichtkrans",
+   "de": "P1  Front   /   P2  Lichtkranz",
+   "sv": "P1  Framsida   /   P2  Bakljus"
+  },
+  "neon": {
+   "en": "Neon and lightboxes",
+   "lv": "Neons un gaismas kastes",
+   "ru": "Неон и световые короба",
+   "nl": "Neon en lichtbakken",
+   "de": "Neon und Leuchtkästen",
+   "sv": "Neon och ljuslådor"
+  },
+  "neon_text": {
+   "en": "Draw the eye to a café window with a slow colour sweep around the edge. Keep the menu evenly lit. One pixel strip and one dimmable circuit make this a good fit for a Mini pilot.",
+   "lv": "Piesaistiet skatienu kafejnīcas skatlogam ar lēnu krāsu pāreju gar malu. Ēdienkarti izgaismojiet vienmērīgi. Viena pikseļu lente un viena dimmējama ķēde ir piemērota Mini izmēģinājumam.",
+   "ru": "Пустите плавную цветовую волну по контуру витрины кафе, оставив меню равномерно освещённым. Для пилотного проекта Mini подойдут одна адресная лента и один контур с регулировкой яркости.",
+   "nl": "Laat een langzame kleurgolf langs de rand van het caféraam lopen. Houd de menukaart gelijkmatig verlicht. Eén pixelstrip en één dimbaar circuit passen bij een proef met Mini.",
+   "de": "Ein langsamer Farbverlauf am Rand lenkt den Blick ins Caféfenster. Die Speisekarte bleibt gleichmäßig beleuchtet. Ein Pixelstreifen und ein dimmbarer Stromkreis passen zu einem Mini-Pilotprojekt.",
+   "sv": "Låt en långsam färgvåg löpa längs kaféfönstrets kant. Håll menyn jämnt belyst. En pixelslinga och en dimbar krets passar för ett pilotprojekt med Mini."
+  },
+  "neon_key": {
+   "en": "A1  Outline   /   P1  Lightbox",
+   "lv": "A1  Kontūra   /   P1  Gaismas kaste",
+   "ru": "A1  Контур   /   P1  Короб",
+   "nl": "A1  Rand   /   P1  Lichtbak",
+   "de": "A1  Kontur   /   P1  Leuchtkasten",
+   "sv": "A1  Kontur   /   P1  Ljuslåda"
+  },
+  "stage": {
+   "en": "Venues and events",
+   "lv": "Pasākumu vietas",
+   "ru": "Площадки и события",
+   "nl": "Podia en evenementen",
+   "de": "Bühnen und Events",
+   "sv": "Scener och evenemang"
+  },
+  "stage_text": {
+   "en": "Run a chase across the entrance as doors open. Group the letters for a single fade, then hand control to the lighting desk over Art-Net or sACN. Compact returns to its saved scene if the feed stops.",
+   "lv": "Atverot durvis, palaidiet skrienošu gaismu pāri ieejai. Grupējiet burtus kopīgai aptumšošanai un nododiet vadību gaismu pultij ar Art-Net vai sACN. Ja signāls pazūd, Compact atjauno saglabāto ainu.",
+   "ru": "При открытии дверей запустите бегущую волну над входом. Объедините буквы в группу для плавного затухания и передайте управление пульту по Art-Net или sACN. При потере сигнала Compact вернётся к сохранённой сцене.",
+   "nl": "Laat bij opening een looplicht over de entree gaan. Groepeer de letters voor één fade en geef de lichttafel de regie via Art-Net of sACN. Valt het signaal weg, dan keert Compact terug naar de opgeslagen scène.",
+   "de": "Zum Einlass läuft ein Lichtpunkt über den Eingang. Blenden Sie die Buchstaben als Gruppe aus und übergeben Sie die Steuerung per Art-Net oder sACN ans Lichtpult. Fällt das Signal aus, ruft Compact die gespeicherte Szene auf.",
+   "sv": "Låt ett löpljus gå över entrén när dörrarna öppnas. Gruppera bokstäverna för en gemensam nedtoning och lämna över till ljusbordet via Art-Net eller sACN. Om signalen försvinner återgår Compact till den sparade scenen."
+  },
+  "stage_key": {
+   "en": "A1–A5  Letters   /   P1  Backlight",
+   "lv": "A1–A5  Burti   /   P1  Fons",
+   "ru": "A1–A5  Буквы   /   P1  Фон",
+   "nl": "A1–A5  Letters   /   P1  Achterlicht",
+   "de": "A1–A5  Buchstaben   /   P1  Hintergrund",
+   "sv": "A1–A5  Bokstäver   /   P1  Bakljus"
   }
  }
 }

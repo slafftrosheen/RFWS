@@ -25,7 +25,7 @@ if len(page["lab"]["effects"]) != 24 or any(
     len(p.split(",")) != 14 for p in page["lab"]["palette_names"].values()
 ):
     raise ValueError("Check effects and palettes against Rev E firmware")
-for asset in ("Compact", "R10", "Boards", "Exploded", "M1", "R2"):
+for asset in ("Compact", "R10", "Boards", "Exploded", "M1B", "R2"):
     if not (site / f"assets/lumigrid/{asset}.webp").is_file():
         raise FileNotFoundError(asset)
 print("LumiGrid content and product images checked")
