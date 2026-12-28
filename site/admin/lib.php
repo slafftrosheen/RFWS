@@ -272,7 +272,7 @@ function admin_page(string $title, string $body, string $cur = '', array $o = []
     $tabs = !empty($o['langtabs']) ? lang_tabs($o['langdata'] ?? []) : '';
     $v = 'editor1-' . @filemtime(__DIR__ . '/assets/admin.css') . '-' . @filemtime(__DIR__ . '/assets/admin.js');
     echo '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>' . e($title) . ' · Админка Reclame Fabriek</title>'
-       . '<link rel="icon" href="/assets/brand/favicon.svg"><link rel="stylesheet" href="/assets/css/fonts.css"><link rel="stylesheet" href="/admin/assets/admin.css?v=' . $v . '"><script src="/admin/assets/admin.js?v=' . $v . '" defer></script></head>'
+       . '<link rel="icon" href="/assets/brand/favicon.svg"><link rel="stylesheet" href="/assets/css/fonts.css?v=rf27type1"><link rel="stylesheet" href="/admin/assets/admin.css?v=' . $v . '"><script src="/admin/assets/admin.js?v=' . $v . '" defer></script></head>'
        . '<body data-csrf="' . e($_SESSION['csrf']) . '" data-l="' . e($o['lang'] ?? 'ru') . '"><header class="top"><a class="logo" href="' . aurl() . '"><img src="/assets/brand/rf-logo-original-160.png" alt=""><span><b>Reclame Fabriek</b><i>Управление сайтом</i></span></a>'
        . '<button class="b-ic menu-btn" type="button" data-menu aria-label="Меню">☰</button><div class="top-r"><a class="b b-ghost" href="/" target="_blank" rel="noopener">Открыть сайт ↗</a><span class="who">' . e($me['name'] ?? '') . '</span>'
        . '<form method="post" action="' . aurl('a=logout') . '">' . csrf_field() . '<button class="b b-ghost" type="submit">Выйти</button></form></div></header>'
@@ -293,7 +293,7 @@ function media_dialog(): string {
 }
 function bare_page(string $title, string $body): void {
     echo '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>' . e($title) . ' · Reclame Fabriek</title>'
-       . '<link rel="stylesheet" href="/assets/css/fonts.css"><link rel="stylesheet" href="/admin/assets/admin.css"></head><body class="bare"><main class="login"><img src="/assets/brand/rf-logo-original-160.png" alt="Reclame Fabriek" width="72" height="72">' . $body . '</main></body></html>';
+       . '<link rel="stylesheet" href="/assets/css/fonts.css?v=rf27type1"><link rel="stylesheet" href="/admin/assets/admin.css"></head><body class="bare"><main class="login"><img src="/assets/brand/rf-logo-original-160.png" alt="Reclame Fabriek" width="72" height="72">' . $body . '</main></body></html>';
 }
 
 const PHP_SAFE = ['8.2' => ['8.2.35', '2026-12-31'], '8.3' => ['8.3.36', '2027-12-31'], '8.4' => ['8.4.27', '2028-12-31'], '8.5' => ['8.5.12', '2029-12-31']];
