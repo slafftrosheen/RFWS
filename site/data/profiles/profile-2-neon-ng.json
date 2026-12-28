@@ -4,12 +4,12 @@
  "order": 21,
  "published": true,
  "title": {
-  "en": "Profile 2 Neon NG",
-  "lv": "Profile 2 Neon NG",
-  "ru": "Profile 2 Neon NG",
-  "nl": "Profile 2 Neon NG",
-  "de": "Profile 2 Neon NG",
-  "sv": "Profile 2 Neon NG"
+  "en": "Profile LED Glass Neon",
+  "lv": "Profile LED Glass Neon",
+  "ru": "Profile LED Glass Neon",
+  "nl": "Profile LED Glass Neon",
+  "de": "Profile LED Glass Neon",
+  "sv": "Profile LED Glass Neon"
  },
  "subtitle": {
   "en": "LED Glass Neon NG letters",
@@ -57,15 +57,15 @@
  ],
  "seo": {
   "description": {
-   "en": "Profile 2 Neon NG · LED Glass Neon NG letters",
-   "lv": "Profile 2 Neon NG · LED Glass Neon NG burti",
-   "ru": "Profile 2 Neon NG · Буквы LED Glass Neon NG",
-   "nl": "Profile 2 Neon NG · LED Glass Neon NG-letters",
-   "de": "Profile 2 Neon NG · LED Glass Neon NG Buchstaben",
-   "sv": "Profile 2 Neon NG · LED Glass Neon NG-bokstäver"
+   "en": "Profile LED Glass Neon · LED Glass Neon NG letters",
+   "lv": "Profile LED Glass Neon · LED Glass Neon NG burti",
+   "ru": "Profile LED Glass Neon · Буквы LED Glass Neon NG",
+   "nl": "Profile LED Glass Neon · LED Glass Neon NG-letters",
+   "de": "Profile LED Glass Neon · LED Glass Neon NG Buchstaben",
+   "sv": "Profile LED Glass Neon · LED Glass Neon NG-bokstäver"
   }
  },
- "updated": "2026-12-28T15:55:56",
+ "updated": "2026-12-28T16:30:30",
  "custom_depth": true,
  "diagram": ""
 }

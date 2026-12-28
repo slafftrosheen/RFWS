@@ -513,6 +513,7 @@ function page_story(array $s): string {
 
 function page_led_glass_neon(): string {
     $c = page_data('led-glass-neon');
+    $profile = items('profiles')['profile-2-neon-ng'] ?? null;
     $head = $c['head'] ?? [];
     $title = tr($head['title'] ?? []) ?: 'LED Glass Neon™';
     $photos = '';
@@ -537,7 +538,7 @@ function page_led_glass_neon(): string {
         . '<section class="neon-partnership"><h2>' . e(tr($c['partnership']['title'] ?? [])) . '</h2>' . rich(tr($c['partnership']['body'] ?? []))
         . '<p><strong>' . e(tr($c['partnership']['closing'] ?? [])) . '</strong></p>'
         . '<div class="hero-act"><a class="btn btn-dark" href="' . e(url('/contact/')) . '?profile=profile-2-neon-ng#quote">' . e(ui('cta.quote')) . '</a>'
-        . '<a class="lnk" href="' . e(url('/profile-2-neon-ng/')) . '">Profile 2 Neon NG ' . icon('arrow', 'ic ic-s') . '</a></div>'
+        . ($profile ? '<a class="lnk" href="' . e(url('/' . $profile['slug'] . '/')) . '">' . e(tr($profile['title'])) . ' ' . icon('arrow', 'ic ic-s') . '</a>' : '') . '</div>'
         . '</section></div></div></article>';
     return layout(tr($c['seo']['title'] ?? []) ?: $title, tr($c['seo']['description'] ?? []), '/led-glass-neon/', $body,
         ['og' => media_big($head['images'][0] ?? null)]);
