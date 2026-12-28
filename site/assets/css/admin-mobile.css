@@ -1,0 +1,43 @@
+/* Keep translated controls inside the editor without shrinking the text. */
+.sec-b,.listf-rows,.lrow-b{grid-template-columns:minmax(0,1fr)}
+.i18n .li{grid-template-columns:34px minmax(0,1fr)}
+.i18n .li>*,.fld,.edit>*,.grid2>*,.lrow,.sec>summary h2{min-width:0;overflow-wrap:anywhere}
+.rt-bar,.ph-act,.imgf,.mdlg-f{flex-wrap:wrap}
+.fld :is(input,textarea,select),.filt>*{min-width:0;max-width:100%}
+@media(max-width:900px){
+ .top{padding-inline:14px;gap:12px}
+ .top .menu-btn{flex:none;width:44px;height:44px}
+ .side a{min-height:44px}
+ .sidebox{position:static}
+ .tbl :is(td,th){overflow-wrap:anywhere;min-width:0}
+}
+@media(max-width:640px){
+ .top{padding-inline:10px;gap:6px}
+ .top-r{gap:4px}
+ .top .b{padding-inline:9px;min-height:44px;letter-spacing:.02em}
+ .top .logo span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .ltabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding-block:6px}
+ .ltabs>span{text-align:center;margin:0}
+ .ltabs button{min-height:40px;padding:4px 2px;font-size:.83rem}
+ .ltabs button[role=tab]{font-size:0}
+ .ltabs button[role=tab]::before{content:attr(data-ltab);text-transform:uppercase;font:600 .95rem/1 var(--fh)}
+ .ltabs button .okm,.ltabs button .badge{font-size:.77rem;margin-left:4px}
+ .main{padding:18px 12px 64px}
+ .main .card{padding:14px 12px}
+ .main .b{white-space:normal;overflow-wrap:anywhere}
+ .sec>summary{gap:8px}
+ .sec>summary .dots{max-width:72px}
+ .imgf{gap:10px}
+ .imgf-prev{width:min(50%,180px)}
+ .lrow-b{padding:10px}
+ .lrow-h{flex-wrap:wrap}
+ .lrow-h .lrow-t{min-width:0;overflow-wrap:anywhere}
+ .dl{grid-template-columns:minmax(0,1fr)}
+ .dl dd{overflow-wrap:anywhere}
+}
+@media(max-width:380px){
+ .top{padding-inline:8px;gap:4px}
+ .top .b{padding-inline:7px}
+ .main .stats{grid-template-columns:minmax(0,1fr)}
+ .imgf-act .b{padding-inline:10px}
+}
