@@ -261,17 +261,16 @@ function where_label(string $w): array {
 }
 function admin_page(string $title, string $body, string $cur = '', array $o = []): void {
     $me = me(); $new = count(array_filter(glob(DATA . '/_inbox/*.json') ?: [], fn($f) => empty(json_decode((string)file_get_contents($f), true)['read'])));
-    $pc = function_exists('padm_counts') ? padm_counts() : [0, 0];
     $nav = [['dash', 'Обзор', aurl()], ['-', 'Страницы'], ['page:home', 'Главная', aurl('a=page&id=home')], ['page:product-profiles', 'Продукция (общая)', aurl('a=page&id=product-profiles')],
-            ['page:projects', 'Проекты', aurl('a=page&id=projects')], ['page:signage-research', 'Исследования', aurl('a=page&id=signage-research')], ['page:lumigrid', 'LUMIGRID', aurl('a=page&id=lumigrid')], ['page:contact', 'Контакты', aurl('a=page&id=contact')],
+            ['page:projects', 'Проекты', aurl('a=page&id=projects')], ['page:signage-research', 'Исследования', aurl('a=page&id=signage-research')], ['page:lumisign-control', 'LumiSign Control', aurl('a=page&id=lumisign-control')], ['page:contact', 'Контакты', aurl('a=page&id=contact')],
             ['page:privacy-policy', 'Конфиденциальность', aurl('a=page&id=privacy-policy')], ['-', 'Каталог'], ['profiles', 'Профили продукции', aurl('a=profiles')], ['stories', 'Истории проектов', aurl('a=stories')],
-            ['media', 'Медиатека', aurl('a=media')], ['-', 'Кабинет клиентов'], ['portal', 'Запросы клиентов' . ($pc[0] ? ' <b class="badge">' . $pc[0] . '</b>' : ''), aurl('a=portal')], ['pclients', 'Клиенты' . ($pc[1] ? ' <b class="badge">' . $pc[1] . '</b>' : ''), aurl('a=pclients')], ['pboard', 'Доска производства', aurl('a=pboard')], ['pcal', 'График монтажа', aurl('a=pcal')], ['pprices', 'Прайс-лист', aurl('a=pprices')], ['preplies', 'Шаблоны ответов', aurl('a=preplies')], ['psettings', 'Настройки кабинета', aurl('a=psettings')], ['-', 'Работа'], ['inbox', 'Заявки с сайта' . ($new ? ' <b class="badge">' . $new . '</b>' : ''), aurl('a=inbox')], ['translate', 'Переводы', aurl('a=translate')],
+            ['media', 'Медиатека', aurl('a=media')], ['-', 'Работа'], ['inbox', 'Заявки с сайта' . ($new ? ' <b class="badge">' . $new . '</b>' : ''), aurl('a=inbox')], ['translate', 'Переводы', aurl('a=translate')],
             ['-', 'Система'], ['ui', 'Тексты интерфейса', aurl('a=ui')], ['settings', 'Настройки', aurl('a=settings')], ['users', 'Пользователи', aurl('a=users')], ['backup', 'Резервная копия', aurl('a=backup')]];
     $n = '';
     foreach ($nav as $x) $n .= $x[0] === '-' ? '<li class="nh">' . e($x[1]) . '</li>' : '<li><a href="' . e($x[2]) . '"' . ($x[0] === $cur ? ' aria-current="page"' : '') . '>' . $x[1] . '</a></li>';
     $fl = ''; foreach ($_SESSION['flash'] ?? [] as [$tone, $m]) $fl .= '<div class="flash flash-' . e($tone) . '" role="status">' . e($m) . '</div>'; unset($_SESSION['flash']);
     $tabs = !empty($o['langtabs']) ? lang_tabs($o['langdata'] ?? []) : '';
-    $v = @filemtime(__DIR__ . '/assets/admin.css') . '-' . @filemtime(__DIR__ . '/assets/admin.js');
+    $v = 'editor1-' . @filemtime(__DIR__ . '/assets/admin.css') . '-' . @filemtime(__DIR__ . '/assets/admin.js');
     echo '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>' . e($title) . ' · Админка Reclame Fabriek</title>'
        . '<link rel="icon" href="/assets/brand/favicon.svg"><link rel="stylesheet" href="/assets/css/fonts.css"><link rel="stylesheet" href="/admin/assets/admin.css?v=' . $v . '"><script src="/admin/assets/admin.js?v=' . $v . '" defer></script></head>'
        . '<body data-csrf="' . e($_SESSION['csrf']) . '" data-l="' . e($o['lang'] ?? 'ru') . '"><header class="top"><a class="logo" href="' . aurl() . '"><img src="/assets/brand/rf-logo-original-160.png" alt=""><span><b>Reclame Fabriek</b><i>Управление сайтом</i></span></a>'
@@ -295,4 +294,16 @@ function media_dialog(): string {
 function bare_page(string $title, string $body): void {
     echo '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>' . e($title) . ' · Reclame Fabriek</title>'
        . '<link rel="stylesheet" href="/assets/css/fonts.css"><link rel="stylesheet" href="/admin/assets/admin.css"></head><body class="bare"><main class="login"><img src="/assets/brand/rf-logo-original-160.png" alt="Reclame Fabriek" width="72" height="72">' . $body . '</main></body></html>';
+}
+
+const PHP_SAFE = ['8.2' => ['8.2.35', '2026-12-31'], '8.3' => ['8.3.36', '2027-12-31'], '8.4' => ['8.4.27', '2028-12-31'], '8.5' => ['8.5.12', '2029-12-31']];
+function php_health(): string {
+    $br = PHP_MAJOR_VERSION . '.' . PHP_MINOR_VERSION; $v = PHP_MAJOR_VERSION . '.' . PHP_MINOR_VERSION . '.' . PHP_RELEASE_VERSION;
+    if (version_compare($br, '8.6', '>=')) return '';
+    $row = PHP_SAFE[$br] ?? null;
+    if (!$row) $msg = 'PHP ' . $v . ' больше не получает исправлений безопасности. Попросите хостинг или разработчика переключить сайт на PHP 8.4 или 8.5 — сайт с ними совместим.';
+    elseif (version_compare($v, $row[0], '<')) $msg = 'На сервере PHP ' . $v . ' без важных исправлений безопасности (нужна версия ' . $row[0] . ' или новее, лучше 8.4 / 8.5). Попросите хостинг обновить PHP.';
+    elseif (strtotime($row[1]) - time() < 120 * 86400) $msg = 'PHP ' . $br . ' перестанет получать исправления безопасности ' . date('d.m.Y', strtotime($row[1])) . '. Заранее попросите хостинг переключить сайт на PHP 8.4 или 8.5.';
+    else return '';
+    return '<div class="flash flash-err phpwarn" role="status"><b>Сервер:</b> ' . e($msg) . '</div>';
 }

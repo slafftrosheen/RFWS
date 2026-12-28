@@ -1,7 +1,7 @@
 <?php
 /* Reclame Fabriek CMS · core helpers shared by the website and the admin. No database: content lives in /data as JSON. */
 declare(strict_types=1);
-// The factory's clock: dates and times on the site, in the portal, e-mails and calendar files are Daugavpils time, whatever the server's own zone.
+// Website and admin timestamps use local factory time.
 date_default_timezone_set('Europe/Riga');
 mb_internal_encoding('UTF-8');
 define('ROOT', dirname(__DIR__));
@@ -9,8 +9,8 @@ define('DATA', ROOT . '/data');
 define('UPLOADS', ROOT . '/uploads');
 const LANG_NAMES = ['en' => 'English', 'lv' => 'Latviešu', 'ru' => 'Русский', 'nl' => 'Nederlands', 'de' => 'Deutsch', 'sv' => 'Svenska'];
 const LANG_NAMES_RU = ['en' => 'Английский', 'lv' => 'Латышский', 'ru' => 'Русский', 'nl' => 'Нидерландский', 'de' => 'Немецкий', 'sv' => 'Шведский'];
-const LIGHT_KINDS = ['frontlit', 'corona', 'neon', 'front_corona', 'front_side', 'unlit', 'flat', 'lightbox'];
-const PAGE_PATHS = ['home' => '/', 'product-profiles' => '/product-profiles/', 'projects' => '/projects/', 'signage-research' => '/signage-research/', 'contact' => '/contact/', 'privacy-policy' => '/privacy-policy/', 'lumigrid' => '/lumigrid/'];
+const LIGHT_KINDS = ['frontlit', 'corona', 'neon', 'front_corona', 'front_side', 'multi', 'bulb', 'unlit', 'flat', 'lightbox'];
+const PAGE_PATHS = ['home' => '/', 'product-profiles' => '/product-profiles/', 'projects' => '/projects/', 'signage-research' => '/signage-research/', 'contact' => '/contact/', 'privacy-policy' => '/privacy-policy/', 'lumisign-control' => '/lumisign-control/'];
 
 /* ---------- JSON storage (atomic write + history) ---------- */
 function jread(string $rel, $default = null) {
@@ -34,7 +34,7 @@ function jwrite(string $rel, $data, bool $history = true): void {
     file_put_contents($tmp, json_encode($data, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES), LOCK_EX);
     rename($tmp, $f);
     cache_bust();
-    if ($rel[0] !== '_' || str_starts_with($rel, '_auth/db')) page_cache_clear();   // content changed (not just an inbox / login record)
+    if ($rel[0] !== '_') page_cache_clear();   // content changed (not just an inbox / login record)
 }
 function cache_bust(): void { $GLOBALS['__cache'] = []; }
 /** Drop every cached page (called after any content change). */

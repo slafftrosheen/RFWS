@@ -1,5 +1,5 @@
 {
-  "name": "rfws-lumigrid-studio",
+  "name": "rfws-lumisign-control-studio",
   "private": true,
   "scripts": {
     "build": "esbuild viewer.js --bundle --format=esm --minify --target=es2020 --supported:template-literal=false --outfile=../../site/assets/js/lg-studio.min.js"

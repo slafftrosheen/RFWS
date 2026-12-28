@@ -1,0 +1,2068 @@
+{
+ "seo": {
+  "title": {
+   "en": "LumiSign Control Led Node + R10 · Led Node Mini + R2",
+   "lv": "LumiSign Control Led Node + R10 · Led Node Mini + R2",
+   "ru": "LumiSign Control Led Node + R10 · Led Node Mini + R2",
+   "nl": "LumiSign Control Led Node + R10 · Led Node Mini + R2",
+   "de": "LumiSign Control Led Node + R10 · Led Node Mini + R2",
+   "sv": "LumiSign Control Led Node + R10 · Led Node Mini + R2"
+  },
+  "description": {
+   "en": "Control five pixel strips and five PWM channels over local Wi-Fi. Explore the Led Node controller, R10 remote and 24 effects. Request a project quote.",
+   "lv": "Vadiet piecas pikseļu lentes un piecus PWM kanālus vietējā Wi-Fi tīklā. Iepazīstiet Led Node, R10 pulti un 24 efektus. Pieprasiet piedāvājumu.",
+   "ru": "Пять пиксельных лент и пять каналов ШИМ в локальной сети Wi-Fi. Оцените Led Node, пульт R10 и 24 эффекта. Запросите расчёт.",
+   "nl": "Bedien vijf pixelstrips en vijf PWM-kanalen via lokale wifi. Ontdek Led Node, de R10 en 24 effecten. Vraag een offerte aan.",
+   "de": "Fünf Pixelstreifen und fünf PWM-Kanäle im lokalen WLAN steuern. Led Node, R10 und 24 Effekte entdecken und Angebot anfordern.",
+   "sv": "Styr fem pixelslingor och fem PWM-kanaler via lokalt wifi. Upptäck Led Node, R10 och 24 effekter. Be om offert."
+  }
+ },
+ "head": {
+  "kicker": {
+   "en": "Launching in January",
+   "ru": "Запуск в январе",
+   "de": "Marktstart im Januar",
+   "nl": "Lancering in januari",
+   "lv": "Tirdzniecībā janvārī",
+   "sv": "Lansering i januari"
+  },
+  "title": {
+   "en": "LumiSign Control",
+   "lv": "LumiSign Control",
+   "ru": "LumiSign Control",
+   "nl": "LumiSign Control",
+   "de": "LumiSign Control",
+   "sv": "LumiSign Control"
+  },
+  "tagline": {
+   "en": "One sign. A different look after dark.",
+   "lv": "Viena izkārtne. Cits izskats vakarā.",
+   "ru": "Одна вывеска. Новый облик с наступлением темноты.",
+   "nl": "Eén gevel. Een andere uitstraling na zonsondergang.",
+   "de": "Ein Schild. Ein neuer Look am Abend.",
+   "sv": "En skylt. Ett nytt uttryck efter mörkrets inbrott."
+  },
+  "lead": {
+   "en": "Led Node controls five pixel strips and five dimmable circuits. Its R10 handheld remote has a key for each output. For one strip and one dimmer, pair Led Node Mini with the two-key R2 remote.",
+   "ru": "Led Node управляет пятью адресными лентами и пятью каналами диммирования. На пульте R10 у каждого канала своя клавиша. Для одной ленты и одного диммера подойдёт Led Node Mini с двухкнопочным пультом R2.",
+   "de": "Led Node steuert fünf Pixelstreifen und fünf dimmbare Stromkreise. Die Fernbedienung R10 hat für jeden Ausgang eine Taste. Für einen Streifen und einen Dimmer gibt es Led Node Mini mit der Zwei-Tasten-Fernbedienung R2.",
+   "nl": "Led Node stuurt vijf pixelstrips en vijf dimbare circuits aan. Op de R10-afstandsbediening heeft elke uitgang een eigen toets. Voor één strip en één dimmer is er Led Node Mini met de R2-afstandsbediening met twee toetsen.",
+   "lv": "Led Node vada piecas pikseļu lentes un piecas aptumšojamas ķēdes. R10 pultij katrai izejai ir sava poga. Vienai lentei un vienam dimmerim izvēlieties Led Node Mini ar divu pogu R2 pulti.",
+   "sv": "Led Node styr fem pixelremsor och fem dimbara kretsar. Fjärrkontrollen R10 har en knapp per utgång. För en remsa och en dimmer finns Led Node Mini med fjärrkontrollen R2 med två knappar."
+  },
+  "button": {
+   "en": "Request a quote",
+   "lv": "Pieprasīt piedāvājumu",
+   "ru": "Запросить расчёт",
+   "nl": "Offerte aanvragen",
+   "de": "Angebot anfordern",
+   "sv": "Be om offert"
+  },
+  "button2": {
+   "en": "Light the storefront",
+   "ru": "Подсветить витрину",
+   "de": "Licht testen",
+   "nl": "Verlicht de winkel",
+   "lv": "Izgaismot skatlogu",
+   "sv": "Tänd butiken"
+  },
+  "canvas": {
+   "en": "The word LumiSign Control drawn in LED pixels that switch on",
+   "lv": "Vārds LumiSign Control no LED pikseļiem, kas iedegas",
+   "ru": "Слово LumiSign Control из светодиодных пикселей, которые зажигаются",
+   "nl": "Het woord LumiSign Control in LED-pixels die aangaan",
+   "de": "Das Wort LumiSign Control aus LED-Pixeln, die aufleuchten",
+   "sv": "Ordet LumiSign Control i LED-pixlar som tänds"
+  }
+ },
+ "stats": {
+  "items": [
+   {
+    "value": "10",
+    "label": {
+     "en": "outputs per Led Node",
+     "lv": "izejas vienā Led Node",
+     "ru": "выходов на Led Node",
+     "nl": "uitgangen per Led Node",
+     "de": "Ausgänge je Led Node",
+     "sv": "utgångar per Led Node"
+    }
+   },
+   {
+    "value": "256",
+    "label": {
+     "en": "pixels per strip output",
+     "lv": "pikseļi uz lentes izeju",
+     "ru": "пикселей на выход ленты",
+     "nl": "pixels per stripuitgang",
+     "de": "Pixel pro Streifenausgang",
+     "sv": "pixlar per slingutgång"
+    }
+   },
+   {
+    "value": "24",
+    "label": {
+     "en": "effects in the firmware",
+     "lv": "efekti programmatūrā",
+     "ru": "эффекта в прошивке",
+     "nl": "effecten in de firmware",
+     "de": "Effekte in der Firmware",
+     "sv": "effekter i firmwaren"
+    }
+   },
+   {
+    "value": "32",
+    "label": {
+     "en": "saved scenes",
+     "lv": "saglabātas ainas",
+     "ru": "сохранённые сцены",
+     "nl": "opgeslagen scènes",
+     "de": "gespeicherte Szenen",
+     "sv": "sparade scener"
+    }
+   }
+  ]
+ },
+ "system": {
+  "kicker": {
+   "en": "The system",
+   "lv": "Sistēma",
+   "ru": "Система",
+   "nl": "Het systeem",
+   "de": "Das System",
+   "sv": "Systemet"
+  },
+  "title": {
+   "en": "From our workshop to the façade",
+   "lv": "No mūsu darbnīcas līdz fasādei",
+   "ru": "Из нашего цеха — на фасад",
+   "nl": "Van onze werkplaats naar de gevel",
+   "de": "Von unserer Werkstatt an die Fassade",
+   "sv": "Från vår verkstad till fasaden"
+  },
+  "text": {
+   "en": "LumiSign Control connects the signs we build with the way they are lit, so letters, neon and lightboxes work as one installation.",
+   "lv": "LumiSign Control savieno mūsu izgatavotās izkārtnes ar to apgaismojumu, lai burti, neons un gaismas kastes darbotos kā viena instalācija.",
+   "ru": "LumiSign Control связывает вывески, которые мы делаем, с тем, как они светятся: буквы, неон и лайтбоксы работают как одна установка.",
+   "nl": "LumiSign Control verbindt de signing die we bouwen met de manier waarop die oplicht, zodat letters, neon en lichtbakken samenwerken als één installatie.",
+   "de": "LumiSign Control verbindet die Werbeanlagen, die wir bauen, mit ihrem Licht. So arbeiten Buchstaben, Neon und Leuchtkästen als eine Anlage.",
+   "sv": "LumiSign Control kopplar ihop skyltarna vi bygger med hur de lyser, så att bokstäver, neon och ljuslådor fungerar som en installation."
+  },
+  "items": [
+   {
+    "icon": "box-letter",
+    "title": {
+     "en": "The sign",
+     "lv": "Izkārtne",
+     "ru": "Вывеска",
+     "nl": "De signing",
+     "de": "Die Werbeanlage",
+     "sv": "Skylten"
+    },
+    "text": {
+     "en": "We build the letters, neon and lightboxes and plan the light for each part: what moves and what simply glows.",
+     "lv": "Mēs izgatavojam burtus, neonu un gaismas kastes un plānojam gaismu katrai daļai: kas kustas un kas vienkārši mirdz.",
+     "ru": "Мы делаем буквы, неон и лайтбоксы и планируем свет для каждой части: что движется, а что просто светится.",
+     "nl": "Wij bouwen de letters, het neon en de lichtbakken en plannen het licht per onderdeel: wat beweegt en wat gewoon gloeit.",
+     "de": "Wir bauen Buchstaben, Neon und Leuchtkästen und planen das Licht für jedes Teil: was sich bewegt und was einfach leuchtet.",
+     "sv": "Vi bygger bokstäverna, neonet och ljuslådorna och planerar ljuset för varje del: vad som rör sig och vad som bara lyser."
+    }
+   },
+   {
+    "icon": "controller",
+    "title": {
+     "en": "Led Node Rev E",
+     "lv": "Led Node Rev E",
+     "ru": "Led Node Rev E",
+     "nl": "Led Node Rev E",
+     "de": "Led Node Rev E",
+     "sv": "Led Node Rev E"
+    },
+    "text": {
+     "en": "Run moving pixels alongside a steady halo. Give each light source its own level.",
+     "lv": "Apvienojiet kustīgus pikseļus un vienmērīgu fona gaismu. Regulējiet katru avotu atsevišķi.",
+     "ru": "Сочетайте бегущие пиксели и ровный контражур. Настройте яркость каждого источника.",
+     "nl": "Combineer bewegende pixels met een vaste gloed. Stel elke lichtbron apart in.",
+     "de": "Laufende Pixel mit konstantem Hintergrundlicht kombinieren. Jede Lichtquelle einzeln regeln.",
+     "sv": "Kombinera rörliga pixlar med ett fast sken. Justera varje ljuskälla för sig."
+    }
+   },
+   {
+    "icon": "globe",
+    "title": {
+     "en": "Your browser",
+     "lv": "Jūsu pārlūks",
+     "ru": "Ваш браузер",
+     "nl": "Uw browser",
+     "de": "Ihr Browser",
+     "sv": "Din webbläsare"
+    },
+    "text": {
+     "en": "Scenes, schedules and live control run from the controller’s own page on your local network. No cloud account is needed.",
+     "lv": "Ainas, grafiki un tiešā vadība darbojas no paša kontrollera lapas jūsu lokālajā tīklā. Mākoņkonts nav vajadzīgs.",
+     "ru": "Сцены, расписания и ручное управление работают со страницы самого контроллера в вашей локальной сети. Облачный аккаунт не нужен.",
+     "nl": "Scènes, schema’s en live bediening draaien vanaf de eigen pagina van de controller in uw lokale netwerk. Een cloudaccount is niet nodig.",
+     "de": "Szenen, Zeitpläne und Live-Steuerung laufen über die eigene Seite des Controllers im lokalen Netz. Ein Cloud-Konto ist nicht nötig.",
+     "sv": "Scener, scheman och direktstyrning körs från styrenhetens egen sida i ditt lokala nätverk. Inget molnkonto behövs."
+    }
+   },
+   {
+    "icon": "layers",
+    "title": {
+     "en": "More nodes, more light",
+     "lv": "Vairāk kontrolleru, vairāk gaismas",
+     "ru": "Больше контроллеров — больше света",
+     "nl": "Meer nodes, meer licht",
+     "de": "Mehr Nodes, mehr Licht",
+     "sv": "Fler noder, mer ljus"
+    },
+    "text": {
+     "en": "Several Led Node controllers on one network can play matching shows, and a lighting desk can take over through Art-Net or sACN.",
+     "lv": "Vairāki Led Node vienā tīklā var atskaņot saskaņotas programmas, un gaismas pults var pārņemt vadību caur Art-Net vai sACN.",
+     "ru": "Несколько контроллеров Led Node в одной сети синхронно воспроизводят световые сценарии, а световой пульт может взять управление через Art-Net или sACN.",
+     "nl": "Meerdere Led Node-controllers in één netwerk spelen bij elkaar passende shows, en een lichttafel kan het overnemen via Art-Net of sACN.",
+     "de": "Mehrere Led Node-Controller in einem Netz spielen abgestimmte Shows, und ein Lichtpult kann per Art-Net oder sACN übernehmen.",
+     "sv": "Flera Led Node-enheter i samma nätverk kan spela matchande shower, och ett ljusbord kan ta över via Art-Net eller sACN."
+    }
+   }
+  ]
+ },
+ "node": {
+  "kicker": {
+   "en": "The controller",
+   "lv": "Kontrolleris",
+   "ru": "Контроллер",
+   "nl": "De controller",
+   "de": "Der Controller",
+   "sv": "Styrenheten"
+  },
+  "title": {
+   "en": "Led Node Rev E",
+   "lv": "Led Node Rev E",
+   "ru": "Led Node Rev E",
+   "nl": "Led Node Rev E",
+   "de": "Led Node Rev E",
+   "sv": "Led Node Rev E"
+  },
+  "text": {
+   "en": "Animate the lettering and dim the backlight independently. The same ESP32 controller runs both from a single saved scene.",
+   "lv": "Burtu animāciju un fona apgaismojuma spilgtumu regulējiet atsevišķi. ESP32 kontrolleris abus iestatījumus saglabā vienā ainā.",
+   "ru": "Настройте анимацию букв и яркость фоновой подсветки по отдельности. Контроллер на базе ESP32 сохранит обе настройки в одной сцене.",
+   "nl": "Stel de animatie van de letters en de helderheid van de achtergrondverlichting apart in. De ESP32-controller bewaart beide instellingen in één scène.",
+   "de": "Steuern Sie die Animation der Buchstaben und die Helligkeit der Hintergrundbeleuchtung getrennt. Der ESP32-Controller speichert beide Einstellungen in einer Szene.",
+   "sv": "Styr bokstävernas animation och bakgrundsljusets styrka var för sig. ESP32-styrenheten sparar båda inställningarna i samma scen."
+  },
+  "specs": [
+   {
+    "label": {
+     "en": "Pixel outputs",
+     "lv": "Pikseļu izejas",
+     "ru": "Пиксельные выходы",
+     "nl": "Pixeluitgangen",
+     "de": "Pixelausgänge",
+     "sv": "Pixelutgångar"
+    },
+    "value": {
+     "en": "5 × A1–A5 · WS2812 RGB / SK6812 RGBW · 256 px max. / lane",
+     "lv": "5 × A1–A5 · WS2812 RGB / SK6812 RGBW · līdz 256 px katrai",
+     "ru": "5 × A1–A5 · WS2812 RGB / SK6812 RGBW · до 256 пикселей на выход",
+     "nl": "5 × A1–A5 · WS2812 RGB / SK6812 RGBW · tot 256 pixels per uitgang",
+     "de": "5 × A1–A5 · WS2812 RGB / SK6812 RGBW · bis zu 256 Pixel je Ausgang",
+     "sv": "5 × A1–A5 · WS2812 RGB / SK6812 RGBW · upp till 256 pixlar per utgång"
+    }
+   },
+   {
+    "label": {
+     "en": "Dimmer outputs",
+     "lv": "Regulējamās izejas",
+     "ru": "Диммерные выходы",
+     "nl": "Dimuitgangen",
+     "de": "Dimmerausgänge",
+     "sv": "Dimmerutgångar"
+    },
+    "value": {
+     "en": "5 × P1–P5 · R / G / B / WW / CW · LEDC 12-bit · 1 kHz",
+     "lv": "5 × P1–P5 · R / G / B / WW / CW · LEDC 12-bit · 1 kHz",
+     "ru": "5 × P1–P5 · R / G / B / WW / CW · LEDC 12-bit · 1 kHz",
+     "nl": "5 × P1–P5 · R / G / B / WW / CW · LEDC 12-bit · 1 kHz",
+     "de": "5 × P1–P5 · R / G / B / WW / CW · LEDC 12-bit · 1 kHz",
+     "sv": "5 × P1–P5 · R / G / B / WW / CW · LEDC 12-bit · 1 kHz"
+    }
+   },
+   {
+    "label": {
+     "en": "Supply",
+     "lv": "Barošana",
+     "ru": "Питание",
+     "nl": "Voeding",
+     "de": "Versorgung",
+     "sv": "Matning"
+    },
+    "value": {
+     "en": "5 / 12 / 24 V DC",
+     "lv": "5 / 12 / 24 V DC",
+     "ru": "5 / 12 / 24 V DC",
+     "nl": "5 / 12 / 24 V DC",
+     "de": "5 / 12 / 24 V DC",
+     "sv": "5 / 12 / 24 V DC"
+    }
+   },
+   {
+    "label": {
+     "en": "Processor",
+     "lv": "Procesors",
+     "ru": "Процессор",
+     "nl": "Processor",
+     "de": "Prozessor",
+     "sv": "Processor"
+    },
+    "value": {
+     "en": "ESP32-WROOM-32UE-N8 · 8 MB",
+     "lv": "ESP32-WROOM-32UE-N8 · 8 MB",
+     "ru": "ESP32-WROOM-32UE-N8 · 8 MB",
+     "nl": "ESP32-WROOM-32UE-N8 · 8 MB",
+     "de": "ESP32-WROOM-32UE-N8 · 8 MB",
+     "sv": "ESP32-WROOM-32UE-N8 · 8 MB"
+    }
+   },
+   {
+    "label": {
+     "en": "Connection",
+     "lv": "Savienojums",
+     "ru": "Связь",
+     "nl": "Verbinding",
+     "de": "Verbindung",
+     "sv": "Anslutning"
+    },
+    "value": {
+     "en": "Wi-Fi · own setup network · browser interface on the controller",
+     "lv": "Wi-Fi · savs iestatīšanas tīkls · pārlūka saskarne kontrollerī",
+     "ru": "Wi-Fi · собственная сеть для настройки · веб-интерфейс на самом контроллере",
+     "nl": "Wi-Fi · eigen installatienetwerk · browserinterface op de controller",
+     "de": "WLAN · eigenes Einrichtungsnetz · Browseroberfläche auf dem Controller",
+     "sv": "Wi-Fi · eget installationsnätverk · webbgränssnitt på styrenheten"
+    }
+   },
+   {
+    "label": {
+     "en": "Live input",
+     "lv": "Tiešā ievade",
+     "ru": "Внешнее управление",
+     "nl": "Live-invoer",
+     "de": "Live-Eingang",
+     "sv": "Direktingång"
+    },
+    "value": {
+     "en": "Art-Net and sACN, disabled by default",
+     "lv": "Art-Net un sACN, pēc noklusējuma izslēgti",
+     "ru": "Art-Net и sACN по умолчанию отключены",
+     "nl": "Art-Net en sACN, standaard uitgeschakeld",
+     "de": "Art-Net und sACN, standardmäßig deaktiviert",
+     "sv": "Art-Net och sACN, avstängda som standard"
+    }
+   },
+   {
+    "label": {
+     "en": "Sync",
+     "lv": "Sinhronizācija",
+     "ru": "Синхронизация",
+     "nl": "Synchronisatie",
+     "de": "Synchronisation",
+     "sv": "Synkning"
+    },
+    "value": {
+     "en": "Up to 8 controllers on the same local network",
+     "lv": "Līdz 8 kontrolleriem vienā lokālajā tīklā",
+     "ru": "До 8 контроллеров в одной локальной сети",
+     "nl": "Tot 8 controllers in hetzelfde lokale netwerk",
+     "de": "Bis zu 8 Controller im selben lokalen Netz",
+     "sv": "Upp till 8 styrenheter i samma lokala nätverk"
+    }
+   },
+   {
+    "label": {
+     "en": "Updates",
+     "lv": "Atjauninājumi",
+     "ru": "Обновления",
+     "nl": "Updates",
+     "de": "Updates",
+     "sv": "Uppdateringar"
+    },
+    "value": {
+     "en": "Over the network, with automatic rollback if a new version does not start",
+     "lv": "Caur tīklu, ar automātisku atgriešanos, ja jaunā versija nestartē",
+     "ru": "По сети, с автоматическим откатом, если новая версия не запускается",
+     "nl": "Via het netwerk, met automatisch terugzetten als een nieuwe versie niet start",
+     "de": "Über das Netz, mit automatischer Rückkehr, wenn eine neue Version nicht startet",
+     "sv": "Via nätverket, med automatisk återgång om en ny version inte startar"
+    }
+   },
+   {
+    "label": {
+     "en": "Start-up",
+     "lv": "Ieslēgšana",
+     "ru": "Запуск",
+     "nl": "Opstarten",
+     "de": "Start",
+     "sv": "Uppstart"
+    },
+    "value": {
+     "en": "Outputs stay off until the controller is ready, then soft-start in 0.5 s",
+     "lv": "Izejas paliek izslēgtas, līdz kontrolleris ir gatavs, tad maigi ieslēdzas 0,5 s laikā",
+     "ru": "Выходы выключены, пока контроллер не готов, затем плавно включаются за 0,5 с",
+     "nl": "Uitgangen blijven uit tot de controller klaar is en starten dan zacht in 0,5 s",
+     "de": "Ausgänge bleiben aus, bis der Controller bereit ist, dann Sanftstart in 0,5 s",
+     "sv": "Utgångarna är avstängda tills styrenheten är redo och mjukstartar sedan på 0,5 s"
+    }
+   },
+   {
+    "label": {
+     "en": "Case",
+     "lv": "Korpuss",
+     "ru": "Корпус",
+     "nl": "Behuizing",
+     "de": "Gehäuse",
+     "sv": "Hölje"
+    },
+    "value": {
+     "en": "72 × 76.2 × 24.6 mm",
+     "lv": "72 × 76.2 × 24.6 mm",
+     "ru": "72 × 76.2 × 24.6 mm",
+     "nl": "72 × 76.2 × 24.6 mm",
+     "de": "72 × 76.2 × 24.6 mm",
+     "sv": "72 × 76.2 × 24.6 mm"
+    }
+   }
+  ],
+  "note": {
+   "en": "Prototype · 1.0.0-rev-e.1 · 50 × 71 mm PCB. Use Rev E firmware only. Specify a separate supply and protection for the LEDs.",
+   "lv": "Prototips · 1.0.0-rev-e.1 · 50 × 71 mm plate. Tikai Rev E programmaparatūra. LED vajag atsevišķu barošanu un aizsardzību.",
+   "ru": "Прототип · 1.0.0-rev-e.1 · плата 50 × 71 мм. Только прошивка Rev E. Для лент нужны отдельное питание и защита.",
+   "nl": "Prototype · 1.0.0-rev-e.1 · printplaat 50 × 71 mm. Alleen Rev E-firmware. Kies aparte voeding en beveiliging voor de leds.",
+   "de": "Prototyp · 1.0.0-rev-e.1 · Platine 50 × 71 mm. Nur Rev-E-Firmware verwenden. LEDs separat versorgen und absichern.",
+   "sv": "Prototyp · 1.0.0-rev-e.1 · kretskort 50 × 71 mm. Använd endast Rev E-firmware. Ge lysdioderna separat matning och skydd."
+  },
+  "strips": {
+   "en": "Pixel strips",
+   "lv": "Pikseļu lentes",
+   "ru": "Пиксельные ленты",
+   "nl": "Pixelstrips",
+   "de": "Pixelstreifen",
+   "sv": "Pixelslingor"
+  },
+  "dimmers": {
+   "en": "Dimmers",
+   "lv": "Regulatori",
+   "ru": "Диммеры",
+   "nl": "Dimmers",
+   "de": "Dimmer",
+   "sv": "Dimmers"
+  },
+  "figure": {
+   "en": "Led Node Rev E · 72 × 76.2 × 24.6 mm",
+   "lv": "Led Node Rev E · 72 × 76.2 × 24.6 mm",
+   "ru": "Led Node Rev E · 72 × 76.2 × 24.6 mm",
+   "nl": "Led Node Rev E · 72 × 76.2 × 24.6 mm",
+   "de": "Led Node Rev E · 72 × 76.2 × 24.6 mm",
+   "sv": "Led Node Rev E · 72 × 76.2 × 24.6 mm"
+  }
+ },
+ "lab": {
+  "kicker": {
+   "en": "Effect lab",
+   "lv": "Efektu laboratorija",
+   "ru": "Лаборатория эффектов",
+   "nl": "Effectenlab",
+   "de": "Effektlabor",
+   "sv": "Effektlabb"
+  },
+  "title": {
+   "en": "24 effects, straight from the firmware",
+   "lv": "24 efekti tieši no programmatūras",
+   "ru": "24 эффекта прямо из прошивки",
+   "nl": "24 effecten, rechtstreeks uit de firmware",
+   "de": "24 Effekte, direkt aus der Firmware",
+   "sv": "24 effekter, direkt från firmwaren"
+  },
+  "text": {
+   "en": "Choose a channel and adjust its effect, palette and speed.",
+   "lv": "Izvēlieties kanālu, efektu, paleti un ātrumu.",
+   "ru": "Выберите канал, эффект, палитру и скорость.",
+   "nl": "Kies een kanaal, effect, palet en snelheid.",
+   "de": "Kanal, Effekt, Palette und Tempo wählen.",
+   "sv": "Välj kanal, effekt, palett och hastighet."
+  },
+  "note": {
+   "en": "Browser simulation with staggered starts. Actual LEDs and power supplies affect the result.",
+   "lv": "Pārlūka simulācija ar nobīdi laikā. Rezultāts atkarīgs no LED un barošanas avota.",
+   "ru": "Симуляция в браузере со сдвигом по времени. Результат зависит от светодиодов и питания.",
+   "nl": "Browsersimulatie met verschoven starttijden. Leds en voeding bepalen het resultaat.",
+   "de": "Browsersimulation mit zeitversetztem Start. LEDs und Netzteil beeinflussen das Ergebnis.",
+   "sv": "Simulering med förskjuten start. Lysdioder och strömförsörjning påverkar resultatet."
+  },
+  "l_effect": {
+   "en": "Effect",
+   "lv": "Efekts",
+   "ru": "Эффект",
+   "nl": "Effect",
+   "de": "Effekt",
+   "sv": "Effekt"
+  },
+  "l_palette": {
+   "en": "Palette",
+   "lv": "Palete",
+   "ru": "Палитра",
+   "nl": "Palet",
+   "de": "Palette",
+   "sv": "Palett"
+  },
+  "l_speed": {
+   "en": "Speed",
+   "lv": "Ātrums",
+   "ru": "Скорость",
+   "nl": "Snelheid",
+   "de": "Tempo",
+   "sv": "Hastighet"
+  },
+  "l_pwm_yes": {
+   "en": "Also works on a dimmer",
+   "lv": "Der arī regulatoram",
+   "ru": "Подходит и для диммера",
+   "nl": "Werkt ook op een dimmer",
+   "de": "Auch für Dimmer",
+   "sv": "Fungerar även på en dimmer"
+  },
+  "l_pwm_no": {
+   "en": "Made for pixel strips",
+   "lv": "Paredzēts pikseļu lentēm",
+   "ru": "Для пиксельных лент",
+   "nl": "Gemaakt voor pixelstrips",
+   "de": "Für Pixelstreifen gemacht",
+   "sv": "Gjord för pixelslingor"
+  },
+  "l_strips": {
+   "en": "Pixel strips A1–A5",
+   "lv": "Pikseļu lentes A1–A5",
+   "ru": "Пиксельные ленты A1–A5",
+   "nl": "Pixelstrips A1–A5",
+   "de": "Pixelstreifen A1–A5",
+   "sv": "Pixelslingor A1–A5"
+  },
+  "l_dimmers": {
+   "en": "Dimmers P1–P5",
+   "lv": "Regulatori P1–P5",
+   "ru": "Диммеры P1–P5",
+   "nl": "Dimmers P1–P5",
+   "de": "Dimmer P1–P5",
+   "sv": "Dimmers P1–P5"
+  },
+  "l_canvas": {
+   "en": "Led Node Rev E · A1–A5 / P1–P5",
+   "lv": "Led Node Rev E · A1–A5 / P1–P5",
+   "ru": "Led Node Rev E · A1–A5 / P1–P5",
+   "nl": "Led Node Rev E · A1–A5 / P1–P5",
+   "de": "Led Node Rev E · A1–A5 / P1–P5",
+   "sv": "Led Node Rev E · A1–A5 / P1–P5"
+  },
+  "effects": [
+   {
+    "id": "solid",
+    "name": {
+     "en": "Steady color",
+     "lv": "Vienmērīga krāsa",
+     "ru": "Ровный цвет",
+     "nl": "Vaste kleur",
+     "de": "Gleichmäßige Farbe",
+     "sv": "Jämn färg"
+    },
+    "text": {
+     "en": "An even wash of one colour.",
+     "lv": "Vienmērīgs vienas krāsas apgaismojums.",
+     "ru": "Ровная заливка одним цветом.",
+     "nl": "Een egale gloed in één kleur.",
+     "de": "Eine gleichmäßige Fläche in einer Farbe.",
+     "sv": "Ett jämnt sken i en färg."
+    }
+   },
+   {
+    "id": "breathe",
+    "name": {
+     "en": "Smooth pulse",
+     "lv": "Maiga pulsācija",
+     "ru": "Плавный пульс",
+     "nl": "Zachte puls",
+     "de": "Sanfter Puls",
+     "sv": "Mjuk puls"
+    },
+    "text": {
+     "en": "Fades between a soft glow and full brightness.",
+     "lv": "Pāriet no maiga mirdzuma līdz pilnam spilgtumam.",
+     "ru": "Переходит от мягкого свечения к полной яркости.",
+     "nl": "Gaat van een zachte gloed naar volle helderheid.",
+     "de": "Blendet zwischen sanftem Glimmen und voller Helligkeit.",
+     "sv": "Tonar mellan ett mjukt sken och full ljusstyrka."
+    }
+   },
+   {
+    "id": "chase",
+    "name": {
+     "en": "Moving comet",
+     "lv": "Komēta",
+     "ru": "Комета",
+     "nl": "Komeet",
+     "de": "Komet",
+     "sv": "Komet"
+    },
+    "text": {
+     "en": "A bright head travels along the strip with a fading tail.",
+     "lv": "Spilgta galva skrien pa lenti ar dziestošu asti.",
+     "ru": "Яркая голова бежит по ленте с гаснущим хвостом.",
+     "nl": "Een felle kop loopt over de strip met een uitdovende staart.",
+     "de": "Ein heller Kopf läuft mit verglühendem Schweif über den Streifen.",
+     "sv": "Ett ljust huvud rör sig längs slingan med en svans som bleknar."
+    }
+   },
+   {
+    "id": "sweep",
+    "name": {
+     "en": "Color sweep",
+     "lv": "Krāsas aizpilde",
+     "ru": "Заполнение цветом",
+     "nl": "Kleurveeg",
+     "de": "Farbwischer",
+     "sv": "Färgsvep"
+    },
+    "text": {
+     "en": "The colour fills the strip from end to end.",
+     "lv": "Krāsa aizpilda lenti no gala līdz galam.",
+     "ru": "Цвет заполняет ленту от края до края.",
+     "nl": "De kleur vult de strip van begin tot eind.",
+     "de": "Die Farbe füllt den Streifen von Ende zu Ende.",
+     "sv": "Färgen fyller slingan från ände till ände."
+    }
+   },
+   {
+    "id": "reveal",
+    "name": {
+     "en": "Soft reveal",
+     "lv": "Maiga iedegšanās",
+     "ru": "Мягкое появление",
+     "nl": "Zacht oplichten",
+     "de": "Sanftes Einblenden",
+     "sv": "Mjuk tändning"
+    },
+    "text": {
+     "en": "The whole lane fades in for a polished sign-on.",
+     "lv": "Visa līnija maigi iedegas, kā izkārtne, kas ieslēdzas.",
+     "ru": "Вся линия плавно загорается, как включающаяся вывеска.",
+     "nl": "De hele lijn licht zacht op, als een signing die aangaat.",
+     "de": "Die ganze Linie blendet ein, wie eine Anlage, die angeht.",
+     "sv": "Hela linjen tonar in, som en skylt som tänds."
+    }
+   },
+   {
+    "id": "sparkle",
+    "name": {
+     "en": "Random twinkle",
+     "lv": "Dzirksteles",
+     "ru": "Искры",
+     "nl": "Fonkeling",
+     "de": "Funkeln",
+     "sv": "Gnistor"
+    },
+    "text": {
+     "en": "Crisp white sparks over a steady colour.",
+     "lv": "Spilgtas baltas dzirksteles uz vienmērīgas krāsas.",
+     "ru": "Чёткие белые искры поверх ровного цвета.",
+     "nl": "Heldere witte vonken boven een vaste kleur.",
+     "de": "Klare weiße Funken über einer ruhigen Farbe.",
+     "sv": "Skarpa vita gnistor över en jämn färg."
+    }
+   },
+   {
+    "id": "gradient",
+    "name": {
+     "en": "Flowing glow",
+     "lv": "Plūstošs mirdzums",
+     "ru": "Плывущее свечение",
+     "nl": "Stromende gloed",
+     "de": "Fließendes Leuchten",
+     "sv": "Flytande sken"
+    },
+    "text": {
+     "en": "A colour gradient flows with a soft wave of light.",
+     "lv": "Krāsu pāreja plūst ar maigu gaismas vilni.",
+     "ru": "Цветовой переход плывёт мягкой волной света.",
+     "nl": "Een kleurverloop stroomt mee met een zachte lichtgolf.",
+     "de": "Ein Farbverlauf fließt mit einer weichen Lichtwelle.",
+     "sv": "En färgtoning flyter med en mjuk ljusvåg."
+    }
+   },
+   {
+    "id": "strobe",
+    "name": {
+     "en": "Beat strobe",
+     "lv": "Stroboskops",
+     "ru": "Стробоскоп",
+     "nl": "Stroboscoop",
+     "de": "Stroboskop",
+     "sv": "Stroboskop"
+    },
+    "text": {
+     "en": "Regular flashes with an adjustable on-time.",
+     "lv": "Regulāri uzplaiksnījumi ar regulējamu ilgumu.",
+     "ru": "Ритмичные вспышки с настраиваемой длительностью.",
+     "nl": "Regelmatige flitsen met instelbare aan-tijd.",
+     "de": "Regelmäßige Blitze mit einstellbarer Leuchtdauer.",
+     "sv": "Regelbundna blixtar med justerbar tändtid."
+    }
+   },
+   {
+    "id": "fire",
+    "name": {
+     "en": "Living flame",
+     "lv": "Dzīva liesma",
+     "ru": "Живое пламя",
+     "nl": "Levende vlam",
+     "de": "Lebendige Flamme",
+     "sv": "Levande låga"
+    },
+    "text": {
+     "en": "A flickering flame texture along the strip.",
+     "lv": "Mirgojoša liesmas faktūra pa visu lenti.",
+     "ru": "Мерцающая фактура пламени по ленте.",
+     "nl": "Een flakkerende vlamtextuur over de strip.",
+     "de": "Eine flackernde Flammenstruktur entlang des Streifens.",
+     "sv": "En fladdrande lågstruktur längs slingan."
+    }
+   },
+   {
+    "id": "aurora",
+    "name": {
+     "en": "Aurora glow",
+     "lv": "Ziemeļblāzma",
+     "ru": "Северное сияние",
+     "nl": "Noorderlicht",
+     "de": "Polarlicht",
+     "sv": "Norrsken"
+    },
+    "text": {
+     "en": "The colour shifts gently across the whole lane.",
+     "lv": "Krāsa maigi mainās visā līnijā.",
+     "ru": "Цвет мягко меняется по всей линии.",
+     "nl": "De kleur verschuift zacht over de hele lijn.",
+     "de": "Die Farbe verschiebt sich sanft über die ganze Linie.",
+     "sv": "Färgen skiftar mjukt över hela linjen."
+    }
+   },
+   {
+    "id": "colorwave",
+    "name": {
+     "en": "Color wave",
+     "lv": "Krāsu vilnis",
+     "ru": "Цветовая волна",
+     "nl": "Kleurgolf",
+     "de": "Farbwelle",
+     "sv": "Färgvåg"
+    },
+    "text": {
+     "en": "A repeating wave of colour and light moves along.",
+     "lv": "Atkārtots krāsas un gaismas vilnis virzās uz priekšu.",
+     "ru": "Повторяющаяся волна цвета и света движется вдоль ленты.",
+     "nl": "Een herhalende golf van kleur en licht beweegt mee.",
+     "de": "Eine wiederkehrende Welle aus Farbe und Licht wandert entlang.",
+     "sv": "En upprepad våg av färg och ljus rör sig framåt."
+    }
+   },
+   {
+    "id": "staticpulse",
+    "name": {
+     "en": "Static pulse",
+     "lv": "Vienmērīgs pulss",
+     "ru": "Ровный пульс",
+     "nl": "Rustige puls",
+     "de": "Ruhiger Puls",
+     "sv": "Lugn puls"
+    },
+    "text": {
+     "en": "A slow brightness pulse in one fixed colour.",
+     "lv": "Lēna spilgtuma pulsācija vienā krāsā.",
+     "ru": "Медленный пульс яркости в одном цвете.",
+     "nl": "Een langzame helderheidspuls in één vaste kleur.",
+     "de": "Ein langsamer Helligkeitspuls in einer festen Farbe.",
+     "sv": "En långsam ljuspuls i en fast färg."
+    }
+   },
+   {
+    "id": "rainbow",
+    "name": {
+     "en": "Rainbow flow",
+     "lv": "Varavīksne",
+     "ru": "Радуга",
+     "nl": "Regenboog",
+     "de": "Regenbogen",
+     "sv": "Regnbåge"
+    },
+    "text": {
+     "en": "The full spectrum moves along the strip.",
+     "lv": "Viss spektrs virzās pa lenti.",
+     "ru": "Весь спектр движется по ленте.",
+     "nl": "Het volledige spectrum beweegt over de strip.",
+     "de": "Das ganze Spektrum wandert über den Streifen.",
+     "sv": "Hela spektrumet rör sig längs slingan."
+    }
+   },
+   {
+    "id": "colorfade",
+    "name": {
+     "en": "Color fade",
+     "lv": "Krāsu pāreja",
+     "ru": "Смена цвета",
+     "nl": "Kleurovergang",
+     "de": "Farbübergang",
+     "sv": "Färgövergång"
+    },
+    "text": {
+     "en": "The lane blends through the palette and back.",
+     "lv": "Līnija pāriet cauri paletei un atpakaļ.",
+     "ru": "Линия проходит через палитру и обратно.",
+     "nl": "De lijn loopt door het palet en terug.",
+     "de": "Die Linie läuft durch die Palette und zurück.",
+     "sv": "Linjen glider genom paletten och tillbaka."
+    }
+   },
+   {
+    "id": "scanner",
+    "name": {
+     "en": "Soft scanner",
+     "lv": "Skeneris",
+     "ru": "Сканер",
+     "nl": "Scanner",
+     "de": "Scanner",
+     "sv": "Skanner"
+    },
+    "text": {
+     "en": "A soft spotlight runs to the end and back.",
+     "lv": "Maigs gaismas punkts aizskrien līdz galam un atpakaļ.",
+     "ru": "Мягкое пятно света бежит до конца и обратно.",
+     "nl": "Een zachte spot loopt naar het eind en terug.",
+     "de": "Ein weicher Lichtpunkt läuft ans Ende und zurück.",
+     "sv": "En mjuk ljuspunkt löper till slutet och tillbaka."
+    }
+   },
+   {
+    "id": "theater",
+    "name": {
+     "en": "Marquee chase",
+     "lv": "Afišas gaismas",
+     "ru": "Бегущие огни",
+     "nl": "Lichtkrant",
+     "de": "Lauflicht",
+     "sv": "Löpljus"
+    },
+    "text": {
+     "en": "Spaced lights travel along, like a theatre marquee.",
+     "lv": "Gaismas ar atstarpēm skrien kā teātra afišā.",
+     "ru": "Огни с промежутками бегут, как на театральной афише.",
+     "nl": "Lampjes op afstand lopen mee, als bij een theaterluifel.",
+     "de": "Lichter mit Abstand laufen mit, wie an einem Theatervordach.",
+     "sv": "Ljus med mellanrum vandrar, som på en teaterskylt."
+    }
+   },
+   {
+    "id": "twinkle",
+    "name": {
+     "en": "Soft twinkle",
+     "lv": "Maiga mirgošana",
+     "ru": "Мягкое мерцание",
+     "nl": "Zacht twinkelen",
+     "de": "Sanftes Funkeln",
+     "sv": "Mjukt glitter"
+    },
+    "text": {
+     "en": "Coloured points gently fade in and out over black.",
+     "lv": "Krāsaini punkti maigi iedegas un izdziest uz melna.",
+     "ru": "Цветные точки мягко зажигаются и гаснут на чёрном.",
+     "nl": "Gekleurde punten lichten zacht op en doven uit.",
+     "de": "Farbige Punkte blenden sanft ein und aus.",
+     "sv": "Färgade punkter tonar mjukt in och ut mot svart."
+    }
+   },
+   {
+    "id": "candle",
+    "name": {
+     "en": "Candlelight",
+     "lv": "Svece",
+     "ru": "Свеча",
+     "nl": "Kaarslicht",
+     "de": "Kerzenlicht",
+     "sv": "Levande ljus"
+    },
+    "text": {
+     "en": "An even glow with a gentle, irregular flicker.",
+     "lv": "Vienmērīgs mirdzums ar maigu, nevienmērīgu mirgošanu.",
+     "ru": "Ровное свечение с мягким неровным мерцанием.",
+     "nl": "Een egale gloed met een zacht, onregelmatig flakkeren.",
+     "de": "Ein ruhiges Leuchten mit sanftem, unregelmäßigem Flackern.",
+     "sv": "Ett jämnt sken med ett mjukt, oregelbundet fladder."
+    }
+   },
+   {
+    "id": "heartbeat",
+    "name": {
+     "en": "Heartbeat",
+     "lv": "Sirdspuksti",
+     "ru": "Сердцебиение",
+     "nl": "Hartslag",
+     "de": "Herzschlag",
+     "sv": "Hjärtslag"
+    },
+    "text": {
+     "en": "Two pulses, then a quiet rest.",
+     "lv": "Divi pulsi, tad klusa pauze.",
+     "ru": "Два удара, затем тихая пауза.",
+     "nl": "Twee pulsen, dan een rustige pauze.",
+     "de": "Zwei Pulse, dann eine ruhige Pause.",
+     "sv": "Två pulser, sedan en lugn paus."
+    }
+   },
+   {
+    "id": "ripple",
+    "name": {
+     "en": "Center ripple",
+     "lv": "Viļņi no centra",
+     "ru": "Круги от центра",
+     "nl": "Rimpeling",
+     "de": "Wellen aus der Mitte",
+     "sv": "Ringar från mitten"
+    },
+    "text": {
+     "en": "Soft fronts spread from the centre to both ends.",
+     "lv": "Maigi viļņi izplešas no centra uz abiem galiem.",
+     "ru": "Мягкие волны расходятся от центра к обоим концам.",
+     "nl": "Zachte golven lopen vanuit het midden naar beide uiteinden.",
+     "de": "Weiche Wellen laufen von der Mitte zu beiden Enden.",
+     "sv": "Mjuka vågor sprids från mitten mot båda ändar."
+    }
+   },
+   {
+    "id": "dissolve",
+    "name": {
+     "en": "Dissolve",
+     "lv": "Izkliede",
+     "ru": "Растворение",
+     "nl": "Oplossen",
+     "de": "Auflösen",
+     "sv": "Upplösning"
+    },
+    "text": {
+     "en": "Pixels change colour in a shuffled order, then back.",
+     "lv": "Pikseļi maina krāsu jauktā secībā un atpakaļ.",
+     "ru": "Пиксели меняют цвет в перемешанном порядке и обратно.",
+     "nl": "Pixels wisselen van kleur in willekeurige volgorde, en terug.",
+     "de": "Pixel wechseln die Farbe in gemischter Reihenfolge und zurück.",
+     "sv": "Pixlar byter färg i blandad ordning och tillbaka."
+    }
+   },
+   {
+    "id": "plasma",
+    "name": {
+     "en": "Plasma flow",
+     "lv": "Plazma",
+     "ru": "Плазма",
+     "nl": "Plasma",
+     "de": "Plasma",
+     "sv": "Plasma"
+    },
+    "text": {
+     "en": "Overlapping waves form a moving colour texture.",
+     "lv": "Pārklājoši viļņi veido kustīgu krāsu faktūru.",
+     "ru": "Наложенные волны создают живую цветовую фактуру.",
+     "nl": "Overlappende golven vormen een bewegende kleurtextuur.",
+     "de": "Überlagerte Wellen bilden eine bewegte Farbstruktur.",
+     "sv": "Överlappande vågor bildar en rörlig färgstruktur."
+    }
+   },
+   {
+    "id": "lightning",
+    "name": {
+     "en": "Lightning",
+     "lv": "Zibens",
+     "ru": "Молния",
+     "nl": "Bliksem",
+     "de": "Blitz",
+     "sv": "Blixt"
+    },
+    "text": {
+     "en": "A burst of flashes, then a dark pause.",
+     "lv": "Uzplaiksnījumu sērija, tad tumša pauze.",
+     "ru": "Серия вспышек, затем тёмная пауза.",
+     "nl": "Een reeks flitsen, dan een donkere pauze.",
+     "de": "Eine Blitzfolge, dann eine dunkle Pause.",
+     "sv": "En skur av blixtar, sedan en mörk paus."
+    }
+   },
+   {
+    "id": "confetti",
+    "name": {
+     "en": "Confetti",
+     "lv": "Konfeti",
+     "ru": "Конфетти",
+     "nl": "Confetti",
+     "de": "Konfetti",
+     "sv": "Konfetti"
+    },
+    "text": {
+     "en": "Colourful sparks appear and leave fading glows.",
+     "lv": "Krāsainas dzirksteles parādās un atstāj dziestošu mirdzumu.",
+     "ru": "Цветные искры вспыхивают и оставляют гаснущий след.",
+     "nl": "Kleurige vonken verschijnen en laten een uitdovende gloed achter.",
+     "de": "Bunte Funken erscheinen und hinterlassen verglühendes Licht.",
+     "sv": "Färgglada gnistor dyker upp och lämnar ett bleknande sken."
+    }
+   }
+  ],
+  "palette_names": {
+   "en": "Custom, Rainbow, Ocean, Lava, Forest, Sunset, Amber, Ice, Neon, Lavender, Candy, Festive, Ember, Twilight",
+   "lv": "Pielāgota, Varavīksne, Okeāns, Lava, Mežs, Saulriets, Dzintars, Ledus, Neons, Lavanda, Konfektes, Svētki, Ogles, Krēsla",
+   "ru": "Своя, Радуга, Океан, Лава, Лес, Закат, Янтарь, Лёд, Неон, Лаванда, Леденец, Праздник, Угли, Сумерки",
+   "nl": "Eigen, Regenboog, Oceaan, Lava, Bos, Zonsondergang, Amber, IJs, Neon, Lavendel, Snoep, Feestelijk, Gloed, Schemering",
+   "de": "Eigene, Regenbogen, Ozean, Lava, Wald, Sonnenuntergang, Bernstein, Eis, Neon, Lavendel, Bonbon, Festlich, Glut, Dämmerung",
+   "sv": "Egen, Regnbåge, Hav, Lava, Skog, Solnedgång, Bärnsten, Is, Neon, Lavendel, Godis, Festlig, Glöd, Skymning"
+  }
+ },
+ "show": {
+  "kicker": {
+   "en": "Show control",
+   "lv": "Programmas vadība",
+   "ru": "Управление шоу",
+   "nl": "Showsturing",
+   "de": "Showsteuerung",
+   "sv": "Showstyrning"
+  },
+  "title": {
+   "en": "Scenes, schedules and cues",
+   "lv": "Ainas, grafiki un komandas",
+   "ru": "Сцены, расписания и сигналы",
+   "nl": "Scènes, schema’s en cues",
+   "de": "Szenen, Zeitpläne und Cues",
+   "sv": "Scener, scheman och cues"
+  },
+  "text": {
+   "en": "Light that changes with the hour, the season or the event, with nobody standing at the switch.",
+   "lv": "Gaisma, kas mainās līdz ar stundu, sezonu vai notikumu, bez neviena pie slēdža.",
+   "ru": "Свет, который меняется по часам, сезону или событию — без человека у выключателя.",
+   "nl": "Licht dat meegaat met het uur, het seizoen of het evenement, zonder dat iemand bij de schakelaar staat.",
+   "de": "Licht, das sich mit Uhrzeit, Saison oder Anlass ändert, ohne dass jemand am Schalter steht.",
+   "sv": "Ljus som skiftar med timmen, säsongen eller evenemanget, utan att någon står vid strömbrytaren."
+  },
+  "items": [
+   {
+    "icon": "layers",
+    "title": {
+     "en": "Scenes",
+     "lv": "Ainas",
+     "ru": "Сцены",
+     "nl": "Scènes",
+     "de": "Szenen",
+     "sv": "Scener"
+    },
+    "text": {
+     "en": "32 saved scenes, with up to 3 layers on every output, mixed as normal, add, multiply or screen.",
+     "lv": "32 saglabātas ainas, līdz 3 slāņiem katrā izejā, sajaukti kā normal, add, multiply vai screen.",
+     "ru": "32 сохранённые сцены, до 3 слоёв на каждом выходе, смешивание normal, add, multiply или screen.",
+     "nl": "32 opgeslagen scènes, tot 3 lagen per uitgang, gemengd als normal, add, multiply of screen.",
+     "de": "32 gespeicherte Szenen, bis zu 3 Ebenen je Ausgang, gemischt als Normal, Add, Multiply oder Screen.",
+     "sv": "32 sparade scener, upp till 3 lager per utgång, blandade som normal, add, multiply eller screen."
+    }
+   },
+   {
+    "icon": "sites",
+    "title": {
+     "en": "Groups",
+     "lv": "Grupas",
+     "ru": "Группы",
+     "nl": "Groepen",
+     "de": "Gruppen",
+     "sv": "Grupper"
+    },
+    "text": {
+     "en": "Up to 8 zones, so one command reaches every letter of a word.",
+     "lv": "Līdz 8 zonām, lai viena komanda sasniegtu katru vārda burtu.",
+     "ru": "До 8 зон: одна команда доходит до каждой буквы слова.",
+     "nl": "Tot 8 zones, zodat één opdracht elke letter van een woord bereikt.",
+     "de": "Bis zu 8 Zonen, damit ein Befehl jeden Buchstaben eines Wortes erreicht.",
+     "sv": "Upp till 8 zoner, så att ett kommando når varje bokstav i ett ord."
+    }
+   },
+   {
+    "icon": "repeat",
+    "title": {
+     "en": "Timelines",
+     "lv": "Laika secības",
+     "ru": "Таймлайны",
+     "nl": "Tijdlijnen",
+     "de": "Zeitleisten",
+     "sv": "Tidslinjer"
+    },
+    "text": {
+     "en": "Up to 16 steps that play scenes in order, with motion between them.",
+     "lv": "Līdz 16 soļiem, kas atskaņo ainas pēc kārtas ar pārejām starp tām.",
+     "ru": "До 16 шагов, которые проигрывают сцены по порядку с переходами.",
+     "nl": "Tot 16 stappen die scènes op volgorde afspelen, met beweging ertussen.",
+     "de": "Bis zu 16 Schritte, die Szenen der Reihe nach abspielen, mit Bewegung dazwischen.",
+     "sv": "Upp till 16 steg som spelar scener i ordning, med rörelse mellan dem."
+    }
+   },
+   {
+    "icon": "play",
+    "title": {
+     "en": "Cue lists",
+     "lv": "Komandu saraksti",
+     "ru": "Списки сигналов",
+     "nl": "Cuelijsten",
+     "de": "Cue-Listen",
+     "sv": "Cuelistor"
+    },
+    "text": {
+     "en": "8 lists of 16 cues for events, with a manual crossfade.",
+     "lv": "8 saraksti pa 16 komandām pasākumiem, ar manuālu pāreju.",
+     "ru": "8 списков по 16 сигналов для мероприятий, с ручным кроссфейдом.",
+     "nl": "8 lijsten van 16 cues voor evenementen, met een handmatige crossfade.",
+     "de": "8 Listen mit je 16 Cues für Veranstaltungen, mit manuellem Überblenden.",
+     "sv": "8 listor med 16 cues för evenemang, med manuell övertoning."
+    }
+   },
+   {
+    "icon": "calendar",
+    "title": {
+     "en": "Schedules",
+     "lv": "Grafiki",
+     "ru": "Расписания",
+     "nl": "Schema’s",
+     "de": "Zeitpläne",
+     "sv": "Scheman"
+    },
+    "text": {
+     "en": "Switch scenes by time of day, in the controller’s own time zone.",
+     "lv": "Mainiet ainas pēc diennakts laika kontrollera laika joslā.",
+     "ru": "Смена сцен по времени суток в часовом поясе контроллера.",
+     "nl": "Wissel scènes op tijdstip, in de eigen tijdzone van de controller.",
+     "de": "Szenen nach Uhrzeit wechseln, in der Zeitzone des Controllers.",
+     "sv": "Byt scen efter tid på dygnet, i styrenhetens egen tidszon."
+    }
+   },
+   {
+    "icon": "bolt",
+    "title": {
+     "en": "Live input",
+     "lv": "Tiešā vadība",
+     "ru": "Живое управление",
+     "nl": "Live-invoer",
+     "de": "Live-Eingang",
+     "sv": "Direktstyrning"
+    },
+    "text": {
+     "en": "A lighting desk can take over through Art-Net or sACN. When its signal stops, the saved scene takes over again.",
+     "lv": "Gaismas pults var pārņemt vadību caur Art-Net vai sACN. Kad signāls beidzas, atkal darbojas saglabātā aina.",
+     "ru": "Световой пульт может взять управление через Art-Net или sACN. Когда сигнал пропадает, снова играет сохранённая сцена.",
+     "nl": "Een lichttafel kan het overnemen via Art-Net of sACN. Valt het signaal weg, dan neemt de opgeslagen scène het weer over.",
+     "de": "Ein Lichtpult kann per Art-Net oder sACN übernehmen. Endet das Signal, übernimmt wieder die gespeicherte Szene.",
+     "sv": "Ett ljusbord kan ta över via Art-Net eller sACN. När signalen upphör tar den sparade scenen över igen."
+    }
+   }
+  ]
+ },
+ "setup": {
+  "kicker": {
+   "en": "Getting started",
+   "lv": "Kā sākt",
+   "ru": "Как начать",
+   "nl": "Aan de slag",
+   "de": "Erste Schritte",
+   "sv": "Kom igång"
+  },
+  "title": {
+   "en": "Set up your controller in four steps",
+   "lv": "Kontrollera iestatīšana četrās darbībās",
+   "ru": "Настройка контроллера за четыре шага",
+   "nl": "Stel uw controller in vier stappen in",
+   "de": "In vier Schritten zur Inbetriebnahme",
+   "sv": "Ställ in styrenheten i fyra steg"
+  },
+  "items": [
+   {
+    "title": {
+     "en": "Connect the light",
+     "lv": "Pieslēdziet gaismu",
+     "ru": "Подключите свет",
+     "nl": "Sluit het licht aan",
+     "de": "Licht anschließen",
+     "sv": "Anslut ljuset"
+    },
+    "text": {
+     "en": "Power stays off while wiring. We match the LEDs, power supply and wiring to the sign.",
+     "lv": "Vadu pieslēgšanas laikā barošana ir izslēgta. Mēs saskaņojam LED, barošanu un vadus ar izkārtni.",
+     "ru": "Во время монтажа питание выключено. Светодиоды, блок питания и проводку мы подбираем под вывеску.",
+     "nl": "Tijdens het bedraden blijft de stroom uit. Wij stemmen LED’s, voeding en bekabeling af op de signing.",
+     "de": "Beim Verdrahten bleibt der Strom aus. LEDs, Netzteil und Verkabelung stimmen wir auf die Anlage ab.",
+     "sv": "Strömmen är av under kopplingen. Vi anpassar lysdioder, nätaggregat och kablage till skylten."
+    }
+   },
+   {
+    "title": {
+     "en": "Join the setup network",
+     "lv": "Pievienojieties iestatīšanas tīklam",
+     "ru": "Подключитесь к сети настройки",
+     "nl": "Verbind met het installatienetwerk",
+     "de": "Mit dem Einrichtungsnetz verbinden",
+     "sv": "Anslut till installationsnätverket"
+    },
+    "text": {
+     "en": "A new Led Node opens its own Wi-Fi, LumiSign-Setup. Its unique password is shown during commissioning.",
+     "lv": "Jauns Led Node atver savu Wi-Fi tīklu LumiSign-Setup. Tā unikālā parole tiek parādīta nodošanas laikā.",
+     "ru": "Новый Led Node открывает свою сеть Wi-Fi LumiSign-Setup. Уникальный пароль показывается при пусконаладке.",
+     "nl": "Een nieuwe Led Node opent een eigen wifi-netwerk, LumiSign-Setup. Het unieke wachtwoord verschijnt bij de inbedrijfstelling.",
+     "de": "Ein neuer Led Node öffnet ein eigenes WLAN, LumiSign-Setup. Das individuelle Passwort wird bei der Inbetriebnahme angezeigt.",
+     "sv": "En ny Led Node öppnar ett eget Wi-Fi, LumiSign-Setup. Det unika lösenordet visas vid driftsättningen."
+    }
+   },
+   {
+    "title": {
+     "en": "Create your access key",
+     "lv": "Izveidojiet piekļuves atslēgu",
+     "ru": "Создайте ключ доступа",
+     "nl": "Maak uw toegangssleutel",
+     "de": "Zugangsschlüssel anlegen",
+     "sv": "Skapa din åtkomstnyckel"
+    },
+    "text": {
+     "en": "Open 192.168.4.1 and set a private admin key of 16 to 64 characters. Operators and installers can have their own keys.",
+     "lv": "Atveriet 192.168.4.1 un iestatiet privātu administratora atslēgu no 16 līdz 64 rakstzīmēm. Operatoriem un uzstādītājiem var būt savas atslēgas.",
+     "ru": "Откройте 192.168.4.1 и задайте личный ключ администратора длиной от 16 до 64 символов. У операторов и монтажников могут быть свои ключи.",
+     "nl": "Open 192.168.4.1 en stel een eigen beheerderssleutel van 16 tot 64 tekens in. Operators en installateurs kunnen eigen sleutels krijgen.",
+     "de": "Öffnen Sie 192.168.4.1 und legen Sie einen privaten Admin-Schlüssel mit 16 bis 64 Zeichen fest. Bediener und Installateure können eigene Schlüssel bekommen.",
+     "sv": "Öppna 192.168.4.1 och ange en privat adminnyckel på 16 till 64 tecken. Operatörer och installatörer kan få egna nycklar."
+    }
+   },
+   {
+    "title": {
+     "en": "Test, then save a scene",
+     "lv": "Pārbaudiet un saglabājiet ainu",
+     "ru": "Проверьте и сохраните сцену",
+     "nl": "Test en sla een scène op",
+     "de": "Testen, dann Szene speichern",
+     "sv": "Testa och spara en scen"
+    },
+    "text": {
+     "en": "Name an output, try it at low brightness and save your first scene. Add schedules when you need them.",
+     "lv": "Nosauciet izeju, pārbaudiet to ar mazu spilgtumu un saglabājiet pirmo ainu. Grafikus pievienojiet, kad tie vajadzīgi.",
+     "ru": "Назовите выход, проверьте его на малой яркости и сохраните первую сцену. Расписания добавьте, когда понадобятся.",
+     "nl": "Geef een uitgang een naam, test op lage helderheid en sla uw eerste scène op. Voeg schema’s toe wanneer u ze nodig hebt.",
+     "de": "Benennen Sie einen Ausgang, testen Sie ihn bei geringer Helligkeit und speichern Sie Ihre erste Szene. Bei Bedarf können Sie Zeitpläne ergänzen.",
+     "sv": "Namnge en utgång, prova den på låg ljusstyrka och spara din första scen. Lägg till scheman när du behöver dem."
+    }
+   }
+  ]
+ },
+ "local": {
+  "kicker": {
+   "en": "On your network",
+   "lv": "Jūsu tīklā",
+   "ru": "В вашей сети",
+   "nl": "In uw netwerk",
+   "de": "In Ihrem Netz",
+   "sv": "I ditt nätverk"
+  },
+  "title": {
+   "en": "Local control without a subscription",
+   "lv": "Vietējā vadība bez abonementa",
+   "ru": "Локальное управление без подписки",
+   "nl": "Lokale bediening zonder abonnement",
+   "de": "Lokale Steuerung ohne Abonnement",
+   "sv": "Lokal styrning utan abonnemang"
+  },
+  "text": {
+   "en": "LumiSign Control runs on the controller itself. Everyday control needs no cloud account and no subscription.",
+   "lv": "LumiSign Control darbojas pašā kontrollerī. Ikdienas vadībai nav vajadzīgs ne mākoņkonts, ne abonements.",
+   "ru": "LumiSign Control работает на самом контроллере. Для повседневного управления не нужны ни облачный аккаунт, ни подписка.",
+   "nl": "LumiSign Control draait op de controller zelf. Voor dagelijkse bediening is geen cloudaccount en geen abonnement nodig.",
+   "de": "LumiSign Control läuft auf dem Controller selbst. Für die tägliche Steuerung braucht es weder Cloud-Konto noch Abo.",
+   "sv": "LumiSign Control körs på själva styrenheten. Vardaglig styrning kräver varken molnkonto eller abonnemang."
+  },
+  "items": [
+   {
+    "icon": "lock",
+    "title": {
+     "en": "Keys and roles",
+     "lv": "Atslēgas un lomas",
+     "ru": "Ключи и роли",
+     "nl": "Sleutels en rollen",
+     "de": "Schlüssel und Rollen",
+     "sv": "Nycklar och roller"
+    },
+    "text": {
+     "en": "Operator, installer and admin each have their own access. Browser sessions end after 30 minutes without use.",
+     "lv": "Operatoram, uzstādītājam un administratoram ir sava piekļuve. Pārlūka sesija beidzas pēc 30 minūtēm bez darbības.",
+     "ru": "У оператора, монтажника и администратора свой доступ. Сеанс в браузере завершается после 30 минут бездействия.",
+     "nl": "Operator, installateur en beheerder hebben elk eigen toegang. Browsersessies stoppen na 30 minuten zonder gebruik.",
+     "de": "Bediener, Installateur und Admin haben jeweils eigenen Zugang. Browsersitzungen enden nach 30 Minuten ohne Nutzung.",
+     "sv": "Operatör, installatör och admin har var sin åtkomst. Webbsessioner avslutas efter 30 minuter utan användning."
+    }
+   },
+   {
+    "icon": "repeat",
+    "title": {
+     "en": "Safe updates",
+     "lv": "Droši atjauninājumi",
+     "ru": "Безопасные обновления",
+     "nl": "Veilige updates",
+     "de": "Sichere Updates",
+     "sv": "Säkra uppdateringar"
+    },
+    "text": {
+     "en": "A new firmware version is checked before it starts. If it does not start properly, the controller returns to the previous one.",
+     "lv": "Jaunā programmatūras versija tiek pārbaudīta pirms palaišanas. Ja tā nestartē pareizi, kontrolleris atgriežas pie iepriekšējās.",
+     "ru": "Новая версия прошивки проверяется перед запуском. Если она не стартует как надо, контроллер возвращается к предыдущей.",
+     "nl": "Een nieuwe firmwareversie wordt gecontroleerd voordat die start. Start ze niet goed, dan keert de controller terug naar de vorige.",
+     "de": "Eine neue Firmware-Version wird vor dem Start geprüft. Startet sie nicht richtig, kehrt der Controller zur vorherigen zurück.",
+     "sv": "En ny firmwareversion kontrolleras innan den startar. Startar den inte som den ska går styrenheten tillbaka till den förra."
+    }
+   },
+   {
+    "icon": "download",
+    "title": {
+     "en": "Backup and restore",
+     "lv": "Rezerves kopija",
+     "ru": "Резервная копия",
+     "nl": "Back-up en herstel",
+     "de": "Sicherung und Wiederherstellung",
+     "sv": "Säkerhetskopia"
+    },
+    "text": {
+     "en": "Export the controller’s settings and scenes, and bring them back after a change or a replacement.",
+     "lv": "Eksportējiet kontrollera iestatījumus un ainas un atjaunojiet tos pēc izmaiņām vai nomaiņas.",
+     "ru": "Выгрузите настройки и сцены контроллера и верните их после изменений или замены.",
+     "nl": "Exporteer de instellingen en scènes van de controller en zet ze terug na een wijziging of vervanging.",
+     "de": "Exportieren Sie die Einstellungen und Szenen. Nach einer Änderung oder einem Gerätetausch können Sie die Daten wieder einspielen.",
+     "sv": "Exportera styrenhetens inställningar och scener och återställ dem efter en ändring eller ett byte."
+    }
+   },
+   {
+    "icon": "lab",
+    "title": {
+     "en": "Where it stands",
+     "lv": "Pašreizējais stāvoklis",
+     "ru": "Где мы сейчас",
+     "nl": "Waar het staat",
+     "de": "Aktueller Stand",
+     "sv": "Var det står"
+    },
+    "text": {
+     "en": "Led Node firmware 1.0.0-rev-e.1 is in bench testing. The R10 is a hardware prototype. Ask us about pilot availability.",
+     "lv": "Led Node 1.0.0-rev-e.1 tiek pārbaudīta stendā. R10 ir aparatūras prototips. Jautājiet par pilotprojektu.",
+     "ru": "Прошивка Led Node 1.0.0-rev-e.1 проходит стендовые испытания. R10 — аппаратный прототип. Уточните доступность пилотной партии.",
+     "nl": "Led Node-firmware 1.0.0-rev-e.1 wordt getest. De R10 is een hardwareprototype. Vraag naar een proefserie.",
+     "de": "Led Node-Firmware 1.0.0-rev-e.1 wird am Prüfstand getestet. Der R10 ist ein Hardwareprototyp. Fragen Sie nach einer Pilotserie.",
+     "sv": "Led Node 1.0.0-rev-e.1 bänktestas. R10 är en hårdvaruprototyp. Fråga om en pilotserie."
+    }
+   }
+  ]
+ },
+ "cta": {
+  "title": {
+   "en": "Plan your lighting",
+   "lv": "Plānojiet apgaismojumu",
+   "ru": "Подберём систему подсветки",
+   "nl": "Plan uw verlichting",
+   "de": "Beleuchtung planen",
+   "sv": "Planera belysningen"
+  },
+  "text": {
+   "en": "Send a drawing or photo, the sign dimensions and LED voltage. Tell us which parts should move, which should stay lit and how many sites you’re planning. We’ll review the layout before quoting.",
+   "lv": "Atsūtiet zīmējumu vai fotoattēlu, izkārtnes izmērus un LED spriegumu. Norādiet, kur gaismai jākustas, kur jāspīd vienmērīgi un cik objektu plānojat. Pirms piedāvājuma pārbaudīsim izkārtojumu.",
+   "ru": "Пришлите чертёж или фото, размеры вывески и напряжение светодиодов. Укажите, где нужна анимация, где постоянный свет и сколько объектов в проекте. Перед расчётом мы проверим схему.",
+   "nl": "Stuur een tekening of foto, de afmetingen en de ledspanning. Vertel wat moet bewegen, wat continu moet branden en om hoeveel locaties het gaat. We bekijken de indeling voor we een offerte maken.",
+   "de": "Schicken Sie eine Zeichnung oder ein Foto, die Maße und die LED-Spannung. Was soll sich bewegen, was soll dauerhaft leuchten und wie viele Standorte planen Sie? Vor dem Angebot prüfen wir die Aufteilung.",
+   "sv": "Skicka en ritning eller bild, skyltens mått och LED-spänningen. Berätta vad som ska röra sig, vad som ska lysa stadigt och hur många platser det gäller. Vi granskar upplägget inför offerten."
+  },
+  "button": {
+   "en": "Request a quote",
+   "lv": "Pieprasīt piedāvājumu",
+   "ru": "Запросить расчёт",
+   "nl": "Offerte aanvragen",
+   "de": "Angebot anfordern",
+   "sv": "Be om offert"
+  },
+  "docs": {
+   "en": "Led Node setup guide",
+   "lv": "Led Node iestatīšana",
+   "ru": "Настройка Led Node",
+   "nl": "Led Node instellen",
+   "de": "Led Node einrichten",
+   "sv": "Ställ in Led Node"
+  }
+ },
+ "products": {
+  "remote": {
+   "en": "R10",
+   "lv": "R10",
+   "ru": "R10",
+   "nl": "R10",
+   "de": "R10",
+   "sv": "R10"
+  },
+  "kicker": {
+   "en": "Handheld remote · prototype",
+   "lv": "Rokas pults · prototips",
+   "ru": "Ручной пульт · прототип",
+   "nl": "Afstandsbediening · prototype",
+   "de": "Fernbedienung · Prototyp",
+   "sv": "Fjärrkontroll · prototyp"
+  },
+  "title": {
+   "en": "Light up the storefront",
+   "ru": "Включите освещение витрины",
+   "de": "Die Ladenfront beleuchten",
+   "nl": "Verlicht de winkelpui",
+   "lv": "Izgaismojiet veikala fasādi",
+   "sv": "Lys upp butiksfasaden"
+  },
+  "text": {
+   "en": "R10 is the ten-key remote for Led Node. A1–A5 select pixel strips. The keys marked R, G, B, WW and CW select dimmers P1–P5 in that order. Each dimmer controls the fixture connected to it, regardless of the key colour.",
+   "ru": "R10 — пульт для Led Node с десятью клавишами. A1–A5 выбирают адресные ленты. R, G, B, WW и CW соответствуют диммерам P1–P5 по порядку. Цвет клавиши не определяет цвет подключённого светильника.",
+   "de": "Die R10 ist die Fernbedienung mit zehn Tasten für Led Node. A1–A5 wählen die Pixelstreifen. R, G, B, WW und CW wählen der Reihe nach die Dimmer P1–P5. Die Tastenfarbe bestimmt nicht die Lichtfarbe.",
+   "nl": "R10 is de afstandsbediening met tien toetsen voor Led Node. A1–A5 selecteren de pixelstrips. R, G, B, WW en CW selecteren respectievelijk de dimmers P1–P5. De kleur van de toets bepaalt de lichtkleur niet.",
+   "lv": "R10 ir Led Node pults ar desmit pogām. A1–A5 izvēlas pikseļu lentes. R, G, B, WW un CW secīgi atbilst dimmeriem P1–P5. Pogas krāsa nenosaka pievienotā gaismekļa krāsu.",
+   "sv": "R10 är fjärrkontrollen med tio knappar till Led Node. A1–A5 väljer pixelremsor. R, G, B, WW och CW väljer i tur och ordning dimrarna P1–P5. Knappens färg avgör inte armaturens ljusfärg."
+  },
+  "details": {
+   "en": "10 keys · 2 push encoders · 2″ display · rechargeable battery · USB-C · R10 A2 · 84 × 105 × 28.4 mm",
+   "lv": "10 pogas · 2 spiežami regulatori · 2″ ekrāns · akumulators · USB-C · R10 A2 · 84 × 105 × 28,4 mm",
+   "ru": "10 клавиш · 2 энкодера с нажатием · экран 2″ · аккумулятор · USB-C · R10 A2 · 84 × 105 × 28,4 mm",
+   "nl": "10 toetsen · 2 draaiknoppen met drukfunctie · 2″ scherm · accu · USB-C · R10 A2 · 84 × 105 × 28,4 mm",
+   "de": "10 Tasten · 2 Drehgeber mit Druckfunktion · 2″ Display · Akku · USB-C · R10 A2 · 84 × 105 × 28,4 mm",
+   "sv": "10 knappar · 2 tryckvred · 2″ skärm · laddbart batteri · USB-C · R10 A2 · 84 × 105 × 28,4 mm"
+  },
+  "status": {
+   "en": "Prototype preview",
+   "lv": "Prototipa apskats",
+   "ru": "Обзор прототипа",
+   "nl": "Prototype bekijken",
+   "de": "Prototyp ansehen",
+   "sv": "Visa prototyp"
+  },
+  "pair": {
+   "en": "Pair",
+   "lv": "Komplekts",
+   "ru": "Комплект",
+   "nl": "Set",
+   "de": "Set",
+   "sv": "Paket"
+  },
+  "boards": {
+   "en": "Boards",
+   "lv": "Plates",
+   "ru": "Платы",
+   "nl": "Printplaten",
+   "de": "Platinen",
+   "sv": "Kretskort"
+  },
+  "exploded": {
+   "en": "Assembly",
+   "lv": "Uzbūve",
+   "ru": "Сборка",
+   "nl": "Opbouw",
+   "de": "Aufbau",
+   "sv": "Montering"
+  },
+  "units": {
+   "en": "Quantity",
+   "lv": "Daudzums",
+   "ru": "Количество",
+   "nl": "Aantal",
+   "de": "Stückzahl",
+   "sv": "Antal"
+  },
+  "model": {
+   "en": "Model",
+   "lv": "Modelis",
+   "ru": "Модель",
+   "nl": "Model",
+   "de": "Modell",
+   "sv": "Modell"
+  },
+  "both": {
+   "en": "Led Node + R10",
+   "lv": "Led Node + R10",
+   "ru": "Led Node + R10",
+   "nl": "Led Node + R10",
+   "de": "Led Node + R10",
+   "sv": "Led Node + R10"
+  },
+  "guide": {
+   "en": "Led Node setup guide",
+   "lv": "Led Node iestatīšana",
+   "ru": "Настройка Led Node",
+   "nl": "Led Node instellen",
+   "de": "Led Node einrichten",
+   "sv": "Ställ in Led Node"
+  },
+  "view3d": {
+   "en": "Explore in 3D",
+   "lv": "Apskatīt 3D",
+   "ru": "Смотреть в 3D",
+   "nl": "Bekijk in 3D",
+   "de": "In 3D ansehen",
+   "sv": "Visa i 3D"
+  },
+  "drag": {
+   "en": "Drag to rotate",
+   "lv": "Velciet, lai pagrieztu",
+   "ru": "Потяните для вращения",
+   "nl": "Sleep om te draaien",
+   "de": "Zum Drehen ziehen",
+   "sv": "Dra för att rotera"
+  },
+  "openCase": {
+   "en": "See inside",
+   "lv": "Skatīt iekšpusi",
+   "ru": "Заглянуть внутрь",
+   "nl": "Bekijk de binnenkant",
+   "de": "Innenleben",
+   "sv": "Se insidan"
+  },
+  "closeCase": {
+   "en": "Reassemble",
+   "lv": "Salikt kopā",
+   "ru": "Собрать",
+   "nl": "Samenvoegen",
+   "de": "Zusammenbauen",
+   "sv": "Sätt ihop"
+  },
+  "gap": {
+   "en": "Layer spacing",
+   "lv": "Slāņu attālums",
+   "ru": "Расстояние между слоями",
+   "nl": "Laagafstand",
+   "de": "Ebenenabstand",
+   "sv": "Lageravstånd"
+  },
+  "resetView": {
+   "en": "Reset view",
+   "lv": "Atiestatīt skatu",
+   "ru": "Сбросить вид",
+   "nl": "Herstel weergave",
+   "de": "Ansicht zurücksetzen",
+   "sv": "Återställ vy"
+  },
+  "enlarge": {
+   "en": "Full screen",
+   "lv": "Pilnekrāns",
+   "ru": "На весь экран",
+   "nl": "Volledig scherm",
+   "de": "Vollbild",
+   "sv": "Helskärm"
+  },
+  "closeView": {
+   "en": "Close",
+   "lv": "Aizvērt",
+   "ru": "Закрыть",
+   "nl": "Sluiten",
+   "de": "Schließen",
+   "sv": "Stäng"
+  },
+  "rotate": {
+   "en": "Drag or use the arrow keys to rotate.",
+   "lv": "Velciet vai izmantojiet bulttaustiņus.",
+   "ru": "Вращайте мышью или клавишами со стрелками.",
+   "nl": "Sleep of gebruik de pijltjestoetsen om te draaien.",
+   "de": "Zum Drehen ziehen oder Pfeiltasten verwenden.",
+   "sv": "Dra eller använd piltangenterna för att rotera."
+  },
+  "tryR10": {
+   "en": "Try the R10",
+   "lv": "Izmēģiniet R10",
+   "ru": "Попробовать R10",
+   "nl": "Probeer de R10",
+   "de": "R10 ausprobieren",
+   "sv": "Testa R10"
+  },
+  "sign": {
+   "en": "Storefront simulator",
+   "ru": "Симулятор витрины",
+   "de": "Schaufenstersimulator",
+   "nl": "Winkelsimulator",
+   "lv": "Skatloga simulators",
+   "sv": "Butikssimulator"
+  },
+  "gesture": {
+   "en": "Press a key on the remote. Drag the left dial to dim or press to mute. Turn the right dial to change the effect or colour.",
+   "lv": "Nospiediet pults taustiņu. Velciet kreiso regulatoru, lai mainītu spilgtumu, vai nospiediet, lai izslēgtu gaismu. Ar labo mainiet efektu vai krāsu.",
+   "ru": "Нажмите клавишу пульта. Поверните левую ручку для регулировки яркости или нажмите, чтобы выключить свет. Правой меняйте эффект или цвет.",
+   "nl": "Druk op een toets. Sleep de linkerknop om te dimmen of druk om het licht uit te zetten. Draai rechts voor effect of kleur.",
+   "de": "Taste auf der Fernbedienung drücken. Linken Knopf zum Dimmen ziehen oder zum Ausschalten drücken. Rechts den Effekt oder die Farbe ändern.",
+   "sv": "Tryck på en knapp. Dra i vänster vred för att dimra eller tryck för att släcka. Vrid höger vred för att byta effekt eller färg."
+  },
+  "letters": {
+   "en": "Letters",
+   "lv": "Burti",
+   "ru": "Буквы",
+   "nl": "Letters",
+   "de": "Buchstaben",
+   "sv": "Bokstäver"
+  },
+  "bars": {
+   "en": "Light bars",
+   "lv": "Gaismas joslas",
+   "ru": "Световые полосы",
+   "nl": "Lichtbalken",
+   "de": "Lichtleisten",
+   "sv": "Ljusramp"
+  },
+  "level": {
+   "en": "Brightness",
+   "lv": "Spilgtums",
+   "ru": "Яркость",
+   "nl": "Helderheid",
+   "de": "Helligkeit",
+   "sv": "Ljusstyrka"
+  },
+  "colour": {
+   "en": "Hue",
+   "lv": "Tonis",
+   "ru": "Тон",
+   "nl": "Tint",
+   "de": "Farbton",
+   "sv": "Nyans"
+  },
+  "sat": {
+   "en": "Saturation",
+   "lv": "Piesātinājums",
+   "ru": "Насыщенность",
+   "nl": "Verzadiging",
+   "de": "Sättigung",
+   "sv": "Mättnad"
+  },
+  "effects": {
+   "en": "Effect",
+   "lv": "Efekts",
+   "ru": "Эффект",
+   "nl": "Effect",
+   "de": "Effekt",
+   "sv": "Effekt"
+  },
+  "trim": {
+   "en": "Fine dimming",
+   "lv": "Precīza regulēšana",
+   "ru": "Точная настройка",
+   "nl": "Fijnregeling",
+   "de": "Feinregelung",
+   "sv": "Finjustering"
+  },
+  "mute": {
+   "en": "Mute",
+   "lv": "Izslēgt",
+   "ru": "Выключить",
+   "nl": "Uit",
+   "de": "Aus",
+   "sv": "Släck"
+  },
+  "unmute": {
+   "en": "Unmute",
+   "lv": "Ieslēgt",
+   "ru": "Включить",
+   "nl": "Aan",
+   "de": "Ein",
+   "sv": "Tänd"
+  },
+  "resetSign": {
+   "en": "Reset sign",
+   "lv": "Atiestatīt izkārtni",
+   "ru": "Сбросить настройки",
+   "nl": "Bord herstellen",
+   "de": "Schild zurücksetzen",
+   "sv": "Återställ skylt"
+  },
+  "hold": {
+   "en": "Hold the left dial for one second to restore the selected channel.",
+   "lv": "Turiet kreiso regulatoru vienu sekundi, lai atjaunotu izvēlēto kanālu.",
+   "ru": "Удерживайте левую ручку секунду, чтобы восстановить выбранный канал.",
+   "nl": "Houd de linkerknop één seconde ingedrukt om het gekozen kanaal te herstellen.",
+   "de": "Den linken Knopf eine Sekunde gedrückt halten, um den gewählten Kanal zurückzusetzen.",
+   "sv": "Håll in vänster vred i en sekund för att återställa vald kanal."
+  },
+  "lettering": {
+   "en": "Your sign · 1–12 characters",
+   "lv": "Jūsu izkārtne · 1–12 zīmes",
+   "ru": "Ваша вывеска · 1–12 знаков",
+   "nl": "Uw bord · 1–12 tekens",
+   "de": "Ihr Schild · 1–12 Zeichen",
+   "sv": "Din skylt · 1–12 tecken"
+  },
+  "savePNG": {
+   "en": "Save PNG",
+   "lv": "Saglabāt PNG",
+   "ru": "Скачать PNG",
+   "nl": "PNG opslaan",
+   "de": "PNG speichern",
+   "sv": "Spara PNG"
+  },
+  "studioScene": {
+   "en": "Lighting scene",
+   "lv": "Gaismas aina",
+   "ru": "Сценарий освещения",
+   "nl": "Lichtscène",
+   "de": "Lichtszene",
+   "sv": "Ljusscen"
+  },
+  "sunsetFx": {
+   "en": "Sunset",
+   "lv": "Saulriets",
+   "ru": "Закат",
+   "nl": "Zonsondergang",
+   "de": "Abendrot",
+   "sv": "Solnedgång"
+  },
+  "iceFx": {
+   "en": "Glacier",
+   "lv": "Ledājs",
+   "ru": "Ледник",
+   "nl": "Gletsjer",
+   "de": "Gletscher",
+   "sv": "Glaciär"
+  },
+  "discoFx": {
+   "en": "Prism",
+   "lv": "Prizma",
+   "ru": "Призма",
+   "nl": "Prisma",
+   "de": "Prisma",
+   "sv": "Prisma"
+  }
+ },
+ "mini": {
+  "tag": {
+   "en": "Two-channel lighting control",
+   "ru": "Управление двумя каналами",
+   "de": "Lichtsteuerung mit zwei Kanälen",
+   "nl": "Lichtregeling met twee kanalen",
+   "lv": "Divu kanālu apgaismojuma vadība",
+   "sv": "Ljusstyrning med två kanaler"
+  },
+  "title": {
+   "en": "Led Node Mini + R2",
+   "lv": "Led Node Mini + R2",
+   "ru": "Led Node Mini + R2",
+   "nl": "Led Node Mini + R2",
+   "de": "Led Node Mini + R2",
+   "sv": "Led Node Mini + R2"
+  },
+  "m1": {
+   "en": "A1 animates the pixel edge. P1 dims the letters. Both outputs share a 42 × 68 mm board in an 81 mm case.",
+   "lv": "A1 animē pikseļu kontūru, bet P1 regulē burtu spilgtumu. Abas izejas ir uz vienas 42 × 68 mm plates 81 mm garā korpusā.",
+   "ru": "A1 управляет анимацией пиксельного контура, P1 регулирует яркость букв. Оба выхода на одной плате 42 × 68 мм в корпусе длиной 81 мм.",
+   "nl": "A1 animeert de pixelrand en P1 dimt de letters. Beide uitgangen zitten op één printplaat van 42 × 68 mm in een behuizing van 81 mm lang.",
+   "de": "A1 animiert die Pixelkontur, P1 dimmt die Buchstaben. Beide Ausgänge sitzen auf einer 42 × 68 mm großen Platine im 81 mm langen Gehäuse.",
+   "sv": "A1 animerar pixelkanten och P1 dimrar bokstäverna. Båda utgångarna sitter på ett kretskort på 42 × 68 mm i ett 81 mm långt hölje."
+  },
+  "r2": {
+   "en": "R2 is the handheld remote for Led Node Mini. Select A1 for the pixel strip or P1 for the letters. Turn the dial to dim and read the level on the 2-inch screen. Recharge via USB-C.",
+   "ru": "R2 — пульт для Led Node Mini. Нажмите A1 для выбора адресной ленты или P1 для букв. Вращайте ручку, чтобы менять яркость. Уровень виден на двухдюймовом экране. Зарядка через USB-C.",
+   "de": "Die R2 ist die Fernbedienung für Led Node Mini. A1 wählt den Pixelstreifen, P1 die Buchstaben. Der Drehregler dimmt das Licht, das 2-Zoll-Display zeigt den Wert. Laden über USB-C.",
+   "nl": "R2 is de afstandsbediening voor Led Node Mini. Kies A1 voor de pixelstrip of P1 voor de letters. Draai aan de knop om te dimmen. Het 2-inch scherm toont de waarde. Opladen via USB-C.",
+   "lv": "R2 ir Led Node Mini tālvadības pults. Izvēlieties A1 pikseļu lentei vai P1 burtiem. Ar regulatoru mainiet spilgtumu un nolasiet vērtību 2 collu ekrānā. Uzlāde ar USB-C.",
+   "sv": "R2 är fjärrkontrollen till Led Node Mini. Välj A1 för pixelremsan eller P1 för bokstäverna. Vrid ratten för att dimra och läs av nivån på 2-tumsskärmen. Ladda via USB-C."
+  },
+  "limit": {
+   "en": "M1B Rev B2 prototype. The 20 A continuous PWM target awaits thermal and fault testing. Allow extra room for terminals, cables and antenna. R2 battery fit and radio tests are pending.",
+   "lv": "M1B Rev B2 prototips. 20 A nepārtrauktas PWM strāvas mērķim vēl jāveic termiskie un avārijas režīmu testi. Atstājiet vietu spailēm, vadiem un antenai. R2 akumulatora un radiosakaru pārbaudes turpināsies.",
+   "ru": "Прототип M1B Rev B2. Целевой длительный ток ШИМ 20 А требует тепловых и аварийных испытаний. Оставьте место для клемм, проводов и антенны. Посадку аккумулятора и радиосвязь R2 ещё предстоит проверить.",
+   "nl": "Prototype M1B Rev B2. De beoogde continue PWM-stroom van 20 A vereist nog warmte- en fouttests. Houd ruimte vrij voor aansluitingen, kabels en antenne. De accupassing en radioverbinding van R2 moeten nog worden getest.",
+   "de": "Prototyp M1B Rev B2. Für den angestrebten PWM-Dauerstrom von 20 A stehen Wärme- und Fehlerprüfungen aus. Platz für Klemmen, Kabel und Antenne einplanen. Akkusitz und Funkverbindung des R2 sind noch zu prüfen.",
+   "sv": "Prototyp M1B Rev B2. Målet på 20 A kontinuerlig PWM-ström återstår att verifiera med värme- och felprov. Lämna plats för plintar, kablar och antenn. Batteriets passform och radiolänken i R2 ska också testas."
+  },
+  "ask": {
+   "en": "Discuss a Led Node Mini pilot",
+   "lv": "Apspriest Led Node Mini pilotprojektu",
+   "ru": "Обсудить пилотный проект Led Node Mini",
+   "nl": "Bespreek een Led Node Mini-pilot",
+   "de": "Led Node Mini-Pilotprojekt anfragen",
+   "sv": "Diskutera ett Led Node Mini-pilotprojekt"
+  },
+  "docs": {
+   "en": "Try the R2",
+   "lv": "Izmēģināt R2",
+   "ru": "Попробовать R2",
+   "nl": "Probeer de R2",
+   "de": "R2 ausprobieren",
+   "sv": "Prova R2"
+  },
+  "gesture": {
+   "en": "Select A1 for the pixel border or P1 for the letters. Drag the dial to dim. Press it to cycle four border colours or mute the letters.",
+   "lv": "Izvēlies A1 pikseļu apmalei vai P1 burtiem. Velc regulatoru, lai mainītu spilgtumu. Nospied to, lai mainītu vienu no četrām apmales krāsām vai izslēgtu burtus.",
+   "ru": "Выберите A1 для пиксельной рамки или P1 для букв. Вращайте ручку для изменения яркости. Нажмите на неё, чтобы сменить один из четырёх цветов рамки или погасить буквы.",
+   "nl": "Kies A1 voor de pixelrand of P1 voor de letters. Sleep de knop om te dimmen. Druk om door vier randkleuren te bladeren of de letters uit te zetten.",
+   "de": "A1 wählt den Pixelrahmen, P1 die Buchstaben. Zum Dimmen am Regler ziehen. Drücken wechselt zwischen vier Rahmenfarben oder schaltet die Buchstaben aus.",
+   "sv": "Välj A1 för pixelramen eller P1 för bokstäverna. Dra i ratten för att dimra. Tryck för att växla mellan fyra ramfärger eller släcka bokstäverna."
+  },
+  "edge": {
+   "en": "Pixel border",
+   "lv": "Pikseļu apmale",
+   "ru": "Пиксельная рамка",
+   "nl": "Pixelrand",
+   "de": "Pixelrahmen",
+   "sv": "Pixelram"
+  },
+  "next": {
+   "en": "Next colour",
+   "lv": "Nākamā krāsa",
+   "ru": "Следующий цвет",
+   "nl": "Volgende kleur",
+   "de": "Nächste Farbe",
+   "sv": "Nästa färg"
+  },
+  "off": {
+   "en": "All off",
+   "lv": "Izslēgt visu",
+   "ru": "Выключить всё",
+   "nl": "Alles uit",
+   "de": "Alles aus",
+   "sv": "Släck allt"
+  },
+  "note": {
+   "en": "Hold A1 and P1 together to clear both levels.",
+   "lv": "Turi A1 un P1 kopā, lai abus līmeņus atiestatītu uz nulli.",
+   "ru": "Удерживайте A1 и P1 одновременно, чтобы обнулить оба уровня.",
+   "nl": "Houd A1 en P1 tegelijk ingedrukt om beide niveaus op nul te zetten.",
+   "de": "A1 und P1 gleichzeitig gedrückt halten, um beide Werte auf null zu setzen.",
+   "sv": "Håll in A1 och P1 samtidigt för att nollställa båda nivåerna."
+  }
+ },
+ "storefront": {
+  "title": {
+   "en": "Storefront simulator",
+   "ru": "Симулятор витрины",
+   "de": "Schaufenstersimulator",
+   "nl": "Winkelsimulator",
+   "lv": "Skatloga simulators",
+   "sv": "Butikssimulator"
+  },
+  "intro": {
+   "en": "Only the letter faces are on. Switch on the halo, then light the windows and the façade. Select a channel to adjust its level.",
+   "ru": "Сейчас светятся только лицевые панели букв. Включите контражур, затем подсветите витрины и фасад. Выберите канал, чтобы настроить яркость.",
+   "de": "Nur die Buchstabenfronten leuchten. Schalten Sie die Rückbeleuchtung, die Schaufenster und die Fassade dazu. Wählen Sie einen Kanal, um ihn zu dimmen.",
+   "nl": "Alleen de voorzijde van de letters licht op. Schakel de halo, de etalages en de gevelverlichting in. Kies een kanaal om te dimmen.",
+   "lv": "Sākumā izgaismota tikai burtu priekšpuse. Ieslēdziet fona apgaismojumu un izgaismojiet skatlogus un fasādi. Izvēlieties kanālu, lai regulētu spilgtumu.",
+   "sv": "Bara bokstävernas framsida lyser. Tänd bakljuset och lys sedan upp skyltfönstren och fasaden. Välj kanal för att justera ljusstyrkan."
+  },
+  "map": {
+   "en": "Channel map",
+   "ru": "Схема каналов",
+   "de": "Kanalplan",
+   "nl": "Kanaalindeling",
+   "lv": "Kanālu shēma",
+   "sv": "Kanalkarta"
+  },
+  "on": {
+   "en": "All lights",
+   "ru": "Включить всё",
+   "de": "Alles an",
+   "nl": "Alles aan",
+   "lv": "Ieslēgt visu",
+   "sv": "Tänd allt"
+  },
+  "reset": {
+   "en": "Letters only",
+   "ru": "Только буквы",
+   "de": "Nur Buchstaben",
+   "nl": "Alleen letters",
+   "lv": "Tikai burti",
+   "sv": "Bara bokstäver"
+  },
+  "toggle": {
+   "en": "Switch",
+   "ru": "Переключить",
+   "de": "Umschalten",
+   "nl": "Schakelen",
+   "lv": "Pārslēgt",
+   "sv": "Växla"
+  },
+  "pixels": {
+   "en": "Pixel strips",
+   "ru": "Адресные ленты",
+   "de": "Pixelstreifen",
+   "nl": "Pixelstrips",
+   "lv": "Pikseļu lentes",
+   "sv": "Pixelremsor"
+  },
+  "dims": {
+   "en": "Dimmers",
+   "ru": "Диммеры",
+   "de": "Dimmer",
+   "nl": "Dimmers",
+   "lv": "Dimmeri",
+   "sv": "Dimrar"
+  },
+  "hint": {
+   "en": "R10 key → Led Node Rev E output → fixture. This is an example channel assignment.",
+   "ru": "Клавиша R10 → выход Led Node Rev E → светильник. Показан пример подключения.",
+   "de": "R10-Taste → Ausgang am Led Node Rev E → Leuchte. Beispielbelegung.",
+   "nl": "R10-toets → uitgang op Led Node Rev E → armatuur. Voorbeeldindeling.",
+   "lv": "R10 taustiņš → Led Node Rev E izeja → gaismeklis. Kanālu pieslēguma piemērs.",
+   "sv": "R10-knapp → utgång på Led Node Rev E → armatur. Exempel på kanalindelning."
+  },
+  "P1": {
+   "en": "Letter faces",
+   "ru": "Лицевая подсветка",
+   "de": "Buchstabenfronten",
+   "nl": "Letterfronten",
+   "lv": "Burtu priekšpuse",
+   "sv": "Bokstavsfronter"
+  },
+  "P2": {
+   "en": "Letter halo",
+   "ru": "Контражур букв",
+   "de": "Rückbeleuchtung",
+   "nl": "Halo achter letters",
+   "lv": "Burtu fona gaisma",
+   "sv": "Bakljus på bokstäver"
+  },
+  "P3": {
+   "en": "Round lightbox",
+   "ru": "Круглый лайтбокс",
+   "de": "Runder Leuchtkasten",
+   "nl": "Ronde lichtbak",
+   "lv": "Apaļā gaismas kaste",
+   "sv": "Rund ljuslåda"
+  },
+  "P4": {
+   "en": "Left wall washer",
+   "ru": "Левый прожектор",
+   "de": "Wandfluter links",
+   "nl": "Gevellicht links",
+   "lv": "Kreisā fasādes gaisma",
+   "sv": "Väggljus vänster"
+  },
+  "P5": {
+   "en": "Right wall washer",
+   "ru": "Правый прожектор",
+   "de": "Wandfluter rechts",
+   "nl": "Gevellicht rechts",
+   "lv": "Labā fasādes gaisma",
+   "sv": "Väggljus höger"
+  },
+  "A1": {
+   "en": "Left window wash",
+   "ru": "Свет в левой витрине",
+   "de": "Licht links",
+   "nl": "Licht links",
+   "lv": "Kreisā skatloga gaisma",
+   "sv": "Vänster skyltfönster"
+  },
+  "A2": {
+   "en": "Right window wash",
+   "ru": "Свет в правой витрине",
+   "de": "Licht rechts",
+   "nl": "Licht rechts",
+   "lv": "Labā skatloga gaisma",
+   "sv": "Höger skyltfönster"
+  },
+  "A3": {
+   "en": "Perimeter",
+   "ru": "Периметр",
+   "de": "Außenkontur",
+   "nl": "Omtrek",
+   "lv": "Perimetrs",
+   "sv": "Ytterkontur"
+  },
+  "A4": {
+   "en": "Entrance",
+   "ru": "Вход",
+   "de": "Eingang",
+   "nl": "Ingang",
+   "lv": "Ieeja",
+   "sv": "Entré"
+  },
+  "A5": {
+   "en": "Base strips",
+   "ru": "Под витринами",
+   "de": "Sockellicht",
+   "nl": "Plintverlichting",
+   "lv": "Cokola gaismas",
+   "sv": "Sockelljus"
+  },
+  "screen": {
+   "en": "Left window display",
+   "ru": "Экран в левой витрине",
+   "de": "Display im linken Fenster",
+   "nl": "Scherm in linker etalage",
+   "lv": "Ekrāns kreisajā skatlogā",
+   "sv": "Skärm i vänster fönster"
+  },
+  "source": {
+   "en": "Separate Raspberry Pi player · Sample ads",
+   "ru": "Отдельный плеер Raspberry Pi · Примеры рекламы",
+   "de": "Separater Raspberry Pi · Beispielanzeigen",
+   "nl": "Aparte Raspberry Pi-speler · Voorbeeldadvertenties",
+   "lv": "Atsevišķs Raspberry Pi atskaņotājs · Reklāmu paraugi",
+   "sv": "Separat Raspberry Pi-spelare · Exempelannonser"
+  },
+  "next": {
+   "en": "Next ad",
+   "ru": "Другая реклама",
+   "de": "Nächste Anzeige",
+   "nl": "Volgende advertentie",
+   "lv": "Nākamā reklāma",
+   "sv": "Nästa annons"
+  },
+  "play": {
+   "en": "Play ads",
+   "ru": "Запустить показ",
+   "de": "Abspielen",
+   "nl": "Afspelen",
+   "lv": "Atskaņot",
+   "sv": "Spela upp"
+  },
+  "pause": {
+   "en": "Pause ads",
+   "ru": "Пауза",
+   "de": "Pausieren",
+   "nl": "Pauzeren",
+   "lv": "Pauze",
+   "sv": "Pausa"
+  },
+  "outputsTab": {
+   "en": "Lights",
+   "lv": "Gaismas",
+   "ru": "Свет",
+   "nl": "Licht",
+   "de": "Licht",
+   "sv": "Ljus"
+  },
+  "remoteTab": {
+   "en": "3D remote",
+   "lv": "3D pults",
+   "ru": "3D-пульт",
+   "nl": "3D-bediening",
+   "de": "3D-Fernbedienung",
+   "sv": "3D-fjärr"
+  },
+  "effectsTab": {
+   "en": "Effects",
+   "lv": "Efekti",
+   "ru": "Эффекты",
+   "nl": "Effecten",
+   "de": "Effekte",
+   "sv": "Effekter"
+  },
+  "expandSign": {
+   "en": "Enlarge storefront",
+   "lv": "Palielināt skatlogu",
+   "ru": "Увеличить витрину",
+   "nl": "Etalage vergroten",
+   "de": "Schaufenster vergrößern",
+   "sv": "Förstora skyltfönstret"
+  }
+ }
+}

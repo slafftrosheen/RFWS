@@ -208,7 +208,7 @@ t("The glow and flexibility of classic neon, with more durability, lower energy 
   "De gloed en flexibiliteit van klassiek neon, met meer duurzaamheid, lager energieverbruik en meer ontwerpvrijheid. Ideaal voor complexe ontwerpen en langdurige installaties.",
   "Das Leuchten und die Flexibilität von klassischem Neon, aber langlebiger, sparsamer und mit mehr Gestaltungsfreiheit. Ideal für filigrane Designs und langlebige Installationen.",
   "Klassisk neons glöd och flexibilitet, men mer hållbar, energisnålare och med större designfrihet. Perfekt för avancerade designer och långvariga installationer.")
-t("CUBE LED DIGI controllers", "CUBE LED DIGI kontrolleri", "Контроллеры CUBE LED DIGI", "CUBE LED DIGI-controllers", "CUBE-LED-DIGI-Controller", "CUBE LED DIGI-styrenheter")
+t("LumiSign Control controllers", "LumiSign Control kontrolleri", "Контроллеры LumiSign Control", "LumiSign Control-controllers", "LumiSign Control-Controller", "LumiSign Control-styrenheter")
 t("Developed in-house. Full control over LED lighting: colour changes, fades and animations, so a sign can adapt to its place and its audience in real time.",
   "Izstrādāti pašu spēkiem. Pilnīga LED apgaismojuma vadība: krāsu maiņa, pārejas un animācijas, lai izkārtne reāllaikā pielāgotos vietai un auditorijai.",
   "Собственная разработка. Полный контроль над LED-подсветкой: смена цветов, плавные переходы и анимации, чтобы вывеска в реальном времени подстраивалась под место и аудиторию.",
@@ -216,14 +216,14 @@ t("Developed in-house. Full control over LED lighting: colour changes, fades and
   "Eigenentwicklung. Volle Kontrolle über LED-Beleuchtung: Farbwechsel, Überblendungen und Animationen, damit sich eine Anlage in Echtzeit an Ort und Publikum anpasst.",
   "Egenutvecklade. Full kontroll över LED-belysningen: färgskiften, toningar och animationer, så att skylten anpassar sig till plats och publik i realtid.")
 t("Made in-house", "Mūsu pašu izstrāde", "Собственная разработка", "Eigen ontwikkeling", "Eigenentwicklung", "Egen utveckling")
-t("LUMIGRID controller", "LUMIGRID kontrolleris", "Контроллер LUMIGRID", "LUMIGRID-controller", "LUMIGRID-Controller", "LUMIGRID-styrenhet")
-t("Our own LED controller for animated, addressable light: the next step after CUBE LED DIGI. See what it can do on its own page.",
-  "Mūsu pašu LED kontrolleris animētai, adresējamai gaismai – nākamais solis pēc CUBE LED DIGI. Uzziniet, ko tas spēj, tā lapā.",
-  "Наш собственный LED-контроллер для анимированного адресного света — следующий шаг после CUBE LED DIGI. Узнайте о его возможностях на отдельной странице.",
-  "Onze eigen LED-controller voor geanimeerd, adresseerbaar licht: de volgende stap na CUBE LED DIGI. Bekijk wat hij kan op zijn eigen pagina.",
-  "Unser eigener LED-Controller für animiertes, adressierbares Licht: der nächste Schritt nach CUBE LED DIGI. Was er kann, zeigt seine eigene Seite.",
-  "Vår egen LED-styrenhet för animerat, adresserbart ljus: nästa steg efter CUBE LED DIGI. Se vad den kan på dess egen sida.")
-t("Open the LUMIGRID page", "Atvērt LUMIGRID lapu", "Открыть страницу LUMIGRID", "Open de LUMIGRID-pagina", "LUMIGRID-Seite öffnen", "Öppna LUMIGRID-sidan")
+t("LumiSign Control controller", "LumiSign Control kontrolleris", "Контроллер LumiSign Control", "LumiSign Control-controller", "LumiSign Control-Controller", "LumiSign Control-styrenhet")
+t("Our own LED controller for animated, addressable light: the next step after LumiSign Control. See what it can do on its own page.",
+  "Mūsu pašu LED kontrolleris animētai, adresējamai gaismai – nākamais solis pēc LumiSign Control. Uzziniet, ko tas spēj, tā lapā.",
+  "Наш собственный LED-контроллер для анимированного адресного света — следующий шаг после LumiSign Control. Узнайте о его возможностях на отдельной странице.",
+  "Onze eigen LED-controller voor geanimeerd, adresseerbaar licht: de volgende stap na LumiSign Control. Bekijk wat hij kan op zijn eigen pagina.",
+  "Unser eigener LED-Controller für animiertes, adressierbares Licht: der nächste Schritt nach LumiSign Control. Was er kann, zeigt seine eigene Seite.",
+  "Vår egen LED-styrenhet för animerat, adresserbart ljus: nästa steg efter LumiSign Control. Se vad den kan på dess egen sida.")
+t("Open the LumiSign Control page", "Atvērt LumiSign Control lapu", "Открыть страницу LumiSign Control", "Open de LumiSign Control-pagina", "LumiSign Control-Seite öffnen", "Öppna LumiSign Control-sidan")
 t("Leading the future of signage", "Izkārtņu nākotnes priekšgalā", "Во главе будущего вывесок", "Voorop in de toekomst van signing", "Vorreiter der Werbetechnik von morgen", "I täten för framtidens skyltar")
 t("We combine 3D printing, decorative coatings, custom painting and our own LED technology to set new standards for design, durability and interaction, and we keep exploring new materials, fabrication techniques and custom solutions.",
   "Mēs apvienojam 3D druku, dekoratīvos pārklājumus, krāsošanu pēc pasūtījuma un savas LED tehnoloģijas, lai noteiktu jaunus standartus dizainā, izturībā un mijiedarbībā, un turpinām pētīt jaunus materiālus, ražošanas metodes un individuālus risinājumus.",
@@ -316,7 +316,7 @@ def u(k, en, lv, ru, nl, de, sv): UI[k] = dict(zip(['en'] + L, [en, lv, ru, nl, 
 u('nav.profiles', 'Product profiles', 'Produktu profili', 'Профили продукции', 'Productprofielen', 'Produktprofile', 'Produktprofiler')
 u('nav.projects', 'Projects', 'Projekti', 'Проекты', 'Projecten', 'Projekte', 'Projekt')
 u('nav.research', 'Signage Research', 'Izkārtņu izpēte', 'Исследования', 'Onderzoek & ontwikkeling', 'Forschung & Entwicklung', 'Forskning & utveckling')
-u('nav.lumigrid', 'LUMIGRID controller', 'LUMIGRID kontrolleris', 'Контроллер LUMIGRID', 'LUMIGRID-controller', 'LUMIGRID-Controller', 'LUMIGRID-styrenhet')
+u('nav.lumisign-control', 'LumiSign Control controller', 'LumiSign Control kontrolleris', 'Контроллер LumiSign Control', 'LumiSign Control-controller', 'LumiSign Control-Controller', 'LumiSign Control-styrenhet')
 u('nav.contact', 'Contact', 'Kontakti', 'Контакты', 'Contact', 'Kontakt', 'Kontakt')
 u('cta.quote', 'Request a quote', 'Pieprasīt cenu', 'Запросить цену', 'Offerte aanvragen', 'Angebot anfordern', 'Begär offert')
 u('brand.tag', 'B2B sign supplier · since 1993', 'B2B izkārtņu piegādātājs · kopš 1993', 'B2B-поставщик вывесок · с 1993', 'B2B-signing · sinds 1993', 'B2B-Werbetechnik · seit 1993', 'B2B-skyltar · sedan 1993')

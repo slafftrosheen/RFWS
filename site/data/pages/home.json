@@ -12,50 +12,49 @@
  },
  "hero": {
   "eyebrow": {
-   "en": "Daugavpils, Latvia · since 1993",
-   "lv": "Daugavpils, Latvija · kopš 1993. gada",
-   "ru": "Даугавпилс, Латвия · с 1993 года",
-   "nl": "Daugavpils, Letland · sinds 1993",
-   "de": "Daugavpils, Lettland · seit 1993",
-   "sv": "Daugavpils, Lettland · sedan 1993"
+   "en": "B2B · OEM · White Label",
+   "lv": "B2B · OEM · White Label",
+   "ru": "B2B · OEM · White Label",
+   "nl": "B2B · OEM · White Label",
+   "de": "B2B · OEM · White Label",
+   "sv": "B2B · OEM · White Label"
   },
   "title": {
-   "en": "B2B sign supplier",
-   "lv": "B2B izkārtņu piegādātājs",
-   "ru": "B2B-поставщик вывесок",
-   "nl": "B2B-leverancier van signing",
-   "de": "B2B-Lieferant für Werbetechnik",
-   "sv": "B2B-leverantör av skyltar"
+   "en": "Your European Sign Manufacturing Partner",
+   "lv": "Jūsu partneris izkārtņu ražošanā Eiropā",
+   "ru": "Ваш европейский партнёр по производству вывесок",
+   "nl": "Uw Europese partner voor de productie van signage",
+   "de": "Ihr europäischer Partner für die Schilderfertigung",
+   "sv": "Er europeiska partner för skylttillverkning"
   },
   "lead": {
-   "en": "Your trusted partner for innovative signage since 1993. Custom signage, advanced CNC technology and creative LED neon, delivered across Europe. Where quality meets precision.",
-   "lv": "Jūsu uzticams partneris inovatīvās izkārtnēs kopš 1993. gada. Individuālas izkārtnes, moderna CNC tehnoloģija un radošs LED neons ar piegādi visā Eiropā. Kur kvalitāte satiek precizitāti.",
-   "ru": "Ваш надёжный партнёр в области инновационных вывесок с 1993 года. Вывески на заказ, современные технологии ЧПУ и креативный LED-неон с доставкой по всей Европе. Там, где качество встречается с точностью.",
-   "nl": "Uw betrouwbare partner voor innovatieve signing sinds 1993. Signing op maat, geavanceerde CNC-technologie en creatieve LED-neon, geleverd in heel Europa. Waar kwaliteit en precisie samenkomen.",
-   "de": "Ihr verlässlicher Partner für innovative Werbetechnik seit 1993. Individuelle Werbeanlagen, moderne CNC-Technik und kreatives LED-Neon, geliefert in ganz Europa. Wo Qualität auf Präzision trifft.",
-   "sv": "Er pålitliga partner för innovativa skyltar sedan 1993. Skyltar på beställning, avancerad CNC-teknik och kreativ LED-neon, levererat i hela Europa. Där kvalitet möter precision."
+   "en": "We manufacture illuminated letters, lightboxes, LED Glass neon NG and custom signage for sign companies and retail projects across Europe.",
+   "lv": "Ražojam gaismas burtus, gaismas kastes, LED Glass neon NG un individuālas izkārtnes reklāmas uzņēmumiem un tirdzniecības projektiem visā Eiropā.",
+   "ru": "Мы производим световые буквы, лайтбоксы, LED Glass neon NG и вывески на заказ для рекламных компаний и розничных сетей по всей Европе.",
+   "nl": "Wij produceren verlichte doosletters, lichtbakken, LED Glass neon NG en maatwerkreclame voor signbedrijven en winkelprojecten in heel Europa.",
+   "de": "Wir fertigen Leuchtbuchstaben, Leuchtkästen, LED Glass neon NG und individuelle Werbeanlagen für Werbetechnikbetriebe und Einzelhandelsprojekte in ganz Europa.",
+   "sv": "Vi tillverkar ljusbokstäver, ljuslådor, LED Glass neon NG och specialanpassade skyltar för skyltföretag och butiksprojekt i hela Europa."
   },
-  "image": "img-20231224-182033",
+  "image": "carrefour-1",
   "btn1": {
-   "en": "See product profiles",
-   "lv": "Skatīt produktu profilus",
-   "ru": "Смотреть профили продукции",
-   "nl": "Bekijk productprofielen",
-   "de": "Produktprofile ansehen",
-   "sv": "Se produktprofiler"
+   "en": "View products",
+   "lv": "Skatīt produktus",
+   "ru": "Продукция",
+   "nl": "Bekijk producten",
+   "de": "Produkte ansehen",
+   "sv": "Se produkter"
   },
   "btn2": {
    "en": "Our projects",
    "lv": "Mūsu projekti",
    "ru": "Наши проекты",
    "nl": "Onze projecten",
-   "de": "Unsere Projekte",
+   "de": "Projekte",
    "sv": "Våra projekt"
   },
   "images": [
-   "67062340-1106435422887498-8875652871845052416-n",
-   "434575192-940810241383816-5151635588363468865-n-1",
-   "kfc-restaurant-2"
+   "kfc-restaurant-1",
+   "mc-1"
   ]
  },
  "stats": {
@@ -63,12 +62,12 @@
    {
     "value": "1993",
     "label": {
-     "en": "Making signs since",
-     "lv": "Ražojam izkārtnes kopš",
-     "ru": "Делаем вывески с",
-     "nl": "Maken signing sinds",
-     "de": "Fertigen Werbeanlagen seit",
-     "sv": "Tillverkar skyltar sedan"
+     "en": "Year founded",
+     "lv": "Dibināšanas gads",
+     "ru": "Год основания",
+     "nl": "Oprichtingsjaar",
+     "de": "Gründungsjahr",
+     "sv": "Grundat"
     }
    },
    {
@@ -83,25 +82,25 @@
     }
    },
    {
-    "value": "22",
+    "value": "{profiles}",
     "label": {
-     "en": "Standard sign profiles",
-     "lv": "Standarta izkārtņu profili",
-     "ru": "Стандартных профилей",
-     "nl": "Standaardprofielen",
-     "de": "Standardprofile",
-     "sv": "Standardprofiler"
+     "en": "Profiles in the catalogue",
+     "lv": "Profili katalogā",
+     "ru": "Профили в каталоге",
+     "nl": "Profielen in de catalogus",
+     "de": "Profile im Katalog",
+     "sv": "Profiler i katalogen"
     }
    },
    {
     "value": "EU + UK",
     "label": {
-     "en": "Delivery and a UK department",
-     "lv": "Piegāde un nodaļa Lielbritānijā",
-     "ru": "Доставка и отдел в Великобритании",
-     "nl": "Levering en een afdeling in het VK",
-     "de": "Lieferung und Niederlassung in Großbritannien",
-     "sv": "Leverans och en avdelning i Storbritannien"
+     "en": "Delivery area",
+     "lv": "Piegādes reģions",
+     "ru": "География поставок",
+     "nl": "Leveringsgebied",
+     "de": "Liefergebiet",
+     "sv": "Leveransområde"
     }
    }
   ]
@@ -116,12 +115,12 @@
    "sv": "Våra tjänster"
   },
   "title": {
-   "en": "We provide high-quality services",
-   "lv": "Mēs sniedzam augstas kvalitātes pakalpojumus",
-   "ru": "Мы предоставляем услуги высокого качества",
-   "nl": "Wij leveren diensten van hoge kwaliteit",
-   "de": "Wir bieten Leistungen von hoher Qualität",
-   "sv": "Vi levererar tjänster av hög kvalitet"
+   "en": "Signage, CNC machinery and custom furniture",
+   "ru": "Вывески, станки с ЧПУ и мебель на заказ",
+   "lv": "Izkārtnes, CNC iekārtas un mēbeles pēc pasūtījuma",
+   "de": "Werbetechnik, CNC-Maschinen und Möbel nach Maß",
+   "nl": "Signing, CNC-machines en maatwerkmeubels",
+   "sv": "Skyltar, CNC-maskiner och specialbyggda möbler"
   },
   "items": [
    {
@@ -135,12 +134,12 @@
      "sv": "Skyltar på beställning"
     },
     "text": {
-     "en": "Our core division specialises in the design, manufacturing and installation of custom signage solutions, including 3D box letters, LED displays and lightboxes, and architectural signage. We are committed to providing a personalised signage service, ensuring your project is handled with the utmost care and professionalism. Well-established logistics allow us to partner with customers from Europe and overseas.",
-     "lv": "Mūsu galvenā nodaļa specializējas individuālu izkārtņu projektēšanā, ražošanā un uzstādīšanā: 3D tilpuma burti, LED ekrāni un gaismas kastes, arhitektūras izkārtnes. Mēs nodrošinām personīgu apkalpošanu un rūpējamies, lai jūsu projekts tiktu īstenots ar vislielāko rūpību un profesionalitāti. Labi izveidota loģistika ļauj mums sadarboties ar klientiem no Eiropas un aiz okeāna.",
-     "ru": "Наше основное подразделение специализируется на проектировании, производстве и монтаже вывесок на заказ: объёмные 3D-буквы, LED-экраны и световые короба, архитектурные вывески. Мы работаем с каждым клиентом лично, чтобы ваш проект был выполнен с максимальной тщательностью и профессионализмом. Отлаженная логистика позволяет нам сотрудничать с клиентами из Европы и других континентов.",
-     "nl": "Onze kernafdeling is gespecialiseerd in het ontwerpen, produceren en monteren van signing op maat: 3D-doosletters, LED-displays en lichtbakken, architectonische signing. We bieden een persoonlijke service en zorgen dat uw project met de grootste zorg en professionaliteit wordt uitgevoerd. Dankzij een goed georganiseerde logistiek werken we samen met klanten in heel Europa en daarbuiten.",
-     "de": "Unser Kernbereich ist auf Planung, Fertigung und Montage individueller Werbeanlagen spezialisiert: 3D-Profilbuchstaben, LED-Displays und Leuchtkästen, Architektur-Beschilderung. Wir betreuen jedes Projekt persönlich und setzen es mit größter Sorgfalt und Professionalität um. Dank eingespielter Logistik arbeiten wir mit Kunden in ganz Europa und in Übersee.",
-     "sv": "Vår huvudavdelning är specialiserad på att konstruera, tillverka och montera skyltar på beställning: 3D-bokstäver, LED-skärmar och ljuslådor, arkitektonisk skyltning. Vi erbjuder personlig service och ser till att ditt projekt hanteras med största omsorg och professionalism. Väl etablerad logistik gör att vi samarbetar med kunder i Europa och utomlands."
+     "en": "We design, manufacture and install façade signs, illuminated letters, lightboxes and LED displays. We can work from your brand guidelines or a drawing.",
+     "lv": "Projektējam, ražojam un uzstādām fasādes izkārtnes, gaismas burtus, gaismas kastes un LED ekrānus. Strādājam pēc jūsu zīmola vadlīnijām vai rasējuma.",
+     "ru": "Проектируем, производим и монтируем фасадные вывески, световые буквы, короба и LED-экраны. Работаем по вашему брендбуку или чертежу.",
+     "nl": "We ontwerpen, maken en monteren gevelreclame, verlichte letters, lichtbakken en LED-schermen op basis van uw huisstijl of tekening.",
+     "de": "Wir planen, fertigen und montieren Fassadenwerbung, Leuchtbuchstaben, Leuchtkästen und LED-Displays nach Ihren Gestaltungsrichtlinien oder Zeichnungen.",
+     "sv": "Vi utformar, tillverkar och monterar fasadskyltar, ljusbokstäver, ljuslådor och LED-skärmar utifrån din grafiska profil eller ritning."
     },
     "link_label": {
      "en": "Explore our projects",
@@ -156,20 +155,20 @@
    {
     "icon": "cnc",
     "title": {
-     "en": "CNC machinery supplier · CubeCNC",
-     "lv": "CNC iekārtu piegādātājs · CubeCNC",
-     "ru": "Поставщик станков с ЧПУ · CubeCNC",
-     "nl": "Leverancier van CNC-machines · CubeCNC",
-     "de": "Lieferant für CNC-Maschinen · CubeCNC",
-     "sv": "Leverantör av CNC-maskiner · CubeCNC"
+     "en": "CubeCNC machinery",
+     "lv": "CubeCNC iekārtas",
+     "ru": "Станки CubeCNC",
+     "nl": "Machines van CubeCNC",
+     "de": "Maschinen von CubeCNC",
+     "sv": "Maskiner från CubeCNC"
     },
     "text": {
-     "en": "Through a strategic partnership with BCAMCNC, a globally recognised leader in CNC technology, we offer high-performance routers and laser cutting systems for industries such as woodworking, metal fabrication and signage production. CubeCNC’s services include installation, comprehensive training and ongoing support, ensuring that clients can maximise the productivity and accuracy of their CNC machinery.",
-     "lv": "Stratēģiskā partnerībā ar BCAMCNC, pasaulē atzītu CNC tehnoloģiju līderi, piedāvājam augstas veiktspējas frēzes un lāzergriešanas sistēmas kokapstrādei, metālapstrādei un izkārtņu ražošanai. CubeCNC pakalpojumi ietver uzstādīšanu, pilnu apmācību un pastāvīgu atbalstu, lai klienti varētu maksimāli izmantot savu CNC iekārtu ražīgumu un precizitāti.",
-     "ru": "В стратегическом партнёрстве с BCAMCNC, признанным мировым лидером в технологиях ЧПУ, мы поставляем высокопроизводительные фрезерные станки и системы лазерной резки для деревообработки, металлообработки и производства вывесок. Услуги CubeCNC включают установку, полное обучение и постоянную поддержку, чтобы клиенты использовали производительность и точность своих станков с ЧПУ по максимуму.",
-     "nl": "Via een strategisch partnerschap met BCAMCNC, wereldwijd erkend leider in CNC-technologie, leveren we krachtige freesmachines en lasersnijsystemen voor houtbewerking, metaalbewerking en signingproductie. De diensten van CubeCNC omvatten installatie, uitgebreide training en doorlopende ondersteuning, zodat klanten het maximale halen uit de productiviteit en nauwkeurigheid van hun CNC-machines.",
-     "de": "In strategischer Partnerschaft mit BCAMCNC, einem weltweit anerkannten Marktführer für CNC-Technologie, liefern wir leistungsstarke Fräsmaschinen und Laserschneidanlagen für Holzbearbeitung, Metallverarbeitung und Werbetechnik. Die Leistungen von CubeCNC umfassen Installation, umfassende Schulung und laufenden Support, damit Kunden Produktivität und Präzision ihrer CNC-Maschinen voll ausschöpfen.",
-     "sv": "Genom ett strategiskt partnerskap med BCAMCNC, en globalt erkänd ledare inom CNC-teknik, levererar vi högpresterande fräsar och laserskärsystem för träbearbetning, metallbearbetning och skylttillverkning. CubeCNC:s tjänster omfattar installation, grundlig utbildning och löpande support, så att kunderna får ut maximal produktivitet och precision av sina CNC-maskiner."
+     "en": "In partnership with BCAMCNC, CubeCNC supplies CNC routers and laser cutting machines for wood, metal and signmaking. We provide installation, training and technical support.",
+     "lv": "Sadarbībā ar BCAMCNC piegādājam CNC frēzes un lāzergriešanas iekārtas kokapstrādei, metālapstrādei un izkārtņu ražošanai. Nodrošinām uzstādīšanu, apmācību un tehnisko atbalstu.",
+     "ru": "Вместе с BCAMCNC поставляем фрезерные и лазерные станки для обработки дерева и металла и изготовления вывесок. Устанавливаем оборудование, обучаем операторов и оказываем техническую поддержку.",
+     "nl": "Samen met BCAMCNC levert CubeCNC freesmachines en lasersnijmachines voor houtbewerking, metaalbewerking en signproductie. We verzorgen installatie, training en technische ondersteuning.",
+     "de": "Gemeinsam mit BCAMCNC liefert CubeCNC CNC-Fräsen und Laserschneidanlagen für Holz, Metall und Werbetechnik. Wir übernehmen Installation, Schulung und technischen Support.",
+     "sv": "Tillsammans med BCAMCNC levererar CubeCNC CNC-fräsar och laserskärmaskiner för trä, metall och skylttillverkning. Vi erbjuder installation, utbildning och teknisk support."
     },
     "link_label": {
      "en": "View the catalogue",
@@ -185,20 +184,20 @@
    {
     "icon": "lab",
     "title": {
-     "en": "Signage Research Department",
-     "lv": "Izkārtņu izpētes nodaļa",
-     "ru": "Отдел исследований вывесок",
-     "nl": "Afdeling Onderzoek & Ontwikkeling",
-     "de": "Abteilung Forschung & Entwicklung",
-     "sv": "Avdelningen för forskning & utveckling"
+     "en": "Sign development",
+     "lv": "Izkārtņu izstrāde",
+     "ru": "Разработка вывесок",
+     "nl": "Productontwikkeling",
+     "de": "Produktentwicklung",
+     "sv": "Produktutveckling"
     },
     "text": {
-     "en": "Our in-house Signage Research Department continually develops advanced products such as fully customisable, waterproof LED Neon NEW GEN tubes and other special signage products, powered by custom-built LED controllers, so you stay ahead of the competition in your industry.",
-     "lv": "Mūsu pašu Izkārtņu izpētes nodaļa nepārtraukti izstrādā progresīvus produktus, piemēram, pilnībā pielāgojamas, ūdensizturīgas LED Neon NEW GEN caurules un citas īpašas izkārtnes ar pašu būvētiem LED kontrolleriem, lai jūs vienmēr būtu soli priekšā konkurentiem savā nozarē.",
-     "ru": "Наш собственный отдел исследований вывесок постоянно разрабатывает передовые продукты: полностью настраиваемые водонепроницаемые трубки LED Neon NEW GEN и другие специальные вывески на собственных LED-контроллерах, чтобы вы всегда были на шаг впереди конкурентов в своей отрасли.",
-     "nl": "Onze eigen afdeling Onderzoek & Ontwikkeling ontwikkelt voortdurend geavanceerde producten, zoals volledig aanpasbare, waterdichte LED Neon NEW GEN-buizen en andere speciale signing, aangestuurd door zelfgebouwde LED-controllers, zodat u de concurrentie in uw branche altijd een stap voor bent.",
-     "de": "Unsere hauseigene Abteilung Forschung & Entwicklung entwickelt laufend fortschrittliche Produkte wie vollständig anpassbare, wasserdichte LED Neon NEW GEN-Röhren und weitere Spezialanlagen, gesteuert von selbst gebauten LED-Controllern, damit Sie Ihrer Konkurrenz stets einen Schritt voraus sind.",
-     "sv": "Vår egen avdelning för forskning och utveckling tar hela tiden fram avancerade produkter som helt anpassningsbara, vattentäta LED Neon NEW GEN-rör och andra specialskyltar, styrda av egenbyggda LED-styrenheter, så att du ligger steget före konkurrenterna i din bransch."
+     "en": "We prototype unusual shapes, test materials and develop lighting controls for custom installations, including NEW GEN LED neon.",
+     "lv": "Izgatavojam nestandarta formu prototipus, pārbaudām materiālus un izstrādājam apgaismojuma vadību individuāliem projektiem, tostarp NEW GEN LED neonam.",
+     "ru": "Создаём прототипы сложной формы, испытываем материалы и разрабатываем системы управления подсветкой, в том числе для LED-неона NEW GEN.",
+     "nl": "We maken prototypes van bijzondere vormen, testen materialen en ontwikkelen lichtsturing voor maatwerkprojecten, waaronder NEW GEN LED-neon.",
+     "de": "Wir bauen Prototypen für Sonderformen, testen Materialien und entwickeln Lichtsteuerungen für individuelle Anlagen wie NEW GEN LED-Neon.",
+     "sv": "Vi tar fram prototyper för ovanliga former, testar material och utvecklar ljusstyrning för specialprojekt, bland annat NEW GEN LED-neon."
     },
     "link_label": {
      "en": "Discover more",
@@ -214,20 +213,20 @@
    {
     "icon": "chair",
     "title": {
-     "en": "CubeMöbel · transforming custom furniture design",
-     "lv": "CubeMöbel · mēbeles pēc individuāla dizaina",
-     "ru": "CubeMöbel · мебель по индивидуальному дизайну",
-     "nl": "CubeMöbel · meubelontwerp op maat",
-     "de": "CubeMöbel · Möbeldesign nach Maß",
-     "sv": "CubeMöbel · möbeldesign på beställning"
+     "en": "Custom furniture by CubeMöbel",
+     "lv": "CubeMöbel mēbeles pēc pasūtījuma",
+     "ru": "Мебель на заказ от CubeMöbel",
+     "nl": "Maatwerkmeubels van CubeMöbel",
+     "de": "Maßmöbel von CubeMöbel",
+     "sv": "Måttbeställda möbler från CubeMöbel"
     },
     "text": {
-     "en": "At CubeMöbel, we specialise in creating high-quality custom furniture designed to enhance corporate environments and HORECA spaces. Whether it’s elegant office solutions, bespoke hotel furnishings or functional restaurant setups, our team is dedicated to delivering tailor-made designs that blend style with durability. Using premium materials and innovative craftsmanship, CubeMöbel transforms your spaces into refined, functional environments that reflect your brand’s identity.",
-     "lv": "CubeMöbel specializējas augstas kvalitātes individuālu mēbeļu izgatavošanā, kas uzlabo biroju vidi un HORECA telpas. Vai tie būtu eleganti biroja risinājumi, viesnīcu mēbeles pēc pasūtījuma vai funkcionāls restorāna aprīkojums, mūsu komanda rada pielāgotus dizainus, kas apvieno stilu un izturību. Izmantojot augstākās kvalitātes materiālus un inovatīvu meistarību, CubeMöbel pārvērš jūsu telpas izsmalcinātā, funkcionālā vidē, kas atspoguļo jūsu zīmola identitāti.",
-     "ru": "CubeMöbel специализируется на создании высококачественной мебели на заказ для офисов и пространств HORECA. Элегантные офисные решения, мебель для отелей по индивидуальному проекту или функциональное оснащение ресторанов: наша команда создаёт дизайн, в котором стиль сочетается с долговечностью. Благодаря премиальным материалам и мастерству CubeMöbel превращает ваши помещения в продуманную, функциональную среду, отражающую характер вашего бренда.",
-     "nl": "CubeMöbel is gespecialiseerd in hoogwaardig meubilair op maat voor kantoren en HORECA-ruimtes. Of het nu gaat om elegante kantooroplossingen, hotelinrichting op maat of functionele restaurantopstellingen: ons team levert ontwerpen op maat die stijl en duurzaamheid combineren. Met hoogwaardige materialen en vakmanschap maakt CubeMöbel van uw ruimtes verfijnde, functionele omgevingen die de identiteit van uw merk weerspiegelen.",
-     "de": "CubeMöbel ist auf hochwertige Möbel nach Maß für Büros und HORECA-Räume spezialisiert. Ob elegante Bürolösungen, maßgefertigte Hotelmöbel oder funktionale Restaurantausstattung: Unser Team entwickelt individuelle Entwürfe, die Stil und Langlebigkeit verbinden. Mit hochwertigen Materialien und handwerklichem Können verwandelt CubeMöbel Ihre Räume in durchdachte, funktionale Umgebungen, die die Identität Ihrer Marke widerspiegeln.",
-     "sv": "CubeMöbel är specialiserat på högkvalitativa möbler på beställning för kontor och HORECA-miljöer. Oavsett om det gäller eleganta kontorslösningar, skräddarsydd hotellinredning eller funktionella restauranginredningar tar vårt team fram design som förenar stil och hållbarhet. Med förstklassiga material och gediget hantverk förvandlar CubeMöbel dina lokaler till genomtänkta, funktionella miljöer som speglar ditt varumärkes identitet."
+     "en": "CubeMöbel designs and makes furniture for offices, hotels and restaurants. We adapt the dimensions, materials and finishes to your interior.",
+     "lv": "CubeMöbel projektē un izgatavo mēbeles birojiem, viesnīcām un restorāniem. Izmērus, materiālus un apdari pielāgojam jūsu interjeram.",
+     "ru": "CubeMöbel проектирует и изготавливает мебель для офисов, гостиниц и ресторанов. Подбираем размеры, материалы и отделку под ваш интерьер.",
+     "nl": "CubeMöbel ontwerpt en maakt meubels voor kantoren, hotels en restaurants. We stemmen de afmetingen, materialen en afwerking af op uw interieur.",
+     "de": "CubeMöbel entwirft und fertigt Möbel für Büros, Hotels und Restaurants. Maße, Materialien und Oberflächen stimmen wir auf Ihre Einrichtung ab.",
+     "sv": "CubeMöbel formger och tillverkar möbler för kontor, hotell och restauranger. Vi anpassar mått, material och ytbehandling till inredningen."
     },
     "link_label": {
      "en": "Ask about furniture",
@@ -244,36 +243,36 @@
  },
  "clients": {
   "kicker": {
-   "en": "Why choose us",
-   "lv": "Kāpēc izvēlēties mūs",
-   "ru": "Почему мы",
-   "nl": "Waarom voor ons kiezen",
-   "de": "Warum wir",
-   "sv": "Varför välja oss"
+   "en": "Clients",
+   "lv": "Klienti",
+   "ru": "Клиенты",
+   "nl": "Klanten",
+   "de": "Kunden",
+   "sv": "Kunder"
   },
   "title": {
-   "en": "Join the brands who trust Reclame Fabriek to bring their vision to life.",
-   "lv": "Pievienojieties zīmoliem, kas uztic Reclame Fabriek savu ideju īstenošanu.",
-   "ru": "Присоединяйтесь к брендам, которые доверяют Reclame Fabriek воплощение своих идей.",
-   "nl": "Sluit u aan bij de merken die Reclame Fabriek vertrouwen om hun visie tot leven te brengen.",
-   "de": "Schließen Sie sich den Marken an, die Reclame Fabriek ihre Vision anvertrauen.",
-   "sv": "Anslut er till de varumärken som litar på att Reclame Fabriek förverkligar deras vision."
+   "en": "Brands we’ve made signs for",
+   "lv": "Zīmoli, kuriem esam izgatavojuši izkārtnes",
+   "ru": "Для кого мы делали вывески",
+   "nl": "Merken waarvoor we reclame maken",
+   "de": "Marken, für die wir fertigen",
+   "sv": "Varumärken vi har gjort skyltar för"
   },
   "text": {
-   "en": "We are the trusted signage partner for leading brands across many industries. From multinational retail groups to innovative tech companies, our clients rely on us for custom, high-quality signage that makes their brand visible and draws customers in. On every project we aim to exceed expectations and build a lasting relationship through precision, creativity and service.",
-   "lv": "Mēs esam uzticams izkārtņu partneris vadošajiem zīmoliem daudzās nozarēs. No starptautiskām mazumtirdzniecības grupām līdz inovatīviem tehnoloģiju uzņēmumiem – mūsu klienti paļaujas uz mums, lai iegūtu kvalitatīvas izkārtnes pēc pasūtījuma, kas padara zīmolu pamanāmu un piesaista pircējus. Katrā projektā mēs cenšamies pārspēt gaidas un veidot ilgstošas attiecības ar precizitāti, radošumu un servisu.",
-   "ru": "Мы — надёжный партнёр по вывескам для ведущих брендов из многих отраслей. От международных розничных сетей до инновационных технологических компаний — клиенты доверяют нам качественные вывески на заказ, которые делают бренд заметным и привлекают покупателей. В каждом проекте мы стремимся превзойти ожидания и строить долгосрочные отношения благодаря точности, креативности и сервису.",
-   "nl": "Wij zijn de vertrouwde signingpartner van toonaangevende merken in veel sectoren. Van internationale retailgroepen tot innovatieve techbedrijven: onze klanten rekenen op ons voor hoogwaardige signing op maat die hun merk zichtbaar maakt en klanten aantrekt. Bij elk project willen we de verwachtingen overtreffen en een duurzame relatie opbouwen met precisie, creativiteit en service.",
-   "de": "Wir sind der verlässliche Werbetechnik-Partner führender Marken aus vielen Branchen. Von internationalen Handelsketten bis zu innovativen Tech-Unternehmen verlassen sich unsere Kunden auf hochwertige, individuelle Werbeanlagen, die ihre Marke sichtbar machen und Kunden anziehen. Bei jedem Projekt wollen wir die Erwartungen übertreffen und mit Präzision, Kreativität und Service eine dauerhafte Beziehung aufbauen.",
-   "sv": "Vi är den pålitliga skyltpartnern för ledande varumärken i många branscher. Från internationella detaljhandelskedjor till innovativa teknikföretag litar våra kunder på oss för skräddarsydda skyltar av hög kvalitet som gör varumärket synligt och lockar kunder. I varje projekt strävar vi efter att överträffa förväntningarna och bygga långsiktiga relationer genom precision, kreativitet och service."
+   "en": "See how we adapt the same lettering, colours and illumination to different shopfronts across Europe.",
+   "lv": "Apskatiet, kā vienu un to pašu zīmola uzrakstu, krāsas un apgaismojumu pielāgojam dažādu veikalu fasādēm Eiropā.",
+   "ru": "Посмотрите, как мы адаптируем фирменные шрифты, цвета и подсветку к разным фасадам магазинов по всей Европе.",
+   "nl": "Bekijk hoe we dezelfde letters, kleuren en verlichting aanpassen aan uiteenlopende winkelgevels in Europa.",
+   "de": "Sehen Sie, wie wir Schriftzüge, Farben und Beleuchtung an unterschiedliche Ladenfronten in Europa anpassen.",
+   "sv": "Se hur vi anpassar samma bokstäver, färger och belysning till olika butiksfasader i Europa."
   },
   "link_label": {
-   "en": "See our largest partnerships",
-   "lv": "Mūsu lielākās sadarbības",
-   "ru": "Наши крупнейшие партнёрства",
-   "nl": "Bekijk onze grootste partnerschappen",
-   "de": "Unsere größten Partnerschaften",
-   "sv": "Se våra största samarbeten"
+   "en": "View our clients",
+   "lv": "Skatīt klientus",
+   "ru": "Наши клиенты",
+   "nl": "Bekijk onze klanten",
+   "de": "Unsere Kunden",
+   "sv": "Våra kunder"
   },
   "image": "clients-2"
  },
@@ -287,15 +286,15 @@
    "sv": "Våra produktprofiler"
   },
   "title": {
-   "en": "Explore our basic sign types",
-   "lv": "Iepazīstiet mūsu pamata izkārtņu veidus",
-   "ru": "Основные типы наших вывесок",
-   "nl": "Ontdek onze basistypes",
-   "de": "Entdecken Sie unsere Grundtypen",
-   "sv": "Utforska våra grundläggande skylttyper"
+   "en": "Sign Product Range",
+   "lv": "Izkārtņu klāsts",
+   "ru": "Ассортимент вывесок",
+   "nl": "Assortiment gevelreclame",
+   "de": "Sortiment an Werbeanlagen",
+   "sv": "Skyltsortiment"
   },
   "letters": [
-   "profile-7-lux",
+   "profile-7s",
    "profile-3",
    "profile-2",
    "profile-8",
@@ -319,20 +318,20 @@
    "sv": "Våra specialprojekt"
   },
   "title": {
-   "en": "Your ideas, our development: challenges, expertise, passion.",
-   "lv": "Jūsu idejas, mūsu izstrāde: izaicinājumi, pieredze, aizrautība.",
-   "ru": "Ваши идеи — наша разработка: задачи, опыт, страсть.",
-   "nl": "Uw ideeën, onze ontwikkeling: uitdagingen, expertise, passie.",
-   "de": "Ihre Ideen, unsere Entwicklung: Herausforderungen, Know-how, Leidenschaft.",
-   "sv": "Era idéer, vår utveckling: utmaningar, expertis, passion."
+   "en": "Custom lighting and prototypes",
+   "ru": "Нестандартная подсветка и прототипы",
+   "lv": "Individuāli apgaismojuma risinājumi un prototipi",
+   "de": "Individuelle Beleuchtung und Prototypen",
+   "nl": "Lichtoplossingen op maat en prototypes",
+   "sv": "Specialbelysning och prototyper"
   },
   "text": {
-   "en": "Whether it’s a bold new sign, an architectural element or a large branding roll-out, we take on the challenge with creative solutions and work with you at every step. Let’s create something extraordinary together.",
-   "lv": "Vai tā būtu drosmīga jauna izkārtne, arhitektūras elements vai liela zīmola ieviešana – mēs uzņemamies izaicinājumu ar radošiem risinājumiem un strādājam kopā ar jums katrā solī. Radīsim kopā kaut ko neparastu.",
-   "ru": "Смелая новая вывеска, архитектурный элемент или масштабное внедрение бренда — мы берёмся за задачу с креативными решениями и работаем с вами на каждом этапе. Давайте создадим что-то необыкновенное вместе.",
-   "nl": "Of het nu gaat om opvallende nieuwe gevelreclame, een architecturaal element of een grote merkuitrol: we gaan de uitdaging aan met creatieve oplossingen en werken bij elke stap met u samen. Laten we samen iets bijzonders maken.",
-   "de": "Ob mutige neue Werbeanlage, architektonisches Element oder großer Marken-Rollout: Wir nehmen die Herausforderung mit kreativen Lösungen an und begleiten Sie bei jedem Schritt. Lassen Sie uns gemeinsam etwas Außergewöhnliches schaffen.",
-   "sv": "Oavsett om det är en djärv ny skylt, ett arkitektoniskt element eller en stor varumärkesutrullning antar vi utmaningen med kreativa lösningar och arbetar med er i varje steg. Låt oss skapa något extraordinärt tillsammans."
+   "en": "See how we built signs with textured surfaces, curved mirrors and custom lighting.",
+   "lv": "Apskatiet, kā izgatavojām izkārtnes ar fakturētām virsmām, liektiem spoguļiem un īpašu apgaismojumu.",
+   "ru": "Как мы использовали рельефные поверхности, изогнутые зеркала и нестандартную подсветку в вывесках.",
+   "nl": "Bekijk hoe we reliëf, gebogen spiegels en verlichting op maat in onze projecten verwerken.",
+   "de": "Entdecken Sie unsere Projekte mit strukturierten Oberflächen, gebogenen Spiegeln und individueller Beleuchtung.",
+   "sv": "Se hur vi har gjort skyltar med strukturerade ytor, böjda speglar och specialanpassad belysning."
   },
   "stories": [
    "tanqueray-gin-sign-on-green-wall-base",
@@ -353,36 +352,36 @@
  },
  "factory": {
   "kicker": {
-   "en": "We’re signage",
-   "lv": "Mēs esam izkārtnes",
-   "ru": "Мы — это вывески",
-   "nl": "Wij zijn signing",
-   "de": "Wir sind Werbetechnik",
-   "sv": "Vi är skyltar"
+   "en": "Production",
+   "lv": "Ražošana",
+   "ru": "Производство",
+   "nl": "Productie",
+   "de": "Fertigung",
+   "sv": "Tillverkning"
   },
   "title": {
-   "en": "We have the capability to handle projects of all scales.",
-   "lv": "Mēs spējam īstenot jebkura mēroga projektus.",
-   "ru": "Мы способны реализовать проекты любого масштаба.",
-   "nl": "Wij kunnen projecten van elke omvang aan.",
-   "de": "Wir realisieren Projekte jeder Größenordnung.",
-   "sv": "Vi kan hantera projekt i alla storlekar."
+   "en": "Our factory in Daugavpils",
+   "ru": "Наше производство в Даугавпилсе",
+   "lv": "Mūsu ražotne Daugavpilī",
+   "de": "Unser Werk in Daugavpils",
+   "nl": "Onze fabriek in Daugavpils",
+   "sv": "Vår fabrik i Daugavpils"
   },
   "text": {
-   "en": "Founded in 1993, Reclame Fabriek works from a modern 6,000 m² production facility in Daugavpils, Latvia. Our machine park lets us deliver precision, quality and new ideas across the whole range of custom signage and products.",
-   "lv": "Reclame Fabriek, dibināts 1993. gadā, strādā modernā 6000 m² ražotnē Daugavpilī, Latvijā. Mūsu iekārtu parks ļauj nodrošināt precizitāti, kvalitāti un jaunas idejas visā individuālo izkārtņu un produktu klāstā.",
-   "ru": "Reclame Fabriek, основанная в 1993 году, работает на современном производстве площадью 6000 м² в Даугавпилсе, Латвия. Наш станочный парк позволяет обеспечивать точность, качество и новые идеи во всём спектре вывесок и изделий на заказ.",
-   "nl": "Reclame Fabriek, opgericht in 1993, werkt vanuit een moderne productiefaciliteit van 6.000 m² in Daugavpils, Letland. Ons machinepark stelt ons in staat precisie, kwaliteit en nieuwe ideeën te leveren voor het volledige assortiment signing en producten op maat.",
-   "de": "Reclame Fabriek wurde 1993 gegründet und arbeitet in einer modernen Produktionsstätte mit 6.000 m² in Daugavpils, Lettland. Unser Maschinenpark ermöglicht Präzision, Qualität und neue Ideen für das gesamte Spektrum individueller Werbeanlagen und Produkte.",
-   "sv": "Reclame Fabriek grundades 1993 och arbetar i en modern produktionsanläggning på 6 000 m² i Daugavpils, Lettland. Vår maskinpark gör att vi kan leverera precision, kvalitet och nya idéer inom hela utbudet av skyltar och produkter på beställning."
+   "en": "We cut, bend, paint and assemble signs in our 6,000 m² factory in Daugavpils. These are the machines we use for individual pieces and repeat orders.",
+   "lv": "Mūsu 6 000 m² plašajā ražotnē Daugavpilī griežam, lokām, krāsojam un saliekam izkārtnes. Ar šīm iekārtām izgatavojam gan atsevišķus pasūtījumus, gan sērijas.",
+   "ru": "На заводе площадью 6 000 м² в Даугавпилсе мы режем, гнём, красим и собираем вывески. На этом оборудовании выпускаем как единичные изделия, так и целые серии.",
+   "nl": "In onze fabriek van 6.000 m² in Daugavpils snijden, buigen, spuiten en monteren we de onderdelen. We gebruiken deze machines voor enkelstuks en series.",
+   "de": "In unserer 6.000 m² großen Fabrik in Daugavpils schneiden, biegen, lackieren und montieren wir die Bauteile. Mit diesen Maschinen fertigen wir Einzelstücke und Serien.",
+   "sv": "I vår fabrik på 6 000 m² i Daugavpils skär, bockar, målar och monterar vi skyltar. Vi använder maskinerna för både enstaka skyltar och serier."
   },
   "machines_title": {
-   "en": "Our machine park",
-   "lv": "Mūsu iekārtu parks",
-   "ru": "Наш станочный парк",
-   "nl": "Ons machinepark",
-   "de": "Unser Maschinenpark",
-   "sv": "Vår maskinpark"
+   "en": "Equipment",
+   "lv": "Iekārtas",
+   "ru": "Оборудование",
+   "nl": "Machines",
+   "de": "Maschinen",
+   "sv": "Maskiner"
   },
   "machines": [
    {
@@ -515,24 +514,25 @@
    "1",
    "2-1",
    "2"
-  ]
+  ],
+  "image": "8"
  },
  "team": {
   "kicker": {
-   "en": "Our team",
-   "lv": "Mūsu komanda",
-   "ru": "Наша команда",
-   "nl": "Ons team",
-   "de": "Unser Team",
-   "sv": "Vårt team"
+   "en": "Reclame Fabriek",
+   "lv": "Reclame Fabriek",
+   "ru": "Reclame Fabriek",
+   "nl": "Reclame Fabriek",
+   "de": "Reclame Fabriek",
+   "sv": "Reclame Fabriek"
   },
   "title": {
-   "en": "Strong team – fulfilling all your wishes",
-   "lv": "Spēcīga komanda – izpildām visas jūsu vēlmes",
-   "ru": "Сильная команда — исполняем все ваши пожелания",
-   "nl": "Een sterk team dat al uw wensen waarmaakt",
-   "de": "Ein starkes Team, das all Ihre Wünsche erfüllt",
-   "sv": "Ett starkt team som uppfyller alla dina önskemål"
+   "en": "Meet the team",
+   "ru": "Наша команда",
+   "lv": "Mūsu komanda",
+   "de": "Unser Team",
+   "nl": "Ons team",
+   "sv": "Vårt team"
   },
   "gallery": [
    "asset-41",
@@ -607,105 +607,24 @@
  },
  "cta": {
   "title": {
-   "en": "Have a sign in mind?",
-   "lv": "Jums ir ideja izkārtnei?",
-   "ru": "Задумали вывеску?",
-   "nl": "Een idee voor signing?",
-   "de": "Eine Werbeanlage im Kopf?",
-   "sv": "Har ni en skylt i tankarna?"
+   "en": "Request a quote for your sign",
+   "lv": "Saņemiet izkārtnes cenas piedāvājumu",
+   "ru": "Рассчитать стоимость вывески",
+   "nl": "Vraag een offerte aan",
+   "de": "Angebot für Ihre Werbeanlage anfordern",
+   "sv": "Begär offert på en skylt"
   },
   "text": {
-   "en": "Send us a sketch, a photo of the facade or just the size and the address. We reply with a solution and a price.",
-   "lv": "Atsūtiet mums skici, fasādes foto vai vienkārši izmēru un adresi. Mēs atbildēsim ar risinājumu un cenu.",
-   "ru": "Пришлите нам эскиз, фото фасада или просто размер и адрес. Мы ответим решением и ценой.",
-   "nl": "Stuur ons een schets, een foto van de gevel of alleen de afmetingen en het adres. Wij antwoorden met een oplossing en een prijs.",
-   "de": "Senden Sie uns eine Skizze, ein Foto der Fassade oder einfach Größe und Adresse. Wir antworten mit einer Lösung und einem Preis.",
-   "sv": "Skicka en skiss, ett foto på fasaden eller bara storlek och adress. Vi svarar med en lösning och ett pris."
+   "en": "Send a sketch or a photo of the façade, the approximate dimensions and the installation address. We’ll recommend a profile and prepare a quote.",
+   "lv": "Atsūtiet skici vai fasādes fotoattēlu, aptuvenos izmērus un uzstādīšanas adresi. Ieteiksim piemērotu profilu un sagatavosim piedāvājumu.",
+   "ru": "Пришлите эскиз или фото фасада, примерные размеры и адрес установки. Мы подберём профиль и подготовим смету.",
+   "nl": "Stuur een schets of foto van de gevel, de geschatte afmetingen en het montageadres. We adviseren u over het profiel en maken een offerte.",
+   "de": "Senden Sie uns eine Skizze oder ein Fassadenfoto, die ungefähren Maße und die Montageadresse. Wir empfehlen Ihnen ein Profil und erstellen ein Angebot.",
+   "sv": "Skicka en skiss eller ett foto av fasaden, ungefärliga mått och monteringsadressen. Vi föreslår en profil och tar fram en offert."
   }
  },
  "ticker": {
-  "items": [
-   {
-    "text": {
-     "en": "3D box letters",
-     "lv": "3D tilpuma burti",
-     "ru": "Объёмные 3D-буквы",
-     "nl": "3D-doosletters",
-     "de": "3D-Profilbuchstaben",
-     "sv": "3D-bokstäver"
-    }
-   },
-   {
-    "text": {
-     "en": "Lightboxes",
-     "lv": "Gaismas kastes",
-     "ru": "Световые короба",
-     "nl": "Lichtbakken",
-     "de": "Leuchtkästen",
-     "sv": "Ljuslådor"
-    }
-   },
-   {
-    "text": {
-     "en": "LED neon",
-     "lv": "LED neons",
-     "ru": "LED-неон",
-     "nl": "LED-neon",
-     "de": "LED-Neon",
-     "sv": "LED-neon"
-    }
-   },
-   {
-    "text": {
-     "en": "Pylons and totems",
-     "lv": "Piloni un stelas",
-     "ru": "Пилоны и стелы",
-     "nl": "Zuilen en totems",
-     "de": "Pylonen und Stelen",
-     "sv": "Pyloner och totem"
-    }
-   },
-   {
-    "text": {
-     "en": "CNC machinery",
-     "lv": "CNC iekārtas",
-     "ru": "Станки с ЧПУ",
-     "nl": "CNC-machines",
-     "de": "CNC-Maschinen",
-     "sv": "CNC-maskiner"
-    }
-   },
-   {
-    "text": {
-     "en": "Custom furniture",
-     "lv": "Mēbeles pēc pasūtījuma",
-     "ru": "Мебель на заказ",
-     "nl": "Meubels op maat",
-     "de": "Möbel nach Maß",
-     "sv": "Möbler på beställning"
-    }
-   },
-   {
-    "text": {
-     "en": "Made in Daugavpils since 1993",
-     "lv": "Ražots Daugavpilī kopš 1993. gada",
-     "ru": "Сделано в Даугавпилсе с 1993 года",
-     "nl": "Gemaakt in Daugavpils sinds 1993",
-     "de": "Gefertigt in Daugavpils seit 1993",
-     "sv": "Tillverkat i Daugavpils sedan 1993"
-    }
-   },
-   {
-    "text": {
-     "en": "Delivered across Europe",
-     "lv": "Piegāde visā Eiropā",
-     "ru": "Доставка по всей Европе",
-     "nl": "Geleverd in heel Europa",
-     "de": "Lieferung in ganz Europa",
-     "sv": "Levererat i hela Europa"
-    }
-   }
-  ]
+  "items": []
  },
  "process": {
   "kicker": {
@@ -717,20 +636,20 @@
    "sv": "Från ritning till tändning"
   },
   "title": {
-   "en": "How a box letter is made at Reclame Fabriek",
-   "lv": "Kā Reclame Fabriek top tilpuma burts",
-   "ru": "Как на Reclame Fabriek делается объёмная буква",
-   "nl": "Zo wordt een doosletter gemaakt bij Reclame Fabriek",
-   "de": "So entsteht ein Profilbuchstabe bei Reclame Fabriek",
-   "sv": "Så tillverkas en 3D-bokstav hos Reclame Fabriek"
+   "en": "How we make box letters",
+   "lv": "Kā izgatavojam tilpuma burtus",
+   "ru": "Как мы делаем объёмные буквы",
+   "nl": "Zo maken we doosletters",
+   "de": "So fertigen wir Profilbuchstaben",
+   "sv": "Så tillverkar vi 3D-bokstäver"
   },
   "text": {
-   "en": "Design, manufacturing and installation under one roof in Daugavpils. Six steps, one team, and you can follow every step in the client portal.",
-   "lv": "Projektēšana, ražošana un uzstādīšana zem viena jumta Daugavpilī. Seši soļi, viena komanda, un katru soli varat sekot klientu portālā.",
-   "ru": "Проектирование, производство и монтаж под одной крышей в Даугавпилсе. Шесть шагов, одна команда, и за каждым шагом можно следить в кабинете клиента.",
-   "nl": "Ontwerp, productie en montage onder één dak in Daugavpils. Zes stappen, één team, en u volgt elke stap in het klantenportaal.",
-   "de": "Planung, Fertigung und Montage unter einem Dach in Daugavpils. Sechs Schritte, ein Team, und jeden Schritt verfolgen Sie im Kundenportal.",
-   "sv": "Design, tillverkning och montering under ett tak i Daugavpils. Sex steg, ett team, och du följer varje steg i kundportalen."
+   "en": "We prepare the drawings, form the aluminium sides and fit the LEDs in our Daugavpils workshop. You approve the design before we start cutting.",
+   "lv": "Mūsu darbnīcā Daugavpilī sagatavojam rasējumus, lokām alumīnija bortus un uzstādām LED moduļus. Griešanu sākam pēc maketa apstiprināšanas.",
+   "ru": "В нашем цехе в Даугавпилсе мы готовим чертежи, гнём алюминиевые борта и устанавливаем светодиоды. Раскрой начинаем после того, как вы утвердите макет.",
+   "nl": "In onze werkplaats in Daugavpils maken we de tekeningen, buigen we de aluminium zijkanten en plaatsen we de leds. We beginnen pas met snijden als u het ontwerp hebt goedgekeurd.",
+   "de": "In unserer Werkstatt in Daugavpils erstellen wir die Zeichnungen, biegen die Aluminiumzargen und montieren die LEDs. Mit dem Zuschnitt beginnen wir nach Ihrer Freigabe.",
+   "sv": "I vår verkstad i Daugavpils tar vi fram ritningar, bockar aluminiumsidorna och monterar lysdioder. Vi börjar skära när du har godkänt korrekturet."
   },
   "items": [
    {
@@ -781,7 +700,7 @@
     "text": {
      "en": "CNC box-letter benders (FLT and RCT) form the aluminium returns that give every letter its depth.",
      "lv": "CNC tilpuma burtu locīšanas iekārtas (FLT un RCT) veido alumīnija sānus, kas katram burtam piešķir dziļumu.",
-     "ru": "Гибочные станки с ЧПУ (FLT и RCT) формируют алюминиевые борта, которые дают каждой букве глубину.",
+     "ru": "На станках с ЧПУ (FLT и RCT) гнём алюминиевые борта по контуру каждой буквы.",
      "nl": "CNC-buigmachines voor doosletters (FLT en RCT) vormen de aluminium zijkanten die elke letter diepte geven.",
      "de": "CNC-Biegemaschinen (FLT und RCT) formen die Aluminium-Zargen, die jedem Buchstaben seine Tiefe geben.",
      "sv": "CNC-bockmaskiner för 3D-bokstäver (FLT och RCT) formar aluminiumsidorna som ger varje bokstav dess djup."
@@ -807,20 +726,20 @@
    },
    {
     "title": {
-     "en": "Light",
-     "lv": "Gaisma",
-     "ru": "Свет",
-     "nl": "Licht",
-     "de": "Licht",
-     "sv": "Ljus"
+     "en": "LED installation",
+     "lv": "LED moduļu montāža",
+     "ru": "Монтаж подсветки",
+     "nl": "Ledmontage",
+     "de": "LED-Montage",
+     "sv": "LED-montering"
     },
     "text": {
-     "en": "LED modules with a 5-year warranty and power supplies with a 3-year warranty are laid out for even light and wired in.",
-     "lv": "LED moduļi ar 5 gadu garantiju un barošanas bloki ar 3 gadu garantiju tiek izvietoti vienmērīgai gaismai un pievienoti.",
-     "ru": "Светодиодные модули с гарантией 5 лет и блоки питания с гарантией 3 года раскладываются для ровного света и подключаются.",
-     "nl": "LED-modules met 5 jaar garantie en voedingen met 3 jaar garantie worden verdeeld voor gelijkmatig licht en aangesloten.",
-     "de": "LED-Module mit 5 Jahren und Netzteile mit 3 Jahren Garantie werden für gleichmäßiges Licht verteilt und verdrahtet.",
-     "sv": "LED-moduler med 5 års garanti och nätaggregat med 3 års garanti placeras för jämnt ljus och kopplas in."
+     "en": "We position the LEDs for even light and connect the power supply. The warranty covers LED modules for five years and power supplies for three.",
+     "lv": "LED moduļus izvietojam vienmērīgam apgaismojumam un pieslēdzam barošanas bloku. LED moduļiem ir piecu gadu garantija, barošanas blokiem – trīs gadu garantija.",
+     "ru": "Располагаем светодиоды так, чтобы буквы светились равномерно, и подключаем питание. Гарантия на LED-модули — пять лет, на блоки питания — три года.",
+     "nl": "We verdelen de leds voor een gelijkmatige verlichting en sluiten de voeding aan. De garantie is vijf jaar op ledmodules en drie jaar op voedingen.",
+     "de": "Wir verteilen die LEDs für gleichmäßiges Licht und schließen das Netzteil an. Die Garantie beträgt fünf Jahre für LED-Module und drei Jahre für Netzteile.",
+     "sv": "Vi placerar lysdioderna så att ljuset blir jämnt och ansluter strömförsörjningen. Garantin är fem år för LED-moduler och tre år för nätaggregat."
     }
    },
    {
@@ -835,12 +754,13 @@
     "text": {
      "en": "Letters ship with a paper template, or pre-installed on rails, across Europe and the UK. We can also install them.",
      "lv": "Burti tiek piegādāti ar papīra šablonu vai jau uzstādīti uz sliedēm visā Eiropā un Lielbritānijā. Varam tos arī uzstādīt.",
-     "ru": "Буквы отправляются с бумажным шаблоном или уже смонтированными на рейках по всей Европе и в Великобританию. Можем и смонтировать.",
+     "ru": "Доставляем буквы по Европе и в Великобританию с бумажным шаблоном или уже закреплёнными на раме. По запросу выполним монтаж на объекте.",
      "nl": "Letters worden geleverd met een papieren mal of voorgemonteerd op rails, in heel Europa en het VK. We kunnen ze ook monteren.",
      "de": "Die Buchstaben kommen mit Papierschablone oder vormontiert auf Schienen, europaweit und nach Großbritannien. Montage auf Wunsch.",
      "sv": "Bokstäverna levereras med pappersmall eller förmonterade på skenor i hela Europa och Storbritannien. Vi kan också montera dem."
     }
    }
-  ]
+  ],
+  "image": "17"
  }
 }

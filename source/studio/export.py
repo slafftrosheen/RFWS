@@ -1,4 +1,4 @@
-"""Convert the packed LumiGrid Blender scene to independently movable web assemblies."""
+"""Convert the packed LumiSign Control Blender scene to independently movable web assemblies."""
 import argparse
 import io
 import json
@@ -121,9 +121,9 @@ with tempfile.TemporaryDirectory() as tmp:
                     x, y, _ = obj.matrix_world.translation
                     if layer.name.endswith('-6') and obj.name.startswith((
                             'Skirt', 'Straight knurl', 'Diamond cut lip', 'Dial crown', 'Thumb disc', 'Position')):
-                        control = ('Left', -20, 2) if x < 0 else ('Right', 20, 2)
+                        control = ('Left', -23, -2.5) if x < 0 else ('Right', 23, -2.5)
                     elif layer.name.endswith('-5') and obj.name.startswith(('Emboss', 'key')):
-                        control = (str(round(x / 15) + 2 + (5 if y < -40 else 0)), round(x), round(y))
+                        control = (str(round(x / 15) + 2 + (5 if y < -23.5 else 0)), round(x), round(y, 1))
                 if name == 'R2' and layer.name.endswith('-3'):
                     if obj.name.startswith(('Skirt', 'Straight knurl', 'Diamond cut lip', 'Dial crown', 'Thumb disc', 'Position')):
                         control = ('Left', 0, -15)
@@ -159,4 +159,4 @@ with tempfile.TemporaryDirectory() as tmp:
         bpy.ops.export_scene.gltf(filepath=str(intermediate), export_format='GLB', use_selection=True,
                                   export_apply=True, export_animations=False, export_yup=False,
                                   export_materials='EXPORT', export_cameras=False, export_lights=False)
-        pack(intermediate, root / 'site/assets/lumigrid' / (name + '.glb'))
+        pack(intermediate, root / 'site/assets/lumisign-control' / (name + '.glb'))

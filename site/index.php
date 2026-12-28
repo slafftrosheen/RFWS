@@ -2,10 +2,17 @@
 /* Reclame Fabriek website · front controller.
    English lives at the old addresses (/profile-7-lux/), other languages under /lv/ /ru/ /nl/ /de/ /sv/. */
 declare(strict_types=1);
-require __DIR__ . '/app/core.php';
+require_once __DIR__ . '/app/core.php';
 require __DIR__ . '/app/views.php';
 
 $path = rawurldecode(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/');
+
+// Keep existing product links, locale prefixes and campaign parameters intact.
+if (preg_match('~^/((?:lv/|ru/|de/|nl/|sv/)?)lumigrid/?$~iD', $path, $oldProduct)) {
+    $query = $_SERVER['QUERY_STRING'] ?? '';
+    header('Location: /' . strtolower($oldProduct[1]) . 'lumisign-control/' . ($query === '' ? '' : '?' . $query), true, 308);
+    exit;
+}
 
 // Local test server: serve real files, but never the private folders.
 if (PHP_SAPI === 'cli-server') {
@@ -25,11 +32,11 @@ if (PHP_SAPI === 'cli-server') {
 if (PHP_SAPI !== 'cli' && PHP_SAPI !== 'cli-server' && extension_loaded('zlib') && !ini_get('zlib.output_compression')) @ini_set('zlib.output_compression', '1');
 
 /* Full-page cache for visitors: rendered pages are kept in data/_cache and served without rebuilding them.
-   Every save in the admin clears it (see jwrite in app/core.php). Admins, the portal, forms and pages with a query string are never cached. */
+   Every save in the admin clears it (see jwrite in app/core.php). Admins, forms and pages with a query string are never cached. */
 $PAGE_CACHE = null;
 if (getenv('RF_SITE_URL') === false && ($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'GET' && ($_SERVER['QUERY_STRING'] ?? '') === '' && !isset($_COOKIE['rfadmin'])
-    && !preg_match('#^/(?:[a-z]{2}/)?(?:portal|api|admin)(?:/|$)#', $path) && !is_dir(DATA . '/_cache/.off')) {
-    $PAGE_CACHE = DATA . '/_cache/' . md5('2.5|' . $path) . '.html';   // the version in the key: pages cached by an older release are never served after an update
+    && !preg_match('#^/(?:[a-z]{2}/)?(?:api|admin)(?:/|$)#', $path) && !is_dir(DATA . '/_cache/.off')) {
+    $PAGE_CACHE = DATA . '/_cache/' . md5('lscontrol1|' . $path) . '.html';   // the version in the key: pages cached by an older release are never served after an update
     if (is_file($PAGE_CACHE)) {
         $etag = '"' . md5_file($PAGE_CACHE) . '"';
         header('ETag: ' . $etag); header('Cache-Control: public, max-age=0, must-revalidate'); header('X-Page-Cache: hit');
@@ -97,13 +104,13 @@ if ($seg && in_array($seg[0], langs(), true) && $seg[0] !== default_lang()) { $G
 elseif ($seg && $seg[0] === default_lang() && count($seg) >= 1 && isset(LANG_NAMES[$seg[0]])) { // /en/... -> /...
     header('Location: /' . implode('/', array_slice($seg, 1)) . (count($seg) > 1 ? '/' : ''), true, 301); exit;
 }
+// Retired account addresses must never resolve to content or a legacy redirect.
+if (in_array(strtolower($seg[0] ?? ''), ['portal', 'my-account'], true)) { send(page_404(), 404); exit; }
 // add the trailing slash the old site used
 if (!str_ends_with($path, '/') && !preg_match('/\.[a-z0-9]{2,5}$/i', $path)) { header('Location: ' . $path . '/' . (($q = parse_url($_SERVER['REQUEST_URI'], PHP_URL_QUERY)) ? '?' . $q : ''), true, 301); exit; }
 
 $slug = $seg[0] ?? '';
-// client portal: requests, quotes, messages (PostgreSQL); the only part of the public site that uses a cookie
 if ($slug === 'search.json') { header('Cache-Control: public, max-age=3600'); send(search_json(), 200, 'application/json; charset=utf-8'); exit; }
-if ($slug === 'portal') { require __DIR__ . '/app/portal.php'; portal_route(array_slice($seg, 1)); exit; }
 // old WordPress category pages
 if ($slug === 'category') { $to = ['story' => '/projects/', 'product-profiles' => '/product-profiles/'][$seg[1] ?? ''] ?? '/'; header('Location: ' . url($to), true, 301); exit; }
 if ($slug === 'jet-popup') { header('Location: ' . url('/contact/'), true, 301); exit; }
@@ -113,7 +120,7 @@ if (count($seg) > 1) { send(page_404(), 404); exit; }
 $isAdmin = false;
 if (isset($_COOKIE['rfadmin'])) { session_name('rfadmin'); session_start(['read_and_close' => true]); $isAdmin = !empty($_SESSION['uid']); }
 
-$routes = ['' => 'page_home', 'product-profiles' => 'page_profiles', 'projects' => 'page_projects', 'signage-research' => 'page_research', 'contact' => 'page_contact', 'privacy-policy' => 'page_privacy', 'lumigrid' => 'page_lumigrid'];
+$routes = ['' => 'page_home', 'product-profiles' => 'page_profiles', 'projects' => 'page_projects', 'signage-research' => 'page_research', 'contact' => 'page_contact', 'privacy-policy' => 'page_privacy', 'lumisign-control' => 'page_lumisign_control'];
 if (isset($routes[$slug])) { send($routes[$slug]()); exit; }
 foreach (['profiles' => 'page_profile', 'stories' => 'page_story'] as $type => $fn) {
     $it = item($type, $slug);

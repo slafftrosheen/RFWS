@@ -1,0 +1,134 @@
+{
+ "slug": "profile-a10-20-30",
+ "group": "letters",
+ "order": 143,
+ "published": true,
+ "title": {
+  "en": "Profile A10/20/30",
+  "lv": "Profile A10/20/30",
+  "ru": "Profile A10/20/30",
+  "nl": "Profile A10/20/30",
+  "de": "Profile A10/20/30",
+  "sv": "Profile A10/20/30"
+ },
+ "subtitle": {
+  "en": "Front-lit, front and side-lit, or front, side and halo-lit",
+  "lv": "Priekšpuse, priekšpuse un sāni vai arī oreols",
+  "ru": "Лицевая, лицевая и боковая или лицевая, боковая и контражурная подсветка",
+  "nl": "Front, front en zijkanten of front en zijkanten met halo",
+  "de": "Front, Front und Seiten oder Front und Seiten mit Halo",
+  "sv": "Front, front och sidor eller front och sidor med halo"
+ },
+ "light": "multi",
+ "size": "50–1200 mm",
+ "depth": "8, 10, 20, 30 mm",
+ "specs": [
+  {
+   "label": {
+    "en": "Face panels",
+    "lv": "Priekšējā virsma",
+    "ru": "Лицевая панель",
+    "nl": "Frontpaneel",
+    "de": "Front",
+    "sv": "Front"
+   },
+   "value": {
+    "en": "Solid acrylic",
+    "lv": "Masīvs akrils",
+    "ru": "Цельный акрил",
+    "nl": "Massief acrylaat",
+    "de": "Massives Acryl",
+    "sv": "Massiv akryl"
+   }
+  },
+  {
+   "label": {
+    "en": "Sides",
+    "lv": "Sāni",
+    "ru": "Борта",
+    "nl": "Zijkanten",
+    "de": "Zarge",
+    "sv": "Sidor"
+   },
+   "value": {
+    "en": "8, 10, 20, 30 mm",
+    "lv": "8, 10, 20, 30 mm",
+    "ru": "8, 10, 20, 30 mm",
+    "nl": "8, 10, 20, 30 mm",
+    "de": "8, 10, 20, 30 mm",
+    "sv": "8, 10, 20, 30 mm"
+   }
+  },
+  {
+   "label": {
+    "en": "Back",
+    "lv": "Aizmugure",
+    "ru": "Задняя стенка",
+    "nl": "Achterkant",
+    "de": "Rückwand",
+    "sv": "Baksida"
+   },
+   "value": {
+    "en": "PVC, ACP, acrylic or aluminium · Resin-filled for outdoor use",
+    "lv": "PVC, ACP, akrils vai alumīnijs · Āra versijām sveķu pildījums",
+    "ru": "ПВХ, ACP, акрил или алюминий · Для улицы — заливка смолой",
+    "nl": "pvc, ACP, acryl of aluminium · Harsvulling voor buitengebruik",
+    "de": "PVC, ACP, Acryl oder Aluminium · Harzfüllung bei Außenmodellen",
+    "sv": "PVC, ACP, akryl eller aluminium · Hartsfyllning för utomhusbruk"
+   }
+  },
+  {
+   "label": {
+    "en": "Surface finish",
+    "lv": "Virsmas apdare",
+    "ru": "Отделка поверхности",
+    "nl": "Afwerking",
+    "de": "Oberfläche",
+    "sv": "Ytbehandling"
+   },
+   "value": {
+    "en": "Tikkurila industrial two-component spray paint. Any RAL or NCS colour, or special coatings.",
+    "lv": "Tikkurila industriālā divkomponentu krāsa. Jebkurš RAL vai NCS tonis vai īpaši pārklājumi.",
+    "ru": "Промышленная двухкомпонентная краска Tikkurila. Любой цвет RAL или NCS либо специальные покрытия.",
+    "nl": "Tikkurila industriële tweecomponenten-spuitlak. Elke RAL- of NCS-kleur, of speciale coatings.",
+    "de": "Tikkurila Industrie-2K-Spritzlack. Jede RAL- oder NCS-Farbe oder Spezialbeschichtungen.",
+    "sv": "Tikkurila industriell tvåkomponentsfärg. Valfri RAL- eller NCS-kulör eller specialbeläggningar."
+   }
+  },
+  {
+   "label": {
+    "en": "LED components",
+    "lv": "LED komponenti",
+    "ru": "LED-компоненты",
+    "nl": "LED-componenten",
+    "de": "LED-Komponenten",
+    "sv": "LED-komponenter"
+   },
+   "value": {
+    "en": "Body 10 years, LEDs 2 years, power supply 3 or 5 years.",
+    "lv": "Korpuss 10 gadi, LED 2 gadi, barošanas bloks 3 vai 5 gadi.",
+    "ru": "Корпус — 10 лет, LED — 2 года, блок питания — 3 или 5 лет.",
+    "nl": "Behuizing 10 jaar, leds 2 jaar, voeding 3 of 5 jaar.",
+    "de": "Gehäuse 10 Jahre, LEDs 2 Jahre, Netzteil 3 oder 5 Jahre.",
+    "sv": "Hölje 10 år, LED 2 år, nätaggregat 3 eller 5 år."
+   }
+  }
+ ],
+ "note": {},
+ "cover": "rf27-p-a10-20-30",
+ "video": "",
+ "gallery": [],
+ "seo": {
+  "description": {
+   "en": "Profile A10/20/30 · Front-lit, front and side-lit, or front, side and halo-lit",
+   "lv": "Profile A10/20/30 · Priekšpuse, priekšpuse un sāni vai arī oreols",
+   "ru": "Profile A10/20/30 · Лицевая, лицевая и боковая или лицевая, боковая и контражурная подсветка",
+   "nl": "Profile A10/20/30 · Front, front en zijkanten of front en zijkanten met halo",
+   "de": "Profile A10/20/30 · Front, Front und Seiten oder Front und Seiten mit Halo",
+   "sv": "Profile A10/20/30 · Front, front och sidor eller front och sidor med halo"
+  }
+ },
+ "updated": "2026-12-28T12:00:00",
+ "custom_depth": true,
+ "diagram": ""
+}

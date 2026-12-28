@@ -1,4 +1,4 @@
-"""Original vector artwork for the LumiGrid story. No external fonts or raster assets."""
+"""Original vector artwork for the LumiSign Control story. No external fonts or raster assets."""
 import json
 from pathlib import Path
 from math import cos,sin,pi
@@ -33,7 +33,7 @@ def dot(x,y,r,fill,line=None,**opts):
 def beam(pts,col,width=3,opacity=100):
     for w,a in [(width+10,7),(width+5,16),(width,opacity)]:path(pts,col,w,opacity=a)
 def export(name,w=280,h=170):
-    data=dict(v='5.7.4',fr=30,ip=0,op=150,w=w,h=h,nm='LumiGrid / '+name,ddd=0,assets=[],layers=[dict(ind=i+1,**v) for i,v in enumerate(reversed(layers))])
+    data=dict(v='5.7.4',fr=30,ip=0,op=150,w=w,h=h,nm='LumiSign Control / '+name,ddd=0,assets=[],layers=[dict(ind=i+1,**v) for i,v in enumerate(reversed(layers))])
     (out/('lg_'+name+'.json')).write_text(json.dumps(data,separators=(',',':'))+'\n')
     layers.clear()
 def radio(x,y,t):

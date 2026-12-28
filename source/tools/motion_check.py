@@ -28,7 +28,7 @@ async def main():
             await pg.goto(B+'/de/profile-7-lux/',wait_until='networkidle'); await pg.evaluate("document.querySelector('.lightcard').scrollIntoView()"); await pg.wait_for_timeout(2500)
             ck(await pg.evaluate("!!document.querySelector('.lightcard .lt.is-on svg')"), f'[{rm}] profile light-type animation shows')
             await pg.goto(B+'/signage-research/',wait_until='networkidle'); await pg.evaluate("document.querySelector('.lt-grid').scrollIntoView()"); await pg.wait_for_timeout(2000)
-            ck(await pg.evaluate("!!document.querySelector('.lt-grid.is-on svg')"), f'[{rm}] LUMIGRID animation shows')
+            ck(await pg.evaluate("!!document.querySelector('.lt-grid.is-on svg')"), f'[{rm}] LumiSign Control animation shows')
             await pg.goto(B+'/nope/',wait_until='networkidle'); await pg.wait_for_timeout(1500)
             ck(await pg.evaluate("!!document.querySelector('.lt-off.is-on svg')"), f'[{rm}] 404 switched-off animation shows')
             errs[:]=[x for x in errs if 'status of 404' not in x]   # the 404 page itself is meant to be a 404

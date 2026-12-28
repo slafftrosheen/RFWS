@@ -120,7 +120,7 @@ def svc_chair():
         layer('back', [group('b', [path([(46, 80), (46, 28)], False), path([(114, 80), (114, 28)], False), path([(46, 28), (114, 28)], False), trim(0, kf([(36, 0), (62, 100)], 'settle')), stroke(G, 4)])], 3, op, p=(0, 0)),
         layer('pixel', [group('p', [rect(12, 12, 0), fill(LU)], tr(p=(80, 54)))], 4, op, p=(0, 0), o=hold([(0, 0), (64, 100), (66, 0), (68, 100), (110, 100), (116, 0)]))])
 
-def lumigrid():
+def lumisign_control():
     # 8×5 addressable pixels, a wave runs across; on graphite
     op = 120; L = []; i = 1
     for r in range(5):
@@ -131,7 +131,7 @@ def lumigrid():
     L.sort(key=lambda l: l['nm'].startswith('q'))
     L.append(layer('bg', [group('bg', [rect(200, 160, 0), fill(G)])], 999, op, p=(100, 80)))
     for n, l in enumerate(L): l['ind'] = n + 1
-    return comp('rf_lumigrid', 200, 160, op, L)
+    return comp('rf_lumisign-control', 200, 160, op, L)
 
 def success():
     op = 60; box = rect(76, 76, 0); chk = path([(42, 62), (54, 74), (80, 46)], False)
@@ -152,7 +152,7 @@ def switched_off():
 
 ALL = {f'rf_light_{k}': light(k) for k in ['frontlit', 'corona', 'neon', 'side', 'front_corona', 'unlit', 'flat', 'lightbox']}
 ALL.update({'rf_svc_letters': svc_letters(), 'rf_svc_cnc': svc_cnc(), 'rf_svc_lab': svc_lab(), 'rf_svc_chair': svc_chair(),
-            'rf_lumigrid': lumigrid(), 'rf_success': success(), 'rf_switched_off': switched_off()})
+            'rf_lumisign-control': lumisign_control(), 'rf_success': success(), 'rf_switched_off': switched_off()})
 for n, c in ALL.items():
     # drop helper layers with o=0 static
     c['layers'] = [l for l in c['layers'] if not (l['ks']['o'].get('a') == 0 and l['ks']['o'].get('k') == 0)]

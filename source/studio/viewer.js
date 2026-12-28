@@ -93,7 +93,7 @@ export async function mount(host,demo) {
   light(remote?0x5dffe7:0xffb35d,.68,-4,-1,-2);
   const pivot=new T.Group();
   scene.add(pivot);
-  const {scene:assembly}=await loader.loadAsync('/assets/lumigrid/'+model+'.glb'+(remote?'?v=sign1':''));
+  const {scene:assembly}=await loader.loadAsync('/assets/lumisign-control/'+model+'.glb'+'?v=lscontrol1');
   pivot.add(assembly);
   const layers=[];
   assembly.traverse(o=>{
@@ -137,7 +137,7 @@ export async function mount(host,demo) {
     layers.forEach((o,i)=>o.position.z=offsets[i]*spread);
     assembly.position.z=remote?-5:-8;
     pivot.rotation.set(x,y,z,'YXZ');
-    const size=(slim?174+spread*26:r2?123+spread*35:remote?157+spread*91:125+spread*44)/zoom;
+    const size=(slim?112+spread*50:r2?123+spread*35:remote?128+spread*105:125+spread*44)/zoom;
     const ratio=canvas.clientWidth/Math.max(1,canvas.clientHeight)||1;
     camera.top=size*Math.max(1,(remote?.73+spread*.27:1)/ratio)*.5;
     camera.bottom=-camera.top;
@@ -186,7 +186,7 @@ export async function mount(host,demo) {
     const g=display.getContext('2d'), texture=new T.CanvasTexture(display);
     texture.colorSpace=T.SRGBColorSpace;
     const screen=new T.Mesh(new T.PlaneGeometry(40.8,30.6),new T.MeshBasicMaterial({map:texture}));
-    screen.position.set(0,r2?22:36,r2?11.8:9.24);
+    screen.position.set(0,r2?22:27,r2?11.8:9.24);
     layers[2].add(screen);
     assembly.traverse(o=>{if(o.material?.name==='studio') o.visible=false;});
     const marker=new T.Mesh(new T.RingGeometry(r2?8:6.45,r2?8.45:6.85,48),new T.MeshBasicMaterial({color:0x75ffe2}));
@@ -199,7 +199,7 @@ export async function mount(host,demo) {
         g.fillStyle=col; g.font='bold '+px+'px Arial,sans-serif';
         g.fillText(txt,x,y,max);
       }
-      label(r2?'MINI   /   M1 REV B':'COMPACT   /   REV E',24,51,32,'#91a7bb');
+      label(r2?'Led Node Mini  /  M1B B2':'Led Node  /  Rev E',24,51,28,'#91a7bb');
       label(port,24,150,76,'#68ffdf',197);
       label(pct,232,150,74,'#fff',222);
       g.fillStyle='#24394a'; g.fillRect(24,178,432,14);
@@ -221,7 +221,7 @@ export async function mount(host,demo) {
       const plane=i>=10 ? 26.56 : 12.43;
       ray.ray.at((plane-ray.ray.origin.z)/ray.ray.direction.z,point);
       const dx=point.x-controls[i].position.x, dy=point.y-controls[i].position.y;
-      if (i>=10 ? Math.hypot(dx,dy)<12.4 : Math.abs(dx)<7.5 && Math.abs(dy)<8) return i;
+      if (i>=10 ? Math.hypot(dx,dy)<(r2?12.4:10.1) : Math.abs(dx)<7.5 && Math.abs(dy)<(r2?8:6)) return i;
     }
     return -1;
   }
@@ -257,7 +257,7 @@ export async function mount(host,demo) {
     const rect=canvas.getBoundingClientRect();
     const cx=rect.left+rect.width*(targetPos.x+1)/2, cy=rect.top+rect.height*(1-targetPos.y)/2;
     const angle=Math.atan2(e.clientY-cy,e.clientX-cx);
-    const radius=11*rect.height/(2*camera.top);
+    const radius=(r2?11:9.5)*rect.height/(2*camera.top);
     const circular=Math.hypot(e.clientX-cx,e.clientY-cy)>radius*.53;
     gesture={id,cx,cy,angle,circular,delta:0,steps:0,moved:false,held:false};
     controls[id].position.z=id<10?-.39:-1.45;

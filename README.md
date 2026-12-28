@@ -1,79 +1,36 @@
-# Reclame Fabriek website 2.5 · LumiGrid Compact Rev E, R10, Mini M1 and R2
+# Reclame Fabriek website
 
+[reclamefabriek.eu](https://reclamefabriek.eu/) serves English, Latvian, Russian, Dutch, German and Swedish. The only website sign-in is [the Russian-language admin](https://reclamefabriek.eu/admin/). See [the editor guide](ADMIN-GUIDE-RU.md).
 
-A small PHP site with its own Russian admin. **No WordPress, no plugins.** Pages, profiles and stories are JSON files in `site/data/`,
-photos are in `site/uploads/`. The new **client portal** keeps requests, written quotes and messages in **PostgreSQL**
-(a local server or Supabase). The public website itself never needs the database.
+Visitors request quotes through the contact form without an account. Check the admin inbox for submissions. Production email is disabled. Former account URLs return 404. Historic customer records and attachments are outside the active application.
 
-- **Languages:** English (main, at the old addresses), Latvian `/lv/`, Russian `/ru/`, Dutch `/nl/`, German `/de/`, Swedish `/sv/`. The portal and its emails use all six.
-- **Admin:** `/admin/`, entirely in Russian. A guide for editors is in `ADMIN-GUIDE-RU.md`.
-- **Client portal:** `/portal/` (and `/lv/portal/` …). The old WordPress `/my-account/` now leads there.
+## Production
 
-## Production hosting
+DigitalOcean runs nginx and a dedicated PHP-FPM pool. The adapter in `source/production/` stores CMS changes, enquiries and admin sessions in Supabase. Only `DATABASE_URL` is read from the private runtime configuration. Vercel Git deployments are disabled.
 
-[reclamefabriek.eu](https://reclamefabriek.eu/) runs on DigitalOcean with nginx and a dedicated PHP-FPM pool. Supabase hosts the portal database, CMS changes and private attachments. The live application uses the RFWS hosted PHP package with its Supabase adapter. The local development front controller alone does not include that adapter.
+1. Rebuild changed bundles with `node source/tools/build.mjs`.
+2. Run `python source/production/package.py <private-output-directory>` with PHP on PATH. The archive updates the application, site bundles, RF roundel, signature and editor assets on a copy of an existing release. Include any other changed media or bundles separately. Keep the application ZIP outside the web root.
+3. When upgrading an earlier release, exclude obsolete portal and preview JS and CSS, including hosted-upload.js. Test the staging copy through PHP-FPM before switching the current symlink. Verify the admin login, enquiry form, translated pages, search, and retired account URLs. Retain the previous release for rollback.
 
-Vercel Git deployments are disabled for all branches. A Git push does not publish to production. Build assets with `node source/tools/build.mjs` and stage new releases privately on the droplet before switching the active release. Verify the public pages, portal login, admin, quote handoff and attachment authorization. Keep credentials and rollback copies outside the public directory and Git.
+The live PHP pool resolves `/var/www/rfws/current/entry.php`. After changing the symlink, gracefully reload PHP-FPM so workers pick up the new path. Do the same on rollback. Check the public homepage and its versioned assets as well as the direct PHP-FPM response.
 
-## Local development with Supabase
+## Local development
 
-Install PHP 8.1 or newer with `pdo_pgsql`, `mbstring`, `gd` (WebP), `zip` and `fileinfo`. On Windows, enable those extensions in `php.ini` and set `extension_dir` to PHP's `ext` directory. You also need Node.js 20 or newer, pnpm, and a running Docker-compatible container runtime such as Docker Desktop.
+Run `./source/dev.ps1` with PHP 8.1+ and the mbstring, gd, zip and fileinfo extensions. Open [the local site](http://127.0.0.1:8080/) or [the local admin](http://127.0.0.1:8080/admin/). Local edits use JSON files and do not require a database. Keep private data, backups and credentials out of Git.
 
-For LAN testing with Docker Desktop, set **Network → Port binding behavior** to **Localhost by default** before starting Supabase. This keeps Supabase's published ports on the development host.
+## LumiSign Control Compact and R10
 
-From the repository root, create a loopback-only Docker network once, then start Supabase and apply the portal migrations:
+The six localised versions of /lumisign-control/ share site/data/pages/lumisign-control.json. Edit them in Страницы → LumiSign Control. Use the same effect identifiers and palette order as the firmware. The original controller page generator has been replaced with a read-only content check so rerunning it cannot overwrite edits.
 
-```sh
-docker network create --opt com.docker.network.bridge.host_binding_ipv4=127.0.0.1 rfws-loopback
-pnpm dlx supabase@3.2.0 start --network-id rfws-loopback
-```
+The [Compact firmware guide](https://github.com/slafftrosheen/lumisign-control/blob/main/LumiSignControlLedNode/REV_E.md) covers 1.0.0-rev-e.1, five RMT pixel outputs and five LEDC dimmers. The lab uses 48 illustrative pixels per strip, 24 effects and 14 palettes. The R10 is a hardware preview. The quote selector opens an editable research enquiry with a model and quantity. It does not submit a request or place an order.
 
-Start the site from PowerShell:
+The [3D viewer and animation sources](source/studio/) include export and build instructions. The two interactive models load as their sections approach. Transparent Blender renders in site/assets/lumisign-control supply the product layers. Full motion adds scroll depth, pointer lighting, a short reflection and a pixel wordmark. The site pause control freezes motion. Reduced motion keeps the product views and lab choices usable.
 
-```powershell
-.\source\dev.ps1
-```
+Run python source/tools/lumisign_control_page.py to check the content. Rebuild the CSS and JS bundles after changes. For browser tests run python -u source/tools/lumisign_control25.py with Python Playwright, Chromium, RF_BASE set to the preview origin and RF_AXE pointing to a local axe.min.js. Use RF_NO_MAIL=1 on the development server.
 
-Use `-Php 'C:\path\to\php.exe'` if PHP is outside your PATH. On macOS or Linux, you can also use:
+## Historical release notes
 
-```sh
-DATABASE_URL='postgresql://postgres:postgres@127.0.0.1:54322/postgres' \
-RF_SITE_URL='http://127.0.0.1:8080' RF_NO_MAIL=1 \
-php -d upload_max_filesize=25M -d post_max_size=100M -d max_input_vars=10000 \
-  -S 127.0.0.1:8080 -t site site/index.php
-```
-
-- Open the [website](http://127.0.0.1:8080/), [client portal](http://127.0.0.1:8080/portal/), or [Supabase Studio](http://127.0.0.1:54323/).
-- Open the [admin](http://127.0.0.1:8080/admin/) to generate a setup code in `site/data/_auth/setup-code.txt` and create your local administrator.
-- The portal uses PHP for account management and stores attachments on disk. Test portal emails, including verification and password reset links, are written to `site/data/_portal/outbox/`. Contact submissions are saved in `site/data/_inbox/`.
-- Stop PHP with `Ctrl+C`, then run `pnpm dlx supabase@3.2.0 stop` to stop Supabase and keep your database data.
-
-### Test from another PC on the LAN
-
-Find the Windows host's LAN IPv4 address with `ipconfig`. Use that address in place of `192.168.1.50` below:
-
-```powershell
-.\source\dev.ps1 -ListenAddress 192.168.1.50
-```
-
-If Windows Firewall blocks inbound connections, add a rule from an administrator PowerShell for TCP port 8080 on that address:
-
-```powershell
-New-NetFirewallRule -DisplayName 'RFWS dev site (LAN)' -Direction Inbound -Action Allow `
-  -Protocol TCP -LocalAddress 192.168.1.50 -LocalPort 8080 -RemoteAddress LocalSubnet
-```
-
-On a PC on the same LAN, open `http://192.168.1.50:8080/portal/` for the client portal or `http://192.168.1.50:8080/admin/` for the admin sign-in. Verification and password reset links in the local outbox use the LAN URL.
-
-## LumiGrid Compact and R10
-
-The six localised versions of /lumigrid/ share site/data/pages/lumigrid.json. Edit them in Страницы → LUMIGRID. Use the same effect identifiers and palette order as the firmware. The original controller page generator has been replaced with a read-only content check so rerunning it cannot overwrite edits.
-
-The [Compact firmware guide](https://github.com/slafftrosheen/lumigrid/blob/main/LumigridLedNode/REV_E.md) covers 1.0.0-rev-e.1, five RMT pixel outputs and five LEDC dimmers. The lab uses 48 illustrative pixels per strip, 24 effects and 14 palettes. The R10 is a hardware preview. The quote selector opens an editable research enquiry with a model and quantity. It does not submit a request or place an order.
-
-The [3D viewer and animation sources](source/studio/) include export and build instructions. The two interactive models load as their sections approach. Transparent Blender renders in site/assets/lumigrid supply the product layers. Full motion adds scroll depth, pointer lighting, a short reflection and a pixel wordmark. The site pause control freezes motion. Reduced motion keeps the product views and lab choices usable.
-
-Run python source/tools/lumigrid_page.py to check the content. Rebuild the CSS and JS bundles after changes. For browser tests run python -u source/tools/lumigrid25.py with Python Playwright, Chromium, RF_BASE set to the preview origin and RF_AXE pointing to a local axe.min.js. Use RF_NO_MAIL=1 on the development server.
+The notes below record earlier releases. They include retired features and deployment instructions that no longer apply.
 
 ## New in 2.4
 
@@ -236,71 +193,11 @@ For B2B clients, in six languages, styled like the site:
 | `source/tools/` | 2.4: texts `tr24.py`, tests `portal24_e2e.py`, `motion24.py`, `axe24.py`, screenshots + demo data `shoot24.py`. Earlier: content audit and restore, translations (`tr23.py` = 2.3 texts), animations (`make_lotties23.py`), no-crop check (`nocrop23.py`), build (`build.sh`), tests (admin e2e, portal e2e + `portal23_e2e.py`, header `hdr23.py`, motion `motion23.py`, crawl, accessibility `axe23.py`, performance `perf23.py`) |
 | `previews/` | Screenshots (both themes, phone and desktop, portal and admin), the 2.4 night-preview shots and motion preview |
 
-## Going live
-
-1. **Back up WordPress** (files and database) and keep the backup.
-2. Check the host runs **PHP 8.4 or 8.5** (minimum 8.3.36; 8.2 and older are end of life or about to be) with `gd` (WebP), `zip` and **`pdo_pgsql`** (for the portal). These are standard.
-3. Delete the WordPress files from the web root and upload the contents of `site/`.
-4. Make `site/data/` and `site/uploads/` writable by PHP (usually `chmod -R 775`, owner = web user).
-5. Open `https://reclamefabriek.eu/admin/`. The first visit creates a one-time **setup code** in `data/_auth/setup-code.txt`. Read it over FTP or SSH and enter it to create the first administrator.
-6. **Connect the portal database** (see below; updating from 2.3.x: the database upgrades itself to schema v3 on the first portal visit, and old cached pages are ignored automatically), then open Admin → Кабинет клиентов → Настройки кабинета. It should say "Подключено". The tables are created automatically.
-7. Send a test request from the contact page and register a test client at `/portal/register/`. Check the emails arrive. If the host blocks PHP `mail()`, everything is still saved, and the portal settings show which emails didn't go out. Ask the host for SMTP, or send invitation links from the client card.
-8. Submit `https://reclamefabriek.eu/sitemap.xml` in Google Search Console.
-9. **Have a person review the privacy policy.** It should now also mention the client portal: account data, files, quotes, messages, and where the database is hosted.
-
-### The portal database: local PostgreSQL or Supabase
-**Local PostgreSQL** on the same server:
-```
-sudo -u postgres createuser rf --pwprompt
-sudo -u postgres createdb reclamefabriek -O rf
-```
-Address: `postgresql://rf:PASSWORD@127.0.0.1:5432/reclamefabriek`
-
-**Supabase:** Project Settings → Database → Connection string → **Session pooler** (port 5432), then add `?sslmode=require` at the end:
-`postgresql://postgres.PROJECT:PASSWORD@aws-0-eu-central-1.pooler.supabase.com:5432/postgres?sslmode=require`
-Choose an EU region. Turn on daily backups in Supabase.
-
-Put the address in **one** of these places:
-- **Recommended:** a server environment variable `DATABASE_URL`, for example `SetEnv DATABASE_URL "postgresql://…"` in the Apache vhost, or `fastcgi_param DATABASE_URL …` on nginx;
-- or Admin → Настройки кабинета → "Адрес подключения", which is saved in `data/_auth/db.json` (blocked from the web, never included in backups).
-
-**Back up the database:** `pg_dump` daily on a local server, or Supabase's backups. The admin's backup zip covers the website content, not the portal.
-
-### nginx
-```
-location ~ ^/(data|app|tools)/ { deny all; }
-location = /.user.ini { deny all; }
-location ^~ /uploads/ { location ~ \.php$ { deny all; } }
-location ~* \.(css|js|json|woff2|webp|png|jpg|svg|ico)$ { expires 1y; add_header Cache-Control "public, immutable"; try_files $uri =404; }
-location /admin/ { try_files $uri /admin/index.php?$query_string; }
-location / { try_files $uri /index.php?$query_string; }
-client_max_body_size 100m;
-gzip on; gzip_types text/css application/javascript application/json image/svg+xml;
-```
-PHP-FPM reads `site/.user.ini` (uploads up to 25 MB, max_input_vars 10000).
-
-### After editing CSS or JS
-Run `node source/tools/build.mjs` from the repository root to rebuild the site, portal, Night preview and LUMIGRID bundles. The site falls back to the readable sources when a minified file is missing.
-
-## Security
-- **Admin:** password hashing, an HttpOnly/SameSite session cookie, CSRF tokens on every form, a strict Content-Security-Policy, no framing, and login lockout after 5 wrong attempts. Uploads are checked and re-encoded.
-- **Visitors** get **no cookies**. Only people who open `/portal/` get one, a separate HttpOnly/SameSite/Secure session.
-- **Portal:**
-  - Every query is limited to the logged-in client: another client's request, quote or file returns 404 (tested).
-  - CSRF tokens on every form and a strict CSP.
-  - Rate limits on login, registration, password reset, messages and new requests.
-  - Email confirmation, with one-time links that expire (48 h confirmation, 2 h reset, 7 days invitation), stored only as hashes.
-- **Client files:**
-  - stored outside the web under random names;
-  - only listed file types, up to 25 MB;
-  - always downloaded, never run or shown in the browser.
-- A quote acceptance records the name typed as a signature, the time and the IP address.
-
 ## Checked on 2.5
-- **LumiGrid page** checks cover six languages, the motion controls, gallery, effect lab, volume handoff, sitemap, mobile layout and axe scans.
-- **Admin:** the LUMIGRID editor opens, saves a Russian change without touching the other languages, keeps the effect codes, figures and GitHub link, and the site shows the change at once. The form sends 922 fields (under PHP's default limit of 1,000).
+- **LumiSign Control page** checks cover six languages, the motion controls, gallery, effect lab, volume handoff, sitemap, mobile layout and axe scans.
+- **Admin:** the LumiSign Control editor opens, saves a Russian change without touching the other languages, keeps the effect codes, figures and GitHub link, and the site shows the change at once. The form sends 922 fields (under PHP's default limit of 1,000).
 - **Whole site crawl** (`qa.py`): **216 pages** (210 + the new page in six languages), 361 page loads, 353 internal links: **0 issues**.
-- **Header** (`hdr23.py`): **148 / 148**, now with the LUMIGRID menu item opening inside the site.
+- **Header** (`hdr23.py`): **148 / 148**, now with the LumiSign Control menu item opening inside the site.
 - **Client portal** (`portal24_e2e.py`): **48 / 48** on a real PostgreSQL, no PHP warnings.
 
 ## Checked on 2.4

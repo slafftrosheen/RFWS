@@ -1,6 +1,13 @@
 {
  "seo": {
-  "title": {},
+  "title": {
+   "en": "Sign Product Range",
+   "lv": "Izkārtņu klāsts",
+   "ru": "Ассортимент вывесок",
+   "nl": "Assortiment gevelreclame",
+   "de": "Sortiment an Werbeanlagen",
+   "sv": "Skyltsortiment"
+  },
   "description": {
    "en": "All Reclame Fabriek sign profiles: aluminium and acrylic box letters (frontlit, corona, neon look, flat) and lightboxes, with sizes, depths and materials.",
    "lv": "Visi Reclame Fabriek izkārtņu profili: alumīnija un akrila tilpuma burti (frontāli izgaismoti, ar oreolu, neona efektu, plakani) un gaismas kastes ar izmēriem, dziļumiem un materiāliem.",
@@ -12,39 +19,39 @@
  },
  "head": {
   "title": {
-   "en": "Explore our range of 3D box letters, lightboxes, LED signs and pylons",
-   "lv": "Iepazīstiet mūsu 3D tilpuma burtu, gaismas kastu, LED izkārtņu un pilonu klāstu",
-   "ru": "Наш ассортимент: объёмные 3D-буквы, световые короба, LED-вывески и пилоны",
-   "nl": "Ontdek ons assortiment 3D-doosletters, lichtbakken, LED-signing en zuilen",
-   "de": "Entdecken Sie unser Sortiment an 3D-Profilbuchstaben, Leuchtkästen, LED-Schildern und Pylonen",
-   "sv": "Utforska vårt utbud av 3D-bokstäver, ljuslådor, LED-skyltar och pyloner"
+   "en": "Sign Product Range",
+   "lv": "Izkārtņu klāsts",
+   "ru": "Ассортимент вывесок",
+   "nl": "Assortiment gevelreclame",
+   "de": "Sortiment an Werbeanlagen",
+   "sv": "Skyltsortiment"
   },
   "lead": {
-   "en": "Each product is designed with modern technology and premium materials for durability, function and a lasting impression in any setting. From bold exterior signage to sleek interior displays, we bring your brand to life.",
-   "lv": "Katrs produkts ir veidots ar modernām tehnoloģijām un augstvērtīgiem materiāliem – izturībai, funkcionalitātei un paliekošam iespaidam jebkurā vidē. No izteiksmīgām āra izkārtnēm līdz elegantiem interjera risinājumiem – mēs atdzīvinām jūsu zīmolu.",
-   "ru": "Каждое изделие создаётся с применением современных технологий и премиальных материалов — для долговечности, функциональности и яркого впечатления в любой обстановке. От выразительных наружных вывесок до элегантных интерьерных решений — мы оживляем ваш бренд.",
-   "nl": "Elk product is ontworpen met moderne technologie en hoogwaardige materialen voor duurzaamheid, functionaliteit en een blijvende indruk in elke omgeving. Van opvallende buitenreclame tot strakke interieurdisplays: wij brengen uw merk tot leven.",
-   "de": "Jedes Produkt wird mit moderner Technik und hochwertigen Materialien gefertigt: langlebig, funktional und wirkungsvoll in jeder Umgebung. Von markanter Außenwerbung bis zu eleganten Innendisplays bringen wir Ihre Marke zur Geltung.",
-   "sv": "Varje produkt är utformad med modern teknik och förstklassiga material för hållbarhet, funktion och ett bestående intryck i alla miljöer. Från djärva utomhusskyltar till eleganta inomhusdisplayer ger vi ert varumärke liv."
+   "en": "Filter by sign type or lighting. Open a profile to see its materials, dimensions and mounting options.",
+   "lv": "Atlasiet izkārtnes pēc veida vai apgaismojuma. Atveriet profilu, lai apskatītu materiālus, izmērus un stiprinājuma variantus.",
+   "ru": "Выберите тип вывески или подсветки. Откройте профиль, чтобы посмотреть материалы, размеры и варианты крепления.",
+   "nl": "Filter op type of verlichting. Open een profiel voor de materialen, afmetingen en montagemogelijkheden.",
+   "de": "Filtern Sie nach Bauart oder Beleuchtung. Im jeweiligen Profil finden Sie Materialien, Maße und Befestigungsmöglichkeiten.",
+   "sv": "Filtrera efter skylttyp eller belysning. Öppna en profil för att se material, mått och monteringsalternativ."
   },
   "image": "29356837-776801649184212-908443522212823040-n"
  },
  "common": {
   "kicker": {
-   "en": "Same on every profile",
-   "lv": "Vienādi visiem profiliem",
-   "ru": "Общее для всех профилей",
-   "nl": "Hetzelfde bij elk profiel",
-   "de": "Bei jedem Profil gleich",
-   "sv": "Samma för alla profiler"
+   "en": "Options by profile",
+   "lv": "Iespējas atkarībā no profila",
+   "ru": "Варианты для разных профилей",
+   "nl": "Opties per profiel",
+   "de": "Optionen je Profil",
+   "sv": "Alternativ per profil"
   },
   "title": {
-   "en": "Built the same careful way",
-   "lv": "Izgatavoti vienlīdz rūpīgi",
-   "ru": "Изготовлены одинаково тщательно",
-   "nl": "Met dezelfde zorg gebouwd",
-   "de": "Mit derselben Sorgfalt gebaut",
-   "sv": "Byggda med samma omsorg"
+   "en": "Finishes, lighting and mounting",
+   "lv": "Apdare, apgaismojums un stiprinājumi",
+   "ru": "Отделка, подсветка и крепление",
+   "nl": "Afwerking, verlichting en montage",
+   "de": "Oberflächen, Beleuchtung und Montage",
+   "sv": "Ytbehandling, belysning och montering"
   },
   "rows": [
    {
@@ -75,12 +82,12 @@
      "sv": "LED-komponenter"
     },
     "text": {
-     "en": "LED modules with a 5-year warranty; LED power supplies with a 3-year warranty.",
-     "lv": "LED moduļi ar 5 gadu garantiju; LED barošanas bloki ar 3 gadu garantiju.",
-     "ru": "LED-модули с гарантией 5 лет; блоки питания LED с гарантией 3 года.",
-     "nl": "LED-modules met 5 jaar garantie; LED-voedingen met 3 jaar garantie.",
-     "de": "LED-Module mit 5 Jahren Garantie; LED-Netzteile mit 3 Jahren Garantie.",
-     "sv": "LED-moduler med 5 års garanti; LED-nätaggregat med 3 års garanti."
+     "en": "LED modules carry a 5-year warranty. Power supplies come with a 3- or 5-year warranty.",
+     "lv": "LED moduļu garantija ir 5 gadi. Barošanas bloku garantija ir 3 vai 5 gadi.",
+     "ru": "Гарантия на светодиодные модули — 5 лет, на блоки питания — 3 или 5 лет.",
+     "nl": "De garantie is 5 jaar op ledmodules en 3 of 5 jaar op voedingen.",
+     "de": "5 Jahre Garantie auf LED-Module und 3 oder 5 Jahre auf Netzteile.",
+     "sv": "5 års garanti på LED-moduler och 3 eller 5 år på nätaggregat."
     }
    },
    {

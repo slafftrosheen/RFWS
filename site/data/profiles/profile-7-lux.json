@@ -2,7 +2,7 @@
  "slug": "profile-7-lux",
  "group": "letters",
  "order": 80,
- "published": true,
+ "published": false,
  "title": {
   "en": "Profile 7 LUX",
   "lv": "Profils 7 LUX",
@@ -12,8 +12,8 @@
   "sv": "Profil 7 LUX"
  },
  "subtitle": {
-  "en": "Frontlit aluminium box letters",
-  "lv": "Alumīnija tilpuma burti ar priekšējo gaismu",
+  "en": "Front-lit aluminium box letters",
+  "lv": "Alumīnija tilpuma burti ar izgaismotu priekšpusi",
   "ru": "Объёмные буквы из алюминия с лицевой подсветкой",
   "nl": "Frontverlichte aluminium doosletters",
   "de": "Frontleuchtende Aluminium-Profilbuchstaben",
@@ -33,12 +33,12 @@
     "sv": "Front"
    },
    "value": {
-    "en": "3–10 mm acrylic",
-    "lv": "3–10 mm akrils",
-    "ru": "Акрил 3–10 мм",
-    "nl": "3–10 mm acryl",
-    "de": "3–10 mm Acryl",
-    "sv": "3–10 mm akryl"
+    "en": "3–10 mm acrylic or PC",
+    "lv": "3–10 mm akrils vai PC",
+    "ru": "Акрил или поликарбонат 3–10 мм",
+    "nl": "3–10 mm acrylaat of PC",
+    "de": "3–10 mm Acryl oder PC",
+    "sv": "3–10 mm akryl eller PC"
    }
   },
   {
@@ -123,12 +123,12 @@
     "sv": "LED-komponenter"
    },
    "value": {
-    "en": "LED modules with a 5-year warranty; LED power supplies with a 3-year warranty.",
-    "lv": "LED moduļi ar 5 gadu garantiju; LED barošanas bloki ar 3 gadu garantiju.",
-    "ru": "LED-модули с гарантией 5 лет; блоки питания LED с гарантией 3 года.",
-    "nl": "LED-modules met 5 jaar garantie; LED-voedingen met 3 jaar garantie.",
-    "de": "LED-Module mit 5 Jahren Garantie; LED-Netzteile mit 3 Jahren Garantie.",
-    "sv": "LED-moduler med 5 års garanti; LED-nätaggregat med 3 års garanti."
+    "en": "LED modules carry a 5-year warranty. Power supplies come with a 3- or 5-year warranty.",
+    "lv": "LED moduļu garantija ir 5 gadi. Barošanas bloku garantija ir 3 vai 5 gadi.",
+    "ru": "Гарантия на светодиодные модули — 5 лет, на блоки питания — 3 или 5 лет.",
+    "nl": "De garantie is 5 jaar op ledmodules en 3 of 5 jaar op voedingen.",
+    "de": "5 Jahre Garantie auf LED-Module und 3 oder 5 Jahre auf Netzteile.",
+    "sv": "5 års garanti på LED-moduler och 3 eller 5 år på nätaggregat."
    }
   }
  ],

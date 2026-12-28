@@ -12,8 +12,8 @@
   "sv": "Profil 3-1"
  },
  "subtitle": {
-  "en": "Indirect (corona) light aluminium box letters",
-  "lv": "Alumīnija tilpuma burti ar netiešo (kontūr) gaismu",
+  "en": "Halo-lit aluminium box letters",
+  "lv": "Alumīnija tilpuma burti ar kontūrapgaismojumu",
   "ru": "Объёмные буквы из алюминия с контражурной подсветкой",
   "nl": "Aluminium doosletters met indirect (halo) licht",
   "de": "Hinterleuchtete Aluminium-Profilbuchstaben (Halo)",
@@ -105,12 +105,12 @@
     "sv": "LED-komponenter"
    },
    "value": {
-    "en": "LED modules with a 5-year warranty; LED power supplies with a 3-year warranty.",
-    "lv": "LED moduļi ar 5 gadu garantiju; LED barošanas bloki ar 3 gadu garantiju.",
-    "ru": "LED-модули с гарантией 5 лет; блоки питания LED с гарантией 3 года.",
-    "nl": "LED-modules met 5 jaar garantie; LED-voedingen met 3 jaar garantie.",
-    "de": "LED-Module mit 5 Jahren Garantie; LED-Netzteile mit 3 Jahren Garantie.",
-    "sv": "LED-moduler med 5 års garanti; LED-nätaggregat med 3 års garanti."
+    "en": "LED modules carry a 5-year warranty. Power supplies come with a 3- or 5-year warranty.",
+    "lv": "LED moduļu garantija ir 5 gadi. Barošanas bloku garantija ir 3 vai 5 gadi.",
+    "ru": "Гарантия на светодиодные модули — 5 лет, на блоки питания — 3 или 5 лет.",
+    "nl": "De garantie is 5 jaar op ledmodules en 3 of 5 jaar op voedingen.",
+    "de": "5 Jahre Garantie auf LED-Module und 3 oder 5 Jahre auf Netzteile.",
+    "sv": "5 års garanti på LED-moduler och 3 eller 5 år på nätaggregat."
    }
   }
  ],

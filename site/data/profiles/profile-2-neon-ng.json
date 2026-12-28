@@ -1,0 +1,50 @@
+{
+ "slug": "profile-2-neon-ng",
+ "group": "letters",
+ "order": 21,
+ "published": true,
+ "title": {
+  "en": "Profile 2 Neon NG",
+  "lv": "Profile 2 Neon NG",
+  "ru": "Profile 2 Neon NG",
+  "nl": "Profile 2 Neon NG",
+  "de": "Profile 2 Neon NG",
+  "sv": "Profile 2 Neon NG"
+ },
+ "subtitle": {
+  "en": "LED Glass Neon NG letters",
+  "lv": "LED Glass Neon NG burti",
+  "ru": "Буквы LED Glass Neon NG",
+  "nl": "LED Glass Neon NG-letters",
+  "de": "LED Glass Neon NG Buchstaben",
+  "sv": "LED Glass Neon NG-bokstäver"
+ },
+ "light": "neon",
+ "size": "",
+ "depth": "",
+ "specs": [],
+ "note": {
+  "en": "Send your artwork and overall dimensions for a glass neon proposal.",
+  "lv": "Atsūtiet dizainu un kopējos izmērus stikla neona piedāvājumam.",
+  "ru": "Пришлите макет и габариты для расчёта стеклянного неона.",
+  "nl": "Stuur uw ontwerp en afmetingen voor een voorstel voor glasneon.",
+  "de": "Senden Sie uns Motiv und Maße für ein Glasneon-Angebot.",
+  "sv": "Skicka original och mått för ett förslag med glasneon."
+ },
+ "cover": "rf27-p-2-neon-ng",
+ "video": "",
+ "gallery": [],
+ "seo": {
+  "description": {
+   "en": "Profile 2 Neon NG · LED Glass Neon NG letters",
+   "lv": "Profile 2 Neon NG · LED Glass Neon NG burti",
+   "ru": "Profile 2 Neon NG · Буквы LED Glass Neon NG",
+   "nl": "Profile 2 Neon NG · LED Glass Neon NG-letters",
+   "de": "Profile 2 Neon NG · LED Glass Neon NG Buchstaben",
+   "sv": "Profile 2 Neon NG · LED Glass Neon NG-bokstäver"
+  }
+ },
+ "updated": "2026-12-28T12:00:00",
+ "custom_depth": true,
+ "diagram": ""
+}

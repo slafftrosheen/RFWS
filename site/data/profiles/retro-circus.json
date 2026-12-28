@@ -1,0 +1,53 @@
+{
+ "slug": "retro-circus",
+ "group": "letters",
+ "order": 145,
+ "published": true,
+ "title": {
+  "en": "Retro-Circus",
+  "lv": "Retro-Circus",
+  "ru": "Retro-Circus",
+  "nl": "Retro-Circus",
+  "de": "Retro-Circus",
+  "sv": "Retro-Circus"
+ },
+ "subtitle": {
+  "en": "Letters with individual miniature bulbs",
+  "lv": "Burti ar atsevišķām miniatūrām spuldzēm",
+  "ru": "Буквы с отдельными миниатюрными лампами",
+  "nl": "Letters met losse minilampen",
+  "de": "Buchstaben mit einzelnen Minilampen",
+  "sv": "Bokstäver med separata minilampor"
+ },
+ "light": "bulb",
+ "size": "",
+ "depth": "",
+ "specs": [],
+ "note": {
+  "en": "Send the letter height and artwork so we can plan bulb spacing.",
+  "lv": "Atsūtiet burtu augstumu un dizainu spuldžu izvietojuma plānošanai.",
+  "ru": "Пришлите высоту букв и макет, чтобы мы рассчитали шаг ламп.",
+  "nl": "Stuur het ontwerp en de letterhoogte voor de lampverdeling.",
+  "de": "Senden Sie uns Motiv und Buchstabenhöhe zur Planung der Lampenabstände.",
+  "sv": "Skicka original och bokstavshöjd för att planera lampavståndet."
+ },
+ "cover": "img-20230921-153500-scaled",
+ "video": "",
+ "gallery": [
+  "img-20230921-153500-scaled",
+  "img-20230921-153439-1024x768"
+ ],
+ "seo": {
+  "description": {
+   "en": "Retro-Circus · Letters with individual miniature bulbs",
+   "lv": "Retro-Circus · Burti ar atsevišķām miniatūrām spuldzēm",
+   "ru": "Retro-Circus · Буквы с отдельными миниатюрными лампами",
+   "nl": "Retro-Circus · Letters met losse minilampen",
+   "de": "Retro-Circus · Buchstaben mit einzelnen Minilampen",
+   "sv": "Retro-Circus · Bokstäver med separata minilampor"
+  }
+ },
+ "updated": "2026-12-28T12:00:00",
+ "custom_depth": true,
+ "diagram": ""
+}
