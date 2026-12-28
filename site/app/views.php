@@ -32,7 +32,7 @@ function layout(string $title, string $desc, string $path, string $body, array $
     $alts = '';
     foreach (langs() as $x) $alts .= '<link rel="alternate" hreflang="' . $x . '" href="' . e(abs_url($path, $x)) . "\">\n";
     $alts .= '<link rel="alternate" hreflang="x-default" href="' . e(abs_url($path, default_lang())) . "\">\n";
-    $i18n = json_encode(['showing' => ui('filter.showing'), 'sending' => ui('f.sending'), 'ok' => ui('f.ok'), 'subOk' => ui('f.sub_ok'), 'err' => ui('f.err'), 'errLink' => ui('f.err_link'), 'mailTo' => $s['form_to'] ?? '', 'mapsQ' => $s['maps_query'] ?? '', 'mapTitle' => ui('map_show') . ' · Reclame Fabriek', 'lang' => $l, 'searchIdx' => url('/search.json') . '?v=rf27b1' , 'sNone' => ui('search.none'), 'sG' => ['profile' => ui('search.g_profiles'), 'story' => ui('search.g_projects'), 'page' => ui('search.g_pages'), 'action' => ui('search.g_actions')],
+    $i18n = json_encode(['showing' => ui('filter.showing'), 'sending' => ui('f.sending'), 'ok' => ui('f.ok'), 'subOk' => ui('f.sub_ok'), 'err' => ui('f.err'), 'errLink' => ui('f.err_link'), 'mailTo' => $s['form_to'] ?? '', 'mapsQ' => $s['maps_query'] ?? '', 'mapTitle' => ui('map_show') . ' · Reclame Fabriek', 'lang' => $l, 'searchIdx' => url('/search.json') . '?v=rf27logo' . '?v=rf27b1' , 'sNone' => ui('search.none'), 'sG' => ['profile' => ui('search.g_profiles'), 'story' => ui('search.g_projects'), 'page' => ui('search.g_pages'), 'action' => ui('search.g_actions')],
         'themeNames' => ['light' => ui('theme.light'), 'dark' => ui('theme.dark'), 'auto' => ui('theme.auto')], 'copied' => ui('copied'),
         'cmpMax' => ui('cmp.max'), 'cmpTitle' => ui('cmp.title'), 'cmpN' => ui('cmp.n'), 'cmpRows' => ['light' => ui('cmp.light'), 'size' => ui('letter_height'), 'depth' => ui('depths'), 'custom' => ui('cmp.custom'), 'yes' => ui('cmp.yes'), 'no' => ui('cmp.no')], 'cmpOpen' => ui('cmp.open_profile'), 'cmpRemove' => ui('cmp.remove'), 'hint' => lang_hint_strings()], JSON_UNESCAPED_UNICODE);
     $robots = !empty($o['noindex']) ? '<meta name="robots" content="noindex">' : '';
@@ -50,8 +50,8 @@ function layout(string $title, string $desc, string $path, string $body, array $
         . ($og ? '<meta property="og:image" content="' . e($og) . '">' : '') . '<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1C1D20">'
         . '<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">'
         . '<link rel="preload" href="/assets/fonts/' . ($l === 'ru' ? 'pt-sans-narrow-700-cyrillic' : 'barlow-condensed-600-latin') . '.woff2" as="font" type="font/woff2" crossorigin>'
-        . $pre . ($css === 'site.css' ? '<link rel="stylesheet" href="/assets/css/fonts.css">' : '') . '<link rel="stylesheet" href="/assets/css/' . $css . '?v=' . (@filemtime(ROOT . '/assets/css/' . $css) ?: 'rf27b1') . '">' . ($o['css'] ?? '')
-        . '<script src="/assets/js/' . $js . '?v=' . (@filemtime(ROOT . '/assets/js/' . $js) ?: 'rf27b1') . '" defer></script>' . ($o['js'] ?? '') . '</head>'
+        . $pre . ($css === 'site.css' ? '<link rel="stylesheet" href="/assets/css/fonts.css">' : '') . '<link rel="stylesheet" href="/assets/css/' . $css . '?v=' . (@filemtime(ROOT . '/assets/css/' . $css) ?: 'rf27logo') . '">' . ($o['css'] ?? '')
+        . '<script src="/assets/js/' . $js . '?v=' . (@filemtime(ROOT . '/assets/js/' . $js) ?: 'rf27logo') . '" defer></script>' . ($o['js'] ?? '') . '</head>'
         . '<body class="motion-' . e($mo) . (!empty($o['body']) ? ' ' . e($o['body']) : '') . '" data-i18n="' . e($i18n) . '">' . $preview . header_html($path, $o['cta'] ?? true) . '<main id="main">' . $body . '</main>' . footer_html() . '</body></html>';
 }
 
@@ -179,13 +179,11 @@ function gallery_html(array $ids, string $alt, string $cls = 'gal'): string {
 function sec_h(array $c, string $extra = '', bool $lit = false): string {
     return '<header class="sec-h">' . (tr($c['kicker'] ?? []) ? '<p class="k' . ($lit ? ' k-lit' : '') . '">' . e(tr($c['kicker'])) . '</p>' : '') . '<h2 class="h2">' . e(tr($c['title'] ?? [])) . '</h2>' . (tr($c['text'] ?? []) ? '<p class="lead-s">' . inline(tr($c['text'])) . '</p>' : '') . $extra . '</header>';
 }
-/** The product code stays with the illustration until a photograph is selected. */
+/** Use the company logo wherever a profile has no approved cover. */
+const PROFILE_LOGO = '/assets/brand/rf-logo-original-512.png';
 function profile_cover(array $p, string $alt, bool $large = false): string {
-    $id = $p['cover'] ?? null;
-    $art = in_array($id, ['rf27-p-2-neon-ng','rf27-p-9','rf27-p-a10-20-30'], true);
-    $image = img($id, $alt, '', $large, $large ? '(min-width:880px) 48vw, 100vw' : '(min-width:1100px) 25vw, (min-width:640px) 33vw, 50vw');
-    if ($image && !$art) return $image;
-    return '<span class="profile-art">' . $image . '<span class="profile-proof"><img src="/assets/brand/rf-roundel.png" width="32" height="32" alt="Reclame Fabriek">' . e($art ? ui('profile_art') : tr($p['title'])) . '</span></span>';
+    $image = img($p['cover'] ?? null, $alt, '', $large, $large ? '(min-width:880px) 48vw, 100vw' : '(min-width:1100px) 25vw, (min-width:640px) 33vw, 50vw');
+    return $image ?: '<span class="profile-placeholder"><img src="' . PROFILE_LOGO . '" alt="Reclame Fabriek" width="512" height="512" decoding="async"></span>';
 }
 function finish_palette(string $slug): string {
     if (!in_array($slug, ['profile-5', 'profile-7b'], true)) return '';
@@ -456,12 +454,12 @@ function page_profile(array $p): string {
       . '<figure class="lightcard">' . lottie('rf_light_' . (['front_side'=>'side','multi'=>'side','bulb'=>'frontlit'][$p['light'] ?? ''] ?? ($p['light'] ?? 'unlit')), ui('light.' . ($p['light'] ?? 'unlit')), 'lt-light', '<span class="lt-fb">' . icon(light_icon($p['light'] ?? 'unlit'), 'ic ic-xl') . '</span>', ['loop' => 60]) . '<figcaption><span class="k k-lit">' . e(ui('how_lights')) . '</span><b>' . e(ui('light.' . ($p['light'] ?? 'unlit'))) . '</b></figcaption></figure>'
       . ($p['slug'] === 'profile-8' ? profile8_section() : '')
       . (media($p['diagram'] ?? null) ? '<figure class="diagram">' . img($p['diagram'], ui('construction') . ': ' . $t, '', false, '(min-width: 1100px) 40vw, 100vw') . '<figcaption><span class="k">' . e(ui('construction')) . '</span></figcaption></figure>' : '')
-      . ($vid ? '<h2 class="h3">' . e(ui('see_made')) . '</h2>' . $vid : '') . '</div></div></section>' . anatomy_html($p)
+      . ($vid ? '<h2 class="h3">' . e(ui('see_made')) . '</h2>' . $vid : '') . '</div></div></section>' . (media($p['cover'] ?? null) ? anatomy_html($p) : '')
       . ($gal ? '<section class="sec sec-alt"><div class="wrap"><h2 class="h3">' . e(ui('made_with', ['x' => $t])) . '</h2>' . $gal . '</div></section>' : '')
       . ($others ? '<section class="sec"><div class="wrap"><header class="sec-h sec-h-row"><h2 class="h3">' . e($box ? ui('other_lightboxes') : ui('other_letters')) . '</h2><a class="lnk" href="' . e(url('/product-profiles/')) . '">' . e(ui('all_profiles_short')) . ' ' . icon('arrow', 'ic ic-s') . '</a></header><ul class="pcards">' . implode('', array_map('card_profile', array_slice($others, 0, 4))) . '</ul></div></section>' : '')
       . cta_band();
     $desc = tr($p['seo']['description'] ?? []) ?: "$t: $sub." . (!empty($p['size']) ? ' ' . ui('letter_height') . ' ' . mm($p['size']) . '.' : '') . ' Reclame Fabriek, Daugavpils.';
-    return layout($t, $desc, '/' . $p['slug'] . '/', $body, ['og' => media_big($p['cover'] ?? null) ?: null]);
+    return layout($t, $desc, '/' . $p['slug'] . '/', $body, ['og' => media_big($p['cover'] ?? null) ?: PROFILE_LOGO]);
 }
 
 function page_projects(): string {
@@ -554,7 +552,7 @@ function page_404(): string {
 function search_json(): string {
     $o = []; $lightName = fn($k) => ui('light.' . $k);
     foreach (items('profiles') as $sl => $p) {
-        $o[] = ['k' => 'profile', 't' => tr($p['title']), 's' => tr($p['subtitle'] ?? []), 'u' => url('/' . $sl . '/'), 'i' => media_src($p['cover'] ?? null, 400),
+        $o[] = ['k' => 'profile', 't' => tr($p['title']), 's' => tr($p['subtitle'] ?? []), 'u' => url('/' . $sl . '/'), 'i' => media_src($p['cover'] ?? null, 400) ?: PROFILE_LOGO,
                 'x' => trim(($p['light'] ?? '') . ' ' . $lightName($p['light'] ?? '') . ' ' . ($p['depth'] ?? '') . ' ' . ($p['group'] === 'lightbox' ? ui('lightboxes') : ui('box_letters')) . ' ' . tr($p['title'], 'en')), 'l' => $p['light'] ?? '', 'ln' => $lightName($p['light'] ?? ''), 'g' => $p['group'] ?? '', 'd' => mm((string)($p['depth'] ?? '')), 'z' => mm((string)($p['size'] ?? '')), 'slug' => $sl,
                 'cd' => (bool)($p['custom_depth'] ?? true), 'sp' => array_values(array_map(fn($x) => [tr($x['label'] ?? []), tr($x['value'] ?? [])], array_filter($p['specs'] ?? [], fn($x) => tr($x['label'] ?? []) !== '')))];
     }

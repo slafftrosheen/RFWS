@@ -1158,11 +1158,10 @@ html:has(dialog:is(.lb,.cmdk,.cmp-dlg,.lg-immersive)[open]),html.nav-active{over
 .pcard .pcard-img img{width:100%;height:100%;object-fit:cover!important;object-position:center}
 .pcard .pcard-body{align-items:center;text-align:center}
 .pcard .pcard-s{text-wrap:balance;line-height:1.35}
-.pcard .pcard-body .tag{justify-content:center;text-align:center}
-.pcard .pcard-img img,.pcard .pcard-img .profile-art{min-height:0;min-width:0}
-.profile-art{display:block;width:100%;position:relative;background:#141618;color:white;aspect-ratio:4/3}
-.profile-proof{position:absolute;inset:auto 0 0;display:flex;align-items:center;gap:7px;padding:12% 4% 4%;background:linear-gradient(transparent,#000b);font:500 clamp(.7rem,1vw,.94rem)/1.2 var(--f-body);letter-spacing:.025em}
-.profile-proof img,.pcard .profile-proof img,.prod-img .profile-proof img{width:clamp(20px,2.4vw,36px);height:auto;aspect-ratio:1;border-radius:50%}
+.pcard .pcard-body .tag{align-self:center;justify-content:center;text-align:center}
+.pcard .pcard-img img{min-height:0;min-width:0}
+.profile-placeholder{display:grid;place-items:center;width:100%;aspect-ratio:4/3;background:#1c1d20;min-width:0;min-height:0}
+.pcard .pcard-img .profile-placeholder img,.prod-img .profile-placeholder img,.profile-placeholder img{display:block;width:40%;height:auto;aspect-ratio:1;object-fit:contain!important}
 .profile-section svg{width:100%;display:block}
 .finish-chart{border-block:1px solid var(--line);margin:18px 0 30px}
 .finish-chart summary{font:600 1.24rem/1.35 var(--f-head);padding:16px 0;cursor:pointer}
@@ -1171,4 +1170,3 @@ html:has(dialog:is(.lb,.cmdk,.cmp-dlg,.lg-immersive)[open]),html.nav-active{over
 .finish-chart i{display:block;height:42px;border-radius:3px;background:var(--colour);margin-bottom:6px;border:1px solid #87878766}
 .finish-chart a{text-decoration:underline}
 .finish-chart p{margin-bottom:16px}
-.pcard .pcard-img .profile-proof img{width:clamp(19px,2vw,30px);height:auto}
