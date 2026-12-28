@@ -1170,3 +1170,16 @@ html:has(dialog:is(.lb,.cmdk,.cmp-dlg,.lg-immersive)[open]),html.nav-active{over
 .finish-chart i{display:block;height:42px;border-radius:3px;background:var(--colour);margin-bottom:6px;border:1px solid #87878766}
 .finish-chart a{text-decoration:underline}
 .finish-chart p{margin-bottom:16px}
+
+/* Keep the language picker visible next to the mobile menu. */
+.lang-flag{display:block;flex:none;border-radius:2px;box-shadow:0 0 0 1px rgb(128 128 128/.28)}
+.lang-a{min-height:44px}
+.pop-lang{max-height:calc(100dvh - var(--nav-height,80px) - 18px);overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:560px){
+ .hdr-tools .lang{display:block}
+ .hdr-tools .lang .hdr-ctl{gap:5px;padding-inline:5px;letter-spacing:.02em}
+ .hdr-in .brand{max-width:calc(100% - 138px)}
+ .nav .nl-a{gap:8px;padding-inline:8px}
+ .nav .nl-a .lang-flag{width:19px;height:12px}
+ .pop-lang{min-width:min(240px,calc(100vw - 80px))}
+}

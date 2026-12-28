@@ -32,7 +32,7 @@ function layout(string $title, string $desc, string $path, string $body, array $
     $alts = '';
     foreach (langs() as $x) $alts .= '<link rel="alternate" hreflang="' . $x . '" href="' . e(abs_url($path, $x)) . "\">\n";
     $alts .= '<link rel="alternate" hreflang="x-default" href="' . e(abs_url($path, default_lang())) . "\">\n";
-    $i18n = json_encode(['showing' => ui('filter.showing'), 'sending' => ui('f.sending'), 'ok' => ui('f.ok'), 'subOk' => ui('f.sub_ok'), 'err' => ui('f.err'), 'errLink' => ui('f.err_link'), 'mailTo' => $s['form_to'] ?? '', 'mapsQ' => $s['maps_query'] ?? '', 'mapTitle' => ui('map_show') . ' · Reclame Fabriek', 'lang' => $l, 'searchIdx' => url('/search.json') . '?v=rf27logo' . '?v=rf27b1' , 'sNone' => ui('search.none'), 'sG' => ['profile' => ui('search.g_profiles'), 'story' => ui('search.g_projects'), 'page' => ui('search.g_pages'), 'action' => ui('search.g_actions')],
+    $i18n = json_encode(['showing' => ui('filter.showing'), 'sending' => ui('f.sending'), 'ok' => ui('f.ok'), 'subOk' => ui('f.sub_ok'), 'err' => ui('f.err'), 'errLink' => ui('f.err_link'), 'mailTo' => $s['form_to'] ?? '', 'mapsQ' => $s['maps_query'] ?? '', 'mapTitle' => ui('map_show') . ' · Reclame Fabriek', 'lang' => $l, 'searchIdx' => url('/search.json') . '?v=rf27photos' , 'sNone' => ui('search.none'), 'sG' => ['profile' => ui('search.g_profiles'), 'story' => ui('search.g_projects'), 'page' => ui('search.g_pages'), 'action' => ui('search.g_actions')],
         'themeNames' => ['light' => ui('theme.light'), 'dark' => ui('theme.dark'), 'auto' => ui('theme.auto')], 'copied' => ui('copied'),
         'cmpMax' => ui('cmp.max'), 'cmpTitle' => ui('cmp.title'), 'cmpN' => ui('cmp.n'), 'cmpRows' => ['light' => ui('cmp.light'), 'size' => ui('letter_height'), 'depth' => ui('depths'), 'custom' => ui('cmp.custom'), 'yes' => ui('cmp.yes'), 'no' => ui('cmp.no')], 'cmpOpen' => ui('cmp.open_profile'), 'cmpRemove' => ui('cmp.remove'), 'hint' => lang_hint_strings()], JSON_UNESCAPED_UNICODE);
     $robots = !empty($o['noindex']) ? '<meta name="robots" content="noindex">' : '';
@@ -50,7 +50,7 @@ function layout(string $title, string $desc, string $path, string $body, array $
         . ($og ? '<meta property="og:image" content="' . e($og) . '">' : '') . '<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1C1D20">'
         . '<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">'
         . '<link rel="preload" href="/assets/fonts/' . ($l === 'ru' ? 'sofia-sans-condensed-cyrillic-wght-normal' : 'barlow-condensed-600-latin') . '.woff2" as="font" type="font/woff2" crossorigin>'
-        . $pre . ($css === 'site.css' ? '<link rel="stylesheet" href="/assets/css/fonts.css?v=rf27type1">' : '') . '<link rel="stylesheet" href="/assets/css/' . $css . '?v=' . (@filemtime(ROOT . '/assets/css/' . $css) ?: 'rf27type1') . '">' . ($o['css'] ?? '')
+        . $pre . ($css === 'site.css' ? '<link rel="stylesheet" href="/assets/css/fonts.css?v=rf27type1">' : '') . '<link rel="stylesheet" href="/assets/css/' . $css . '?v=' . (@filemtime(ROOT . '/assets/css/' . $css) ?: 'rf27flags1') . '">' . ($o['css'] ?? '')
         . '<script src="/assets/js/' . $js . '?v=' . (@filemtime(ROOT . '/assets/js/' . $js) ?: 'rf27logo') . '" defer></script>' . ($o['js'] ?? '') . '</head>'
         . '<body class="motion-' . e($mo) . (!empty($o['body']) ? ' ' . e($o['body']) : '') . '" data-i18n="' . e($i18n) . '">' . $preview . header_html($path, $o['cta'] ?? true) . '<main id="main">' . $body . '</main>' . footer_html() . '</body></html>';
 }
@@ -61,19 +61,34 @@ function lang_hint_strings(): array {
     $o = []; foreach (langs() as $x) $o[$x] = ['t' => tr(ui_all()['lang.hint'] ?? [], $x), 'go' => tr(ui_all()['lang.hint_go'] ?? [], $x)];
     return $o;
 }
+// Small decorative flags. The language name and code stay available without colour.
+function lang_flag(string $code): string {
+    $drawing = match ($code) {
+        'en' => '<path fill="#012169" d="M0 0h60v36H0z"/><path stroke="#fff" stroke-width="7" d="m0 0 60 36M0 36 60 0"/>'
+            . '<path fill="#c8102e" d="M0 0l30 18h-4L0 2.4zM60 36 30 18h4L60 33.6zM0 36l30-18v-2.4L0 33.6zM60 0 30 18v2.4l30-18z"/>'
+            . '<path stroke="#fff" stroke-width="12" d="M30 0v36M0 18h60"/><path stroke="#c8102e" stroke-width="7.2" d="M30 0v36M0 18h60"/>',
+        'lv' => '<path fill="#9e3039" d="M0 0h60v36H0z"/><path fill="#fff" d="M0 14.4h60v7.2H0z"/>',
+        'nl' => '<path fill="#ae1c28" d="M0 0h60v12H0z"/><path fill="#fff" d="M0 12h60v12H0z"/><path fill="#21468b" d="M0 24h60v12H0z"/>',
+        'sv' => '<path fill="#006aa7" d="M0 0h60v36H0z"/><path stroke="#fecc02" stroke-width="7.2" d="M22.5 0v36M0 18h60"/>',
+        'de' => '<path fill="#000" d="M0 0h60v12H0z"/><path fill="#d00" d="M0 12h60v12H0z"/><path fill="#ffce00" d="M0 24h60v12H0z"/>',
+        'ru' => '<path fill="#fff" d="M0 0h60v12H0z"/><path fill="#0039a6" d="M0 12h60v12H0z"/><path fill="#d52b1e" d="M0 24h60v12H0z"/>',
+        default => '',
+    };
+    return $drawing === '' ? '' : '<svg class="lang-flag" width="22" height="14" viewBox="0 0 60 36" preserveAspectRatio="none" aria-hidden="true" focusable="false">' . $drawing . '</svg>';
+}
 function lang_links(string $path, string $cls): string {
     $li = '';
     foreach (langs() as $x) {
         $cur = $x === lang();
         $li .= '<li><a class="' . $cls . '-a" href="' . e(url($path, $x)) . '" hreflang="' . $x . '" lang="' . $x . '" data-lang-pick="' . $x . '"' . ($cur ? ' aria-current="true"' : '') . '>'
-             . '<b class="lang-code" aria-hidden="true">' . strtoupper($x) . '</b><span class="lang-names"><span class="lang-native">' . e(LANG_NAMES[$x]) . '</span></span>' . ($cur ? icon('check', 'ic ic-s lang-tick') : '') . '</a></li>';
+             . lang_flag($x) . '<span class="lang-names"><span class="lang-native">' . e(LANG_NAMES[$x]) . '</span></span>' . ($cur ? icon('check', 'ic ic-s lang-tick') : '') . '</a></li>';
     }
     return $li;
 }
 function lang_switch(string $path): string {
     if (count(langs()) < 2) return '';
     return '<div class="hdr-pop lang" data-pop><button class="hdr-ctl" type="button" aria-expanded="false" aria-controls="lang-menu" data-pop-btn aria-label="' . e(ui('lang')) . ': ' . e(LANG_NAMES[lang()]) . '">'
-        . '<span class="hdr-ctl-t">' . strtoupper(lang()) . '</span>' . icon('chev', 'ic ic-xs hdr-chev') . '</button>'
+        . lang_flag(lang()) . '<span class="hdr-ctl-t">' . strtoupper(lang()) . '</span>' . icon('chev', 'ic ic-xs hdr-chev') . '</button>'
         . '<div class="pop pop-lang" id="lang-menu" hidden data-pop-panel><p class="pop-h">' . e(ui('lang')) . '</p><ul class="lang-list">' . lang_links($path, 'lang') . '</ul></div></div>';
 }
 function theme_opts(string $cls): string {

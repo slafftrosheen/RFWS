@@ -436,6 +436,16 @@
    },
    {
     "text": {
+     "en": "CNC press brake 100 ton / 3100 mm",
+     "lv": "CNC lokšņu liekšanas prese, 100 t / 3100 mm",
+     "ru": "Листогибочный пресс с ЧПУ, 100 т / 3100 мм",
+     "nl": "CNC-kantpers, 100 ton / 3100 mm",
+     "de": "CNC-Abkantpresse, 100 t / 3100 mm",
+     "sv": "CNC-styrd kantpress, 100 ton / 3100 mm"
+    }
+   },
+   {
+    "text": {
      "en": "Laser box-letter welding machine",
      "lv": "Lāzera metināšanas iekārta tilpuma burtiem",
      "ru": "Лазерный сварочный аппарат для объёмных букв",
@@ -482,6 +492,16 @@
      "nl": "3D-printers, van prototype tot productie op ware grootte",
      "de": "3D-Drucker, vom Prototyp bis zur Serienfertigung",
      "sv": "3D-skrivare, från prototyp till fullskalig produktion"
+    }
+   },
+   {
+    "text": {
+     "en": "Robotic SMT/SMD Component Placement Machine",
+     "lv": "Robotizēta SMT/SMD komponentu uzstādīšanas iekārta",
+     "ru": "Роботизированный установщик компонентов SMT/SMD",
+     "nl": "Robotgestuurde plaatsingsmachine voor SMT/SMD-componenten",
+     "de": "Roboterbestückungsautomat für SMT/SMD-Bauteile",
+     "sv": "Robotiserad placeringsmaskin för SMT/SMD-komponenter"
     }
    }
   ],

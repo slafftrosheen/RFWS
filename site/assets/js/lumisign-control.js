@@ -234,7 +234,7 @@
     const picks=Array.from(root.querySelectorAll('[data-pick]'));
     const pinList=Array.from(pins.querySelectorAll('[data-pin]'));
     const labels=keys.map((_,i)=>find('[data-pick="'+i+'"] span').textContent);
-    const painter=storefront(board,find('.lg-repeat'));
+    const painter=storefront(board,find('.lg-repeat'),()=>paint());
     // A separate Raspberry Pi playlist, independent of the ten LED outputs.
     const screen={on:false,index:0,playing:false};
     const power=find('[data-screen-power]'), play=find('[data-play-ads]'), screenPin=find('[data-pin-screen]');
@@ -571,7 +571,7 @@
 
   // Coordinates use the native 1983 × 793 storefront plate. Keep the fixture
   // housings separate from emitted light so the halo also works with P1 off.
-  function storefront(board,repeat) {
+  function storefront(board,repeat,redraw) {
     const g=board.getContext('2d'), preview=repeat.getContext('2d');
     const W=board.width,H=board.height;
     function layer(scale=1) {
@@ -619,8 +619,13 @@
     const axis=x=>196+(x-centre)*slope;
     const depth=x=>1-(x-centre)*.00023;
     let previousWord,previousPhoto,glyphs;
-    const typeface='900 169px Arial,sans-serif';
+    // Use the site's Cyrillic face for custom signage, including its PNG export.
+    function signFont(word, size) {
+      return /[\u0400-\u04ff]/.test(word) ? '700 '+size+'px "RF Sans",sans-serif' : '900 '+size+'px Arial,sans-serif';
+    }
+    let typeface;
     function typeset(word){
+      typeface=signFont(word,169);
       base.font=typeface;
       const letters=Array.from(word), widths=letters.map(l=>base.measureText(l).width+6);
       const full=widths.reduce((a,b)=>a+b,0),scale=Math.min(1,1110/full);
@@ -653,6 +658,13 @@
       if(draw.photo)base.drawImage(draw.photo,0,0,W,H);
       fixtures.clearRect(0,0,W,H);
       typeset(word);
+      // A canvas keeps the fallback glyphs until its cached layers are redrawn.
+      if (d.fonts && !d.fonts.check(typeface,word)) {
+        d.fonts.load(typeface,word).then(faces=>{
+          if (!faces.length || previousWord!==word) return;
+          previousWord=null; lastAd=''; redraw();
+        }).catch(()=>{ /* Keep the browser fallback when offline. */ });
+      }
       for(const segments of runs)for(const {p,q} of segments){
         line(base,...q,...p,'#030609bc',6);line(base,...q,...p,'#444a5166',2);
       }
@@ -680,7 +692,7 @@
       g.save();g.fillStyle='#141b20';g.textAlign='center';
       g.transform(.88,.02,0,1,1554,466);
       const parts=word.split(/\s+/);
-      g.font='900 35px Arial,sans-serif';
+      g.font=signFont(word,35);
       if(parts.length>1){
         g.fillText(parts[0],0,-5,115);g.fillText(parts.slice(1).join(' '),0,30,123);
       }else g.fillText(word,0,11,132);
@@ -702,7 +714,7 @@
         lastAd=key;
         ad.fillStyle=bg;ad.fillRect(0,0,448,128);
         ad.fillStyle=ink;
-        ad.font='900 30px Arial,sans-serif';ad.fillText(word,16,43,142);
+        ad.font=signFont(word,30);ad.fillText(word,16,43,142);
         for(let i=0;i<5;i++){
           ad.beginPath();ad.moveTo(16+20*i,107);ad.lineTo(41+20*i,65);
           ad.lineTo(55+20*i,65);ad.lineTo(30+20*i,107);ad.fill();
