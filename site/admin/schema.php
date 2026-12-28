@@ -55,6 +55,14 @@ function page_schemas(): array {
         'gallery' => ['label' => 'Галерея', 'fields' => ['kicker' => T('Надзаголовок'), 'title' => T('Заголовок'), 'images' => F('gallery', 'Фото галереи')]],
         'partners' => ['label' => 'Крупнейшие партнёры', 'fields' => ['kicker' => T('Надзаголовок'), 'title' => T('Заголовок'), 'text' => R('Текст'), 'image' => F('image', 'Изображение с логотипами')]],
         'cta' => CTA(), 'seo' => SEO()]],
+    'led-glass-neon' => ['title' => 'LED Glass Neon™', 'sections' => [
+        'head' => ['label' => 'LED Glass Neon™', 'fields' => [
+            'title' => T('Заголовок страницы'), 'subtitle' => T('Подзаголовок'), 'lead' => TA('Вступление'),
+            'body' => R('Описание технологии', ['rows' => 10]), 'images' => F('gallery', 'Фотографии', ['hint' => 'Первое фото также используется при публикации ссылки.'])]],
+        'features' => ['label' => 'Характеристики', 'fields' => ['title' => T('Заголовок'), 'list' => TA('Преимущества', ['rows' => 12, 'hint' => 'Один пункт на строку.'])]],
+        'production' => ['label' => 'Производство', 'fields' => ['title' => T('Заголовок'), 'body' => R('Текст', ['rows' => 8])]],
+        'partnership' => ['label' => 'Сотрудничество', 'fields' => ['title' => T('Заголовок'), 'body' => R('Текст', ['rows' => 8]), 'closing' => TA('Заключение')]],
+        'seo' => SEO()]],
     'signage-research' => ['title' => 'Исследования (Signage Research)', 'sections' => [
         'head' => ['label' => 'Верх страницы', 'fields' => ['kicker' => T('Надзаголовок'), 'title' => T('Заголовок'), 'lead' => R('Вступление'), 'image' => F('image', 'Фото в шапке страницы', ['hint' => 'Затемняется, текст поверх. Пусто — светлая шапка.'])]],
         'intro' => ['label' => 'О отделе', 'fields' => ['title' => T('Заголовок'), 'body' => R('Текст', ['rows' => 12]), 'gallery' => F('gallery', 'Фото')]],

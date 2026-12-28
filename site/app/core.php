@@ -10,7 +10,7 @@ define('UPLOADS', ROOT . '/uploads');
 const LANG_NAMES = ['en' => 'English', 'lv' => 'Latviešu', 'ru' => 'Русский', 'nl' => 'Nederlands', 'de' => 'Deutsch', 'sv' => 'Svenska'];
 const LANG_NAMES_RU = ['en' => 'Английский', 'lv' => 'Латышский', 'ru' => 'Русский', 'nl' => 'Нидерландский', 'de' => 'Немецкий', 'sv' => 'Шведский'];
 const LIGHT_KINDS = ['frontlit', 'corona', 'neon', 'front_corona', 'front_side', 'multi', 'bulb', 'unlit', 'flat', 'lightbox'];
-const PAGE_PATHS = ['home' => '/', 'product-profiles' => '/product-profiles/', 'projects' => '/projects/', 'signage-research' => '/signage-research/', 'contact' => '/contact/', 'privacy-policy' => '/privacy-policy/', 'lumisign-control' => '/lumisign-control/'];
+const PAGE_PATHS = ['home' => '/', 'product-profiles' => '/product-profiles/', 'projects' => '/projects/', 'led-glass-neon' => '/led-glass-neon/', 'signage-research' => '/signage-research/', 'contact' => '/contact/', 'privacy-policy' => '/privacy-policy/', 'lumisign-control' => '/lumisign-control/'];
 
 /* ---------- JSON storage (atomic write + history) ---------- */
 function jread(string $rel, $default = null) {

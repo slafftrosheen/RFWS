@@ -32,7 +32,7 @@ function layout(string $title, string $desc, string $path, string $body, array $
     $alts = '';
     foreach (langs() as $x) $alts .= '<link rel="alternate" hreflang="' . $x . '" href="' . e(abs_url($path, $x)) . "\">\n";
     $alts .= '<link rel="alternate" hreflang="x-default" href="' . e(abs_url($path, default_lang())) . "\">\n";
-    $i18n = json_encode(['showing' => ui('filter.showing'), 'sending' => ui('f.sending'), 'ok' => ui('f.ok'), 'subOk' => ui('f.sub_ok'), 'err' => ui('f.err'), 'errLink' => ui('f.err_link'), 'mailTo' => $s['form_to'] ?? '', 'mapsQ' => $s['maps_query'] ?? '', 'mapTitle' => ui('map_show') . ' · Reclame Fabriek', 'lang' => $l, 'searchIdx' => url('/search.json') . '?v=rf27photos' , 'sNone' => ui('search.none'), 'sG' => ['profile' => ui('search.g_profiles'), 'story' => ui('search.g_projects'), 'page' => ui('search.g_pages'), 'action' => ui('search.g_actions')],
+    $i18n = json_encode(['showing' => ui('filter.showing'), 'sending' => ui('f.sending'), 'ok' => ui('f.ok'), 'subOk' => ui('f.sub_ok'), 'err' => ui('f.err'), 'errLink' => ui('f.err_link'), 'mailTo' => $s['form_to'] ?? '', 'mapsQ' => $s['maps_query'] ?? '', 'mapTitle' => ui('map_show') . ' · Reclame Fabriek', 'lang' => $l, 'searchIdx' => url('/search.json') . '?v=rf27neon' , 'sNone' => ui('search.none'), 'sG' => ['profile' => ui('search.g_profiles'), 'story' => ui('search.g_projects'), 'page' => ui('search.g_pages'), 'action' => ui('search.g_actions')],
         'themeNames' => ['light' => ui('theme.light'), 'dark' => ui('theme.dark'), 'auto' => ui('theme.auto')], 'copied' => ui('copied'),
         'cmpMax' => ui('cmp.max'), 'cmpTitle' => ui('cmp.title'), 'cmpN' => ui('cmp.n'), 'cmpRows' => ['light' => ui('cmp.light'), 'size' => ui('letter_height'), 'depth' => ui('depths'), 'custom' => ui('cmp.custom'), 'yes' => ui('cmp.yes'), 'no' => ui('cmp.no')], 'cmpOpen' => ui('cmp.open_profile'), 'cmpRemove' => ui('cmp.remove'), 'hint' => lang_hint_strings()], JSON_UNESCAPED_UNICODE);
     $robots = !empty($o['noindex']) ? '<meta name="robots" content="noindex">' : '';
@@ -50,7 +50,7 @@ function layout(string $title, string $desc, string $path, string $body, array $
         . ($og ? '<meta property="og:image" content="' . e($og) . '">' : '') . '<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1C1D20">'
         . '<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">'
         . '<link rel="preload" href="/assets/fonts/' . ($l === 'ru' ? 'sofia-sans-condensed-cyrillic-wght-normal' : 'barlow-condensed-600-latin') . '.woff2" as="font" type="font/woff2" crossorigin>'
-        . $pre . ($css === 'site.css' ? '<link rel="stylesheet" href="/assets/css/fonts.css?v=rf27type1">' : '') . '<link rel="stylesheet" href="/assets/css/' . $css . '?v=' . (@filemtime(ROOT . '/assets/css/' . $css) ?: 'rf27flags1') . '">' . ($o['css'] ?? '')
+        . $pre . ($css === 'site.css' ? '<link rel="stylesheet" href="/assets/css/fonts.css?v=rf27type1">' : '') . '<link rel="stylesheet" href="/assets/css/' . $css . '?v=' . (@filemtime(ROOT . '/assets/css/' . $css) ?: 'rf27neon') . '">' . ($o['css'] ?? '')
         . '<script src="/assets/js/' . $js . '?v=' . (@filemtime(ROOT . '/assets/js/' . $js) ?: 'rf27logo') . '" defer></script>' . ($o['js'] ?? '') . '</head>'
         . '<body class="motion-' . e($mo) . (!empty($o['body']) ? ' ' . e($o['body']) : '') . '" data-i18n="' . e($i18n) . '">' . $preview . header_html($path, $o['cta'] ?? true) . '<main id="main">' . $body . '</main>' . footer_html() . '</body></html>';
 }
@@ -113,15 +113,16 @@ function search_btn(): string {
 function header_html(string $path, bool $cta): string {
     $s = settings();
     $nav = [
+        [ui('home'), url('/'), '/'],
         [ui('nav.profiles'), url('/product-profiles/'), '/product-profiles/'],
-        ['LED Glass Neon™', url('/signage-research/') . '#led-glass-neon', '/signage-research/#led-glass-neon'],
+        ['LED Glass Neon™', url('/led-glass-neon/'), '/led-glass-neon/'],
         ['LumiSign Control™', $s['lumisign_control_url'] ?? '', ''],
         [ui('nav.projects'), url('/projects/'), '/projects/'],
         [ui('nav.research'), url('/signage-research/'), '/signage-research/'],
         [ui('nav.contact'), url('/contact/'), '/contact/'],
     ];
     $items = '';
-    $cur = $GLOBALS['NAV_CUR'] ?? '';
+    $cur = $GLOBALS['NAV_CUR'] ?? $path;
     foreach ($nav as [$lbl, $href, $key]) {
         if (!$href) continue;
         if (!$key && str_starts_with($href, '/')) { $key = $href; $href = url($href); }   // 2.5: LumiSign Control lives on this site now
@@ -463,7 +464,8 @@ function page_profile(array $p): string {
     $GLOBALS['NAV_CUR'] = '/product-profiles/';
     $body = '<section class="phead phead-prod"><div class="wrap prod"><div class="prod-txt">' . crumbs([[ui('nav.profiles'), '/product-profiles/'], [$t, null]])
       . '<p class="k">' . e($grp) . '</p><h1 class="h1">' . e($t) . '</h1><p class="lead-s">' . e($sub) . '</p><p><span class="tag' . ($lit ? ' tag-lit' : '') . '">' . ($lit ? icon('bolt', 'ic ic-xs') : '') . e(ui('light.' . ($p['light'] ?? 'unlit'))) . '</span></p>'
-      . '<div class="hero-act"><a class="btn btn-dark" href="' . e(url('/contact/')) . '?profile=' . e(rawurlencode($p['slug'])) . '#quote">' . e(ui('ask_price')) . ' ' . icon('arrow', 'ic ic-s') . '</a></div></div>'
+      . '<div class="hero-act"><a class="btn btn-dark" href="' . e(url('/contact/')) . '?profile=' . e(rawurlencode($p['slug'])) . '#quote">' . e(ui('ask_price')) . ' ' . icon('arrow', 'ic ic-s') . '</a></div>'
+      . ($p['slug'] === 'profile-2-neon-ng' ? '<a class="lnk" href="' . e(url('/led-glass-neon/')) . '">LED Glass Neon™ →</a>' : '') . '</div>'
       . '<figure class="prod-img">' . profile_cover($p, "$t, $sub", true) . '</figure></div></section>'
       . '<section class="sec sec-tight"><div class="wrap split split-top"><div><h2 class="h3">' . e(ui('spec')) . '</h2>' . $spec . '</div><div>'
       . '<figure class="lightcard">' . lottie('rf_light_' . (['front_side'=>'side','multi'=>'side','bulb'=>'frontlit'][$p['light'] ?? ''] ?? ($p['light'] ?? 'unlit')), ui('light.' . ($p['light'] ?? 'unlit')), 'lt-light', '<span class="lt-fb">' . icon(light_icon($p['light'] ?? 'unlit'), 'ic ic-xl') . '</span>', ['loop' => 60]) . '<figcaption><span class="k k-lit">' . e(ui('how_lights')) . '</span><b>' . e(ui('light.' . ($p['light'] ?? 'unlit'))) . '</b></figcaption></figure>'
@@ -509,9 +511,41 @@ function page_story(array $s): string {
     return layout($t, $desc, '/' . $s['slug'] . '/', $body, ['og' => media_big($s['cover'] ?? null) ?: null]);
 }
 
+function page_led_glass_neon(): string {
+    $c = page_data('led-glass-neon');
+    $head = $c['head'] ?? [];
+    $title = tr($head['title'] ?? []) ?: 'LED Glass Neon™';
+    $photos = '';
+    foreach (array_values($head['images'] ?? []) as $i => $id) {
+        if (!$im = media($id)) continue;
+        $alt = tr($im['alt'] ?? []) ?: $title;
+        $photos .= '<a class="neon-photo" href="' . e(media_big($id)) . '" data-lb-item data-cap="' . e($alt) . '">'
+            . img($id, $alt, '', $i === 0, '(min-width: 1280px) 460px, (min-width: 800px) 35vw, 100vw') . '</a>';
+    }
+    $features = '';
+    foreach (preg_split('/\R/u', tr($c['features']['list'] ?? [])) as $line) {
+        if (trim($line) !== '') $features .= '<li>' . e(trim($line)) . '</li>';
+    }
+    $GLOBALS['NAV_CUR'] = '/led-glass-neon/';
+    $body = '<article class="wrap neon-page"><h1 class="h1">' . e($title) . '</h1>'
+        . '<div class="neon-grid"><div class="neon-media" data-lb-group>' . $photos . '</div><div class="neon-copy">'
+        . '<section class="neon-intro"><h2><img src="/assets/brand/rf-logo-original-160.png" width="46" height="46" alt="">LED Glass Neon™</h2>'
+        . '<p class="neon-lead">' . e(tr($head['subtitle'] ?? [])) . '<br>' . e(tr($head['lead'] ?? [])) . '</p>'
+        . rich(tr($head['body'] ?? [])) . '</section>'
+        . '<section class="neon-features"><h2>' . e(tr($c['features']['title'] ?? [])) . '</h2><ul>' . $features . '</ul></section>'
+        . '<section class="neon-production"><h2>' . e(tr($c['production']['title'] ?? [])) . '</h2>' . rich(tr($c['production']['body'] ?? [])) . '</section>'
+        . '<section class="neon-partnership"><h2>' . e(tr($c['partnership']['title'] ?? [])) . '</h2>' . rich(tr($c['partnership']['body'] ?? []))
+        . '<p><strong>' . e(tr($c['partnership']['closing'] ?? [])) . '</strong></p>'
+        . '<div class="hero-act"><a class="btn btn-dark" href="' . e(url('/contact/')) . '?profile=profile-2-neon-ng#quote">' . e(ui('cta.quote')) . '</a>'
+        . '<a class="lnk" href="' . e(url('/profile-2-neon-ng/')) . '">Profile 2 Neon NG ' . icon('arrow', 'ic ic-s') . '</a></div>'
+        . '</section></div></div></article>';
+    return layout(tr($c['seo']['title'] ?? []) ?: $title, tr($c['seo']['description'] ?? []), '/led-glass-neon/', $body,
+        ['og' => media_big($head['images'][0] ?? null)]);
+}
+
 function page_research(): string {
     $c = page_data('signage-research'); $in = $c['intro'] ?? []; $m = $c['materials'] ?? []; $lg = $c['lumisign-control'] ?? [];
-    $tl = ''; foreach ($m['items'] ?? [] as $x) $tl .= '<li class="tech"' . (($x['icon'] ?? '') === 'neon' ? ' id="led-glass-neon"><span class="product-name">LED Glass Neon™</span>' : '>') . '<h3 class="h3">' . e(tr($x['title'] ?? [])) . '</h3><p>' . inline(tr($x['text'] ?? [])) . '</p>' . (($x['icon'] ?? '') === 'controller' ? '<a class="lnk" href="' . e(url('/lumisign-control/')) . '">LumiSign Control™ →</a>' : '') . '</li>';
+    $tl = ''; foreach ($m['items'] ?? [] as $x) $tl .= '<li class="tech"' . (($x['icon'] ?? '') === 'neon' ? ' id="led-glass-neon"><a class="product-name" href="' . e(url('/led-glass-neon/')) . '">LED Glass Neon™ →</a>' : '>') . '<h3 class="h3">' . e(tr($x['title'] ?? [])) . '</h3><p>' . inline(tr($x['text'] ?? [])) . '</p>' . (($x['icon'] ?? '') === 'controller' ? '<a class="lnk" href="' . e(url('/lumisign-control/')) . '">LumiSign Control™ →</a>' : '') . '</li>';
     $u = $lg['url'] ?? '';
     $GLOBALS['NAV_CUR'] = '/signage-research/';
     $ph = phead_media($c['head'] ?? []);
@@ -572,7 +606,7 @@ function search_json(): string {
                 'cd' => (bool)($p['custom_depth'] ?? true), 'sp' => array_values(array_map(fn($x) => [tr($x['label'] ?? []), tr($x['value'] ?? [])], array_filter($p['specs'] ?? [], fn($x) => tr($x['label'] ?? []) !== '')))];
     }
     foreach (items('stories') as $sl => $st) $o[] = ['k' => 'story', 't' => tr($st['title']), 's' => tr($st['kicker'] ?? []), 'u' => url('/' . $sl . '/'), 'i' => media_src($st['cover'] ?? null, 400), 'x' => tr($st['title'], 'en')];
-    foreach ([['/', ui('home'), 'factory'], ['/product-profiles/', ui('nav.profiles'), 'box-letter'], ['/projects/', ui('nav.projects'), 'award'], ['/signage-research/', ui('nav.research'), 'lab'], ['/signage-research/#led-glass-neon', 'LED Glass Neon™', 'neon'], ['/lumisign-control/', 'LumiSign Control™', 'controller'], ['/contact/', ui('nav.contact'), 'phone'], ['/privacy-policy/', ui('privacy'), 'shield']] as [$u, $t, $ic])
+    foreach ([['/', ui('home'), 'factory'], ['/product-profiles/', ui('nav.profiles'), 'box-letter'], ['/projects/', ui('nav.projects'), 'award'], ['/signage-research/', ui('nav.research'), 'lab'], ['/led-glass-neon/', 'LED Glass Neon™', 'neon'], ['/lumisign-control/', 'LumiSign Control™', 'controller'], ['/contact/', ui('nav.contact'), 'phone'], ['/privacy-policy/', ui('privacy'), 'shield']] as [$u, $t, $ic])
         $o[] = ['k' => 'page', 't' => $t, 'u' => url($u), 'svg' => icon($ic, 'ic ic-s')];
     $o[] = ['k' => 'action', 't' => ui('cta.quote'), 'u' => url('/contact/') . '#quote', 'svg' => icon('send', 'ic ic-s')];
     foreach (['light' => 'sun', 'dark' => 'moon', 'auto' => 'auto'] as $k => $ic) $o[] = ['k' => 'action', 't' => ui('theme.label') . ': ' . ui('theme.' . $k), 'theme' => $k, 'svg' => icon($ic, 'ic ic-s')];

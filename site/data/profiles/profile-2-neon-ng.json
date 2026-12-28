@@ -31,9 +31,30 @@
   "de": "Senden Sie uns Motiv und Maße für ein Glasneon-Angebot.",
   "sv": "Skicka original och mått för ett förslag med glasneon."
  },
- "cover": "",
+ "cover": "rf27-p-2-neon-ng-1",
  "video": "",
- "gallery": [],
+ "gallery": [
+  "rf27-p-2-neon-ng-2",
+  "rf27-p-2-neon-ng-3",
+  "rf27-p-2-neon-ng-4",
+  "rf27-p-2-neon-ng-5",
+  "rf27-p-2-neon-ng-6",
+  "rf27-p-2-neon-ng-7",
+  "rf27-p-2-neon-ng-8",
+  "rf27-p-2-neon-ng-9",
+  "rf27-p-2-neon-ng-10",
+  "rf27-p-2-neon-ng-11",
+  "rf27-p-2-neon-ng-12",
+  "rf27-p-2-neon-ng-13",
+  "rf27-p-2-neon-ng-14",
+  "rf27-p-2-neon-ng-15",
+  "rf27-p-2-neon-ng-16",
+  "rf27-p-2-neon-ng-17",
+  "rf27-p-2-neon-ng-18",
+  "rf27-p-2-neon-ng-19",
+  "rf27-p-2-neon-ng-20",
+  "rf27-p-2-neon-ng-21"
+ ],
  "seo": {
   "description": {
    "en": "Profile 2 Neon NG · LED Glass Neon NG letters",
@@ -44,7 +65,7 @@
    "sv": "Profile 2 Neon NG · LED Glass Neon NG-bokstäver"
   }
  },
- "updated": "2026-12-28T12:00:00",
+ "updated": "2026-12-28T15:55:56",
  "custom_depth": true,
  "diagram": ""
 }

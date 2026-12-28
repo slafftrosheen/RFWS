@@ -120,7 +120,7 @@ if (count($seg) > 1) { send(page_404(), 404); exit; }
 $isAdmin = false;
 if (isset($_COOKIE['rfadmin'])) { session_name('rfadmin'); session_start(['read_and_close' => true]); $isAdmin = !empty($_SESSION['uid']); }
 
-$routes = ['' => 'page_home', 'product-profiles' => 'page_profiles', 'projects' => 'page_projects', 'signage-research' => 'page_research', 'contact' => 'page_contact', 'privacy-policy' => 'page_privacy', 'lumisign-control' => 'page_lumisign_control'];
+$routes = ['' => 'page_home', 'product-profiles' => 'page_profiles', 'projects' => 'page_projects', 'led-glass-neon' => 'page_led_glass_neon', 'signage-research' => 'page_research', 'contact' => 'page_contact', 'privacy-policy' => 'page_privacy', 'lumisign-control' => 'page_lumisign_control'];
 if (isset($routes[$slug])) { send($routes[$slug]()); exit; }
 foreach (['profiles' => 'page_profile', 'stories' => 'page_story'] as $type => $fn) {
     $it = item($type, $slug);
