@@ -115,9 +115,28 @@
   }
  ],
  "note": {},
- "cover": "",
+ "cover": "rf27-p-9-1",
  "video": "",
- "gallery": [],
+ "gallery": [
+  "rf27-p-9-2",
+  "rf27-p-9-3",
+  "rf27-p-9-4",
+  "rf27-p-9-5",
+  "rf27-p-9-6",
+  "rf27-p-9-7",
+  "rf27-p-9-8",
+  "rf27-p-9-9",
+  "rf27-p-9-10",
+  "rf27-p-9-11",
+  "rf27-p-9-12",
+  "rf27-p-9-13",
+  "rf27-p-9-14",
+  "rf27-p-9-15",
+  "rf27-p-9-16",
+  "rf27-p-9-17",
+  "rf27-p-9-18",
+  "rf27-p-9-19"
+ ],
  "seo": {
   "description": {
    "en": "Profile 9 · Illuminated faces and sides",
@@ -128,7 +147,7 @@
    "sv": "Profile 9 · Belyst front och belysta sidor"
   }
  },
- "updated": "2026-12-28T12:00:00",
+ "updated": "2026-12-29T13:12:00",
  "custom_depth": true,
  "diagram": ""
 }

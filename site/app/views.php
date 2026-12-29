@@ -316,6 +316,8 @@ function anat_specs(array $p): array {
     return $out;
 }
 function anatomy_html(array $p): string {
+    // Profile 9 has a rounded polymer face. Its gallery shows the actual construction.
+    if (($p['slug'] ?? '') === 'profile-9') return '';
     if (($p['group'] ?? '') !== 'letters') return '';
     $sp = anat_specs($p); if (!isset($sp['sides']) && !isset($sp['face'])) return '';
     $k = $p['light'] ?? 'unlit';
