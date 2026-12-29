@@ -177,6 +177,7 @@ function profile_schema(): array {
     return ['sections' => [
         'main' => ['label' => 'Основное', 'flat' => true, 'fields' => [
             'title' => T('Название', ['required' => true]), 'subtitle' => T('Подзаголовок (тип, материал)'),
+            'intro' => R('Описание профиля', ['rows' => 7, 'hint' => 'Показывается под заголовком на странице профиля. Разделяйте абзацы пустой строкой.']),
             'group' => F('select', 'Группа', ['options' => GROUP_RU]), 'light' => F('select', 'Подсветка', ['options' => LIGHT_RU, 'hint' => 'Показывается как метка и используется в фильтре на сайте.']),
             'cover' => F('image', 'Главное фото')]],
         'spec' => ['label' => 'Спецификация', 'flat' => true, 'fields' => [

@@ -448,6 +448,8 @@ function page_profiles(): string {
 
 function page_profile(array $p): string {
     $t = tr($p['title']); $sub = tr($p['subtitle'] ?? []); $box = $p['group'] === 'lightbox'; $grp = $box ? ui('lightboxes') : ui('box_letters');
+    $intro = trim(tr($p['intro'] ?? []));
+    $heading = $intro !== '' && $sub !== '' ? $t . ' – ' . $sub : $t;
     $rows = '';
     if (!empty($p['size'])) $rows .= '<dt>' . e(ui('letter_height')) . '</dt><dd>' . e(mm($p['size'])) . '</dd>';
     if (!empty($p['depth'])) $rows .= '<dt>' . e(ui('depths')) . '</dt><dd>' . e(mm($p['depth'])) . '<br><small>' . e(ui(($p['custom_depth'] ?? true) ? 'custom_depth' : 'no_custom_depth')) . '</small></dd>';
@@ -465,7 +467,9 @@ function page_profile(array $p): string {
     $lit = is_lit($p['light'] ?? 'unlit');
     $GLOBALS['NAV_CUR'] = '/product-profiles/';
     $body = '<section class="phead phead-prod"><div class="wrap prod"><div class="prod-txt">' . crumbs([[ui('nav.profiles'), '/product-profiles/'], [$t, null]])
-      . '<p class="k">' . e($grp) . '</p><h1 class="h1">' . e($t) . '</h1><p class="lead-s">' . e($sub) . '</p><p><span class="tag' . ($lit ? ' tag-lit' : '') . '">' . ($lit ? icon('bolt', 'ic ic-xs') : '') . e(ui('light.' . ($p['light'] ?? 'unlit'))) . '</span></p>'
+      . '<p class="k">' . e($grp) . '</p><h1 class="h1">' . e($heading) . '</h1>'
+      . ($intro !== '' ? '<div class="prose">' . rich($intro) . '</div>' : '<p class="lead-s">' . e($sub) . '</p>')
+      . '<p><span class="tag' . ($lit ? ' tag-lit' : '') . '">' . ($lit ? icon('bolt', 'ic ic-xs') : '') . e(ui('light.' . ($p['light'] ?? 'unlit'))) . '</span></p>'
       . '<div class="hero-act"><a class="btn btn-dark" href="' . e(url('/contact/')) . '?profile=' . e(rawurlencode($p['slug'])) . '#quote">' . e(ui('ask_price')) . ' ' . icon('arrow', 'ic ic-s') . '</a></div>'
       . ($p['slug'] === 'profile-2-neon-ng' ? '<a class="lnk" href="' . e(url('/led-glass-neon/')) . '">LED Glass Neon™ →</a>' : '') . '</div>'
       . '<figure class="prod-img">' . profile_cover($p, "$t, $sub", true) . '</figure></div></section>'
@@ -478,7 +482,7 @@ function page_profile(array $p): string {
       . ($others ? '<section class="sec"><div class="wrap"><header class="sec-h sec-h-row"><h2 class="h3">' . e($box ? ui('other_lightboxes') : ui('other_letters')) . '</h2><a class="lnk" href="' . e(url('/product-profiles/')) . '">' . e(ui('all_profiles_short')) . ' ' . icon('arrow', 'ic ic-s') . '</a></header><ul class="pcards">' . implode('', array_map('card_profile', array_slice($others, 0, 4))) . '</ul></div></section>' : '')
       . cta_band();
     $desc = tr($p['seo']['description'] ?? []) ?: "$t: $sub." . (!empty($p['size']) ? ' ' . ui('letter_height') . ' ' . mm($p['size']) . '.' : '') . ' Reclame Fabriek, Daugavpils.';
-    return layout($t, $desc, '/' . $p['slug'] . '/', $body, ['og' => media_big($p['cover'] ?? null) ?: PROFILE_LOGO]);
+    return layout($heading, $desc, '/' . $p['slug'] . '/', $body, ['og' => media_big($p['cover'] ?? null) ?: PROFILE_LOGO]);
 }
 
 function page_projects(): string {

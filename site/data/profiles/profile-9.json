@@ -12,12 +12,20 @@
   "sv": "Profile 9"
  },
  "subtitle": {
-  "en": "Illuminated faces and sides",
+  "en": "Illuminated Faces and Sides",
   "lv": "Izgaismota priekšpuse un sāni",
   "ru": "Подсветка лицевой панели и бортов",
   "nl": "Verlichte voor- en zijkanten",
   "de": "Beleuchtete Front und Seiten",
   "sv": "Belyst front och belysta sidor"
+ },
+ "intro": {
+  "en": "Three-dimensional illuminated letters with smooth, rounded contours and seamless surfaces.\n\nAn innovative alternative to traditional vacuum-formed letters, offering greater design flexibility without the need for expensive moulds.\n\nIdeal for one-off production and small production runs. Available in a wide range of colours and finishes, suitable for both indoor and outdoor applications.",
+  "lv": "Gaismas burti ar telpisku formu, gludām, noapaļotām kontūrām un virsmām bez šuvēm.\n\nInovatīva alternatīva tradicionālajiem vakuumformētiem burtiem. Tā sniedz lielāku brīvību dizainā bez nepieciešamības izgatavot dārgas veidnes.\n\nĪpaši piemēroti individuāliem pasūtījumiem un nelielām sērijām. Pieejams plašs krāsu un apdares veidu klāsts. Burti piemēroti lietošanai gan telpās, gan ārā.",
+  "ru": "Объёмные световые буквы с плавными скруглёнными контурами и бесшовной поверхностью.\n\nСовременная альтернатива традиционным буквам, изготовленным методом вакуумной формовки. Технология даёт больше свободы в дизайне и позволяет обойтись без дорогостоящих форм.\n\nИдеально подходят для единичных заказов и малых серий. Доступен широкий выбор цветов и вариантов отделки. Буквы можно использовать как в помещении, так и на улице.",
+  "nl": "Driedimensionale verlichte letters met vloeiende, afgeronde contouren en naadloze oppervlakken.\n\nEen innovatief alternatief voor traditionele vacuümgevormde letters, met meer ontwerpvrijheid zonder dat er dure mallen nodig zijn.\n\nIdeaal voor eenmalige opdrachten en kleine series. Verkrijgbaar in een breed scala aan kleuren en afwerkingen, geschikt voor zowel binnen als buiten.",
+  "de": "Dreidimensionale Leuchtbuchstaben mit weichen, abgerundeten Konturen und nahtlosen Oberflächen.\n\nEine innovative Alternative zu herkömmlichen, im Vakuumverfahren tiefgezogenen Buchstaben. Das Verfahren bietet mehr Gestaltungsfreiheit und kommt ohne teure Formen aus.\n\nIdeal für Einzelanfertigungen und Kleinserien. Die Buchstaben sind in vielen Farben und Oberflächenvarianten erhältlich und eignen sich für den Innen- und Außenbereich.",
+  "sv": "Tredimensionella ljusbokstäver med mjuka, rundade konturer och sömlösa ytor.\n\nEtt innovativt alternativ till traditionella vakuumformade bokstäver som ger större frihet i utformningen utan behov av dyra formar.\n\nPerfekt för enstaka exemplar och små serier. Bokstäverna finns i många färger och ytutföranden och passar både inomhus och utomhus."
  },
  "light": "front_side",
  "size": "50–300 mm",
@@ -139,15 +147,15 @@
  ],
  "seo": {
   "description": {
-   "en": "Profile 9 · Illuminated faces and sides",
-   "lv": "Profile 9 · Izgaismota priekšpuse un sāni",
-   "ru": "Profile 9 · Подсветка лицевой панели и бортов",
-   "nl": "Profile 9 · Verlichte voor- en zijkanten",
-   "de": "Profile 9 · Beleuchtete Front und Seiten",
-   "sv": "Profile 9 · Belyst front och belysta sidor"
+   "en": "Profile 9 – Illuminated Faces and Sides. Three-dimensional illuminated letters with smooth, rounded contours and seamless surfaces.",
+   "lv": "Profile 9 – Izgaismota priekšpuse un sāni. Gaismas burti ar telpisku formu, gludām, noapaļotām kontūrām un virsmām bez šuvēm.",
+   "ru": "Profile 9 – Подсветка лицевой панели и бортов. Объёмные световые буквы с плавными скруглёнными контурами и бесшовной поверхностью.",
+   "nl": "Profile 9 – Verlichte voor- en zijkanten. Driedimensionale verlichte letters met vloeiende, afgeronde contouren en naadloze oppervlakken.",
+   "de": "Profile 9 – Beleuchtete Front und Seiten. Dreidimensionale Leuchtbuchstaben mit weichen, abgerundeten Konturen und nahtlosen Oberflächen.",
+   "sv": "Profile 9 – Belyst front och belysta sidor. Tredimensionella ljusbokstäver med mjuka, rundade konturer och sömlösa ytor."
   }
  },
- "updated": "2026-12-29T13:12:00",
+ "updated": "2026-12-29T14:12:00",
  "custom_depth": true,
  "diagram": ""
 }
