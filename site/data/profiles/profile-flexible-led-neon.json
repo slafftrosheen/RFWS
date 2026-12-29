@@ -1,0 +1,58 @@
+{
+ "slug": "profile-flexible-led-neon",
+ "group": "letters",
+ "order": 22,
+ "published": true,
+ "title": {
+  "en": "Profile Flexible LED Neon",
+  "lv": "Profile Flexible LED Neon",
+  "ru": "Profile Flexible LED Neon",
+  "nl": "Profile Flexible LED Neon",
+  "de": "Profile Flexible LED Neon",
+  "sv": "Profile Flexible LED Neon"
+ },
+ "subtitle": {
+  "en": "Lettering and logos in flexible LED neon",
+  "lv": "Uzraksti un logotipi no elastīga LED neona",
+  "ru": "Надписи и логотипы из гибкого светодиодного неона",
+  "nl": "Letters en logo’s van flexibel ledneon",
+  "de": "Schriftzüge und Logos aus flexiblem LED-Neon",
+  "sv": "Texter och logotyper i flexibel LED-neon"
+ },
+ "light": "neon",
+ "size": "",
+ "depth": "",
+ "specs": [],
+ "note": {
+  "en": "For a quote, send your artwork, overall dimensions and preferred light colours.",
+  "lv": "Lai saņemtu cenu piedāvājumu, atsūtiet maketu, kopējos izmērus un vēlamās gaismas krāsas.",
+  "ru": "Для расчёта стоимости пришлите макет, габаритные размеры и укажите желаемые цвета свечения.",
+  "nl": "Stuur voor een offerte uw ontwerp, de buitenmaten en de gewenste lichtkleuren.",
+  "de": "Senden Sie uns für ein Angebot Ihren Entwurf, die Gesamtmaße und die gewünschten Lichtfarben.",
+  "sv": "Skicka ditt original, yttermått och önskade ljusfärger för en offert."
+ },
+ "cover": "rf27-p-flex-1",
+ "video": "",
+ "gallery": [
+  "rf27-p-flex-2",
+  "rf27-p-flex-3",
+  "rf27-p-flex-4",
+  "rf27-p-flex-5",
+  "rf27-p-flex-6",
+  "rf27-p-flex-7",
+  "rf27-p-flex-8"
+ ],
+ "seo": {
+  "description": {
+   "en": "Profile Flexible LED Neon · Lettering and logos in flexible LED neon",
+   "lv": "Profile Flexible LED Neon · Uzraksti un logotipi no elastīga LED neona",
+   "ru": "Profile Flexible LED Neon · Надписи и логотипы из гибкого светодиодного неона",
+   "nl": "Profile Flexible LED Neon · Letters en logo’s van flexibel ledneon",
+   "de": "Profile Flexible LED Neon · Schriftzüge und Logos aus flexiblem LED-Neon",
+   "sv": "Profile Flexible LED Neon · Texter och logotyper i flexibel LED-neon"
+  }
+ },
+ "updated": "2026-12-29T15:34:16",
+ "custom_depth": true,
+ "diagram": ""
+}

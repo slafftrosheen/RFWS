@@ -456,7 +456,7 @@ function page_profile(array $p): string {
     foreach ($p['specs'] ?? [] as $s) $rows .= '<dt>' . e(tr($s['label'] ?? [])) . '</dt><dd>' . inline(tr($s['value'] ?? [])) . '</dd>';
     if ($rows) $rows .= '<dt>' . e(ui('mounting')) . '</dt><dd>' . inline(ui('mount_text')) . '</dd>';
     $note = tr($p['note'] ?? []);
-    $ral = in_array($p['slug'], ['profile-7b','profile-8p','profile-9'], true) ? '' : (settings()['ral_image'] ?? '');
+    $ral = in_array($p['slug'], ['profile-7b','profile-8p','profile-9','profile-flexible-led-neon'], true) ? '' : (settings()['ral_image'] ?? '');
     $spec = ($rows ? '<dl class="specs">' . $rows . '</dl>' . finish_palette($p['slug']) . (in_array($p['slug'], ['profile-7b','profile-8p','profile-9'], true) ? '' : '<h3 class="h4">' . e(ui('customisation')) . '</h3><p class="small">' . inline(ui('custom_text')) . '</p>') : '')
           . (media($ral) ? '<figure class="ral">' . img($ral, ui('ral_alt'), '', false, '320px') . '<figcaption>' . e(ui('ral_title')) . '</figcaption></figure>' : '')
           . (($note || !$rows) ? '<div class="note">' . rich($note ?: ui('lightbox_note')) . '</div>' : '');

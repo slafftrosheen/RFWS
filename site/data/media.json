@@ -4205,5 +4205,173 @@
    "de": "Sibylla-Schriftzug von der Rückseite der Platte",
    "sv": "Sibylla-texten sedd från panelens baksida"
   }
+ },
+ "rf27-p-flex-1": {
+  "w": 4000,
+  "h": 3000,
+  "file": "rf27-p-flex-1",
+  "sizes": [
+   400,
+   800,
+   1600
+  ],
+  "name": "FLEX-Main foto.jpg",
+  "source": "Reclame Fabriek",
+  "added": "2026-12-29T15:34:16",
+  "alt": {
+   "en": "Red apple with a green leaf and a white tooth outlined in LED neon",
+   "lv": "Sarkans ābols ar zaļu lapu un baltu zoba kontūru no LED neona",
+   "ru": "Красное яблоко с зелёным листом и белым контуром зуба из светодиодного неона",
+   "nl": "Rode appel met een groen blad en een witte tand in ledneon",
+   "de": "Roter Apfel mit grünem Blatt und weißer Zahnkontur aus LED-Neon",
+   "sv": "Rött äpple med grönt blad och en vit tand i LED-neon"
+  }
+ },
+ "rf27-p-flex-2": {
+  "w": 1280,
+  "h": 960,
+  "file": "rf27-p-flex-2",
+  "sizes": [
+   400,
+   800,
+   1280
+  ],
+  "name": "FLEX-1.jpg",
+  "source": "Reclame Fabriek",
+  "added": "2026-12-29T15:34:16",
+  "alt": {
+   "en": "The Art of Tattoo sign in green LED neon",
+   "lv": "Zaļa LED neona izkārtne The Art of Tattoo",
+   "ru": "Зелёная неоновая вывеска The Art of Tattoo",
+   "nl": "The Art of Tattoo in groen ledneon",
+   "de": "Schriftzug The Art of Tattoo aus grünem LED-Neon",
+   "sv": "Skylten The Art of Tattoo i grön LED-neon"
+  }
+ },
+ "rf27-p-flex-3": {
+  "w": 960,
+  "h": 1280,
+  "file": "rf27-p-flex-3",
+  "sizes": [
+   400,
+   800,
+   960
+  ],
+  "name": "FLEX-2.jpg",
+  "source": "Reclame Fabriek",
+  "added": "2026-12-29T15:34:16",
+  "alt": {
+   "en": "Close-up of the curved green outlines in Art",
+   "lv": "Uzraksta Art zaļās, liektās kontūras tuvplānā",
+   "ru": "Изгибы зелёного неона в слове Art крупным планом",
+   "nl": "Detail van de groene contouren van het woord Art",
+   "de": "Grüne Rundungen im Wort Art im Detail",
+   "sv": "Närbild av de gröna konturerna i ordet Art"
+  }
+ },
+ "rf27-p-flex-4": {
+  "w": 960,
+  "h": 1280,
+  "file": "rf27-p-flex-4",
+  "sizes": [
+   400,
+   800,
+   960
+  ],
+  "name": "FLEX-3.jpg",
+  "source": "Reclame Fabriek",
+  "added": "2026-12-29T15:34:16",
+  "alt": {
+   "en": "Green neon tracing the outline of a capital A",
+   "lv": "Lielā burta A kontūra no zaļa neona",
+   "ru": "Контур заглавной буквы A из зелёного неона",
+   "nl": "Hoofdletter A omlijnd met groen neon",
+   "de": "Großes A mit grüner Neonkontur",
+   "sv": "Stort A med grön neonkontur"
+  }
+ },
+ "rf27-p-flex-5": {
+  "w": 1280,
+  "h": 960,
+  "file": "rf27-p-flex-5",
+  "sizes": [
+   400,
+   800,
+   1280
+  ],
+  "name": "FLEX-4.jpg",
+  "source": "Reclame Fabriek",
+  "added": "2026-12-29T15:34:16",
+  "alt": {
+   "en": "Yellow LED neon outlining the letters INK",
+   "lv": "Burtu INK kontūras no dzeltena LED neona",
+   "ru": "Буквы INK с жёлтым неоновым контуром",
+   "nl": "Letters INK met gele ledneoncontouren",
+   "de": "Gelbe LED-Neonkonturen der Buchstaben INK",
+   "sv": "Bokstäverna INK med konturer i gul LED-neon"
+  }
+ },
+ "rf27-p-flex-6": {
+  "w": 960,
+  "h": 1280,
+  "file": "rf27-p-flex-6",
+  "sizes": [
+   400,
+   800,
+   960
+  ],
+  "name": "FLEX-5.jpg",
+  "source": "Reclame Fabriek",
+  "added": "2026-12-29T15:34:16",
+  "alt": {
+   "en": "Yellow neon lettering on a transparent backing",
+   "lv": "Dzelteni neona burti uz caurspīdīgas pamatnes",
+   "ru": "Жёлтые неоновые буквы на прозрачной основе",
+   "nl": "Gele neonletters op een transparante achterplaat",
+   "de": "Gelbe Neonbuchstaben auf einer transparenten Trägerplatte",
+   "sv": "Gula neonbokstäver på en genomskinlig skiva"
+  }
+ },
+ "rf27-p-flex-7": {
+  "w": 3912,
+  "h": 2630,
+  "file": "rf27-p-flex-7",
+  "sizes": [
+   400,
+   800,
+   1600
+  ],
+  "name": "FLEX-6.jpg",
+  "source": "Reclame Fabriek",
+  "added": "2026-12-29T15:34:16",
+  "alt": {
+   "en": "Magical Dental Group sign with red lettering and a white illuminated border",
+   "lv": "Magical Dental Group izkārtne ar sarkaniem burtiem un baltu gaismas apmali",
+   "ru": "Вывеска Magical Dental Group с красными буквами и белой световой рамкой",
+   "nl": "Magical Dental Group met rode letters en een witte lichtrand",
+   "de": "Schild von Magical Dental Group mit roter Schrift und weißem Leuchtrahmen",
+   "sv": "Magical Dental Group med röda bokstäver och en vit ljusram"
+  }
+ },
+ "rf27-p-flex-8": {
+  "w": 2956,
+  "h": 2217,
+  "file": "rf27-p-flex-8",
+  "sizes": [
+   400,
+   800,
+   1600
+  ],
+  "name": "FLEX-7.jpg",
+  "source": "Reclame Fabriek",
+  "added": "2026-12-29T15:34:16",
+  "alt": {
+   "en": "La Bakery in white neon script on a dark wall",
+   "lv": "La Bakery baltā neona rokrakstā uz tumšas sienas",
+   "ru": "Рукописная надпись La Bakery из белого неона на тёмной стене",
+   "nl": "La Bakery in wit neonschrift op een donkere muur",
+   "de": "La Bakery in weißer Neonschreibschrift an einer dunklen Wand",
+   "sv": "La Bakery i vit neonskrivstil på en mörk vägg"
+  }
  }
 }
