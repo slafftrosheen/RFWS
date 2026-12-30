@@ -31,9 +31,18 @@
   "de": "Senden Sie uns Motiv und Buchstabenhöhe zur Planung der Lampenabstände.",
   "sv": "Skicka original och bokstavshöjd för att planera lampavståndet."
  },
- "cover": "",
- "video": "",
- "gallery": [],
+ "cover": "rf27-p-circus-1",
+ "video": "https://www.youtube.com/watch?v=m3vnFaYIJ6Y",
+ "gallery": [
+  "rf27-p-circus-2",
+  "rf27-p-circus-3",
+  "rf27-p-circus-4",
+  "rf27-p-circus-5",
+  "rf27-p-circus-6",
+  "rf27-p-circus-7",
+  "rf27-p-circus-8",
+  "rf27-p-circus-9"
+ ],
  "seo": {
   "description": {
    "en": "Retro-Circus · Letters with individual miniature bulbs",
@@ -44,7 +53,7 @@
    "sv": "Retro-Circus · Bokstäver med separata minilampor"
   }
  },
- "updated": "2026-12-28T12:00:00",
+ "updated": "2026-12-30T12:56:43",
  "custom_depth": true,
  "diagram": ""
 }
