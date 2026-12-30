@@ -36,7 +36,7 @@ if (PHP_SAPI !== 'cli' && PHP_SAPI !== 'cli-server' && extension_loaded('zlib') 
 $PAGE_CACHE = null;
 if (getenv('RF_SITE_URL') === false && ($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'GET' && ($_SERVER['QUERY_STRING'] ?? '') === '' && !isset($_COOKIE['rfadmin'])
     && !preg_match('#^/(?:[a-z]{2}/)?(?:api|admin)(?:/|$)#', $path) && !is_dir(DATA . '/_cache/.off')) {
-    $PAGE_CACHE = DATA . '/_cache/' . md5('rf27acryl1|' . $path) . '.html';   // the version in the key: pages cached by an older release are never served after an update
+    $PAGE_CACHE = DATA . '/_cache/' . md5('rf27acryl2|' . $path) . '.html';   // the version in the key: pages cached by an older release are never served after an update
     if (is_file($PAGE_CACHE)) {
         $etag = '"' . md5_file($PAGE_CACHE) . '"';
         header('ETag: ' . $etag); header('Cache-Control: public, max-age=0, must-revalidate'); header('X-Page-Cache: hit');
