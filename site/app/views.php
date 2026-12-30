@@ -50,7 +50,7 @@ function layout(string $title, string $desc, string $path, string $body, array $
         . ($og ? '<meta property="og:image" content="' . e($og) . '">' : '') . '<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1C1D20">'
         . '<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">'
         . '<link rel="preload" href="/assets/fonts/' . ($l === 'ru' ? 'sofia-sans-condensed-cyrillic-wght-normal' : 'barlow-condensed-600-latin') . '.woff2" as="font" type="font/woff2" crossorigin>'
-        . $pre . ($css === 'site.css' ? '<link rel="stylesheet" href="/assets/css/fonts.css?v=rf27type1">' : '') . '<link rel="stylesheet" href="/assets/css/' . $css . '?v=' . (@filemtime(ROOT . '/assets/css/' . $css) ?: 'rf27neon') . '">' . ($o['css'] ?? '')
+        . $pre . ($css === 'site.css' ? '<link rel="stylesheet" href="/assets/css/fonts.css?v=rf27type1">' : '') . '<link rel="stylesheet" href="/assets/css/' . $css . '?v=' . (@filemtime(ROOT . '/assets/css/' . $css) ?: 'rf27acryl') . '">' . ($o['css'] ?? '')
         . '<script src="/assets/js/' . $js . '?v=' . (@filemtime(ROOT . '/assets/js/' . $js) ?: 'rf27logo') . '" defer></script>' . ($o['js'] ?? '') . '</head>'
         . '<body class="motion-' . e($mo) . (!empty($o['body']) ? ' ' . e($o['body']) : '') . '" data-i18n="' . e($i18n) . '">' . $preview . header_html($path, $o['cta'] ?? true) . '<main id="main">' . $body . '</main>' . footer_html() . '</body></html>';
 }
@@ -316,8 +316,8 @@ function anat_specs(array $p): array {
     return $out;
 }
 function anatomy_html(array $p): string {
-    // Profile 9 has a rounded polymer face. Its gallery shows the actual construction.
-    if (($p['slug'] ?? '') === 'profile-9') return '';
+    // A generic exploded channel letter would misrepresent these solid or rounded letters.
+    if (in_array($p['slug'] ?? '', ['profile-9', 'profile-a10-20-30'], true)) return '';
     if (($p['group'] ?? '') !== 'letters') return '';
     $sp = anat_specs($p); if (!isset($sp['sides']) && !isset($sp['face'])) return '';
     $k = $p['light'] ?? 'unlit';

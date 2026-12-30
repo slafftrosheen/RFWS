@@ -12,12 +12,20 @@
   "sv": "Profile A10/20/30"
  },
  "subtitle": {
-  "en": "Front-lit, front and side-lit, or front, side and halo-lit",
-  "lv": "Priekšpuse, priekšpuse un sāni vai arī oreols",
-  "ru": "Лицевая, лицевая и боковая или лицевая, боковая и контражурная подсветка",
-  "nl": "Front, front en zijkanten of front en zijkanten met halo",
-  "de": "Front, Front und Seiten oder Front und Seiten mit Halo",
-  "sv": "Front, front och sidor eller front och sidor med halo"
+  "en": "Solid Acrylic Illuminated Letters",
+  "lv": "Gaismas burti no masīva akrila",
+  "ru": "Световые буквы из цельного акрила",
+  "nl": "Verlichte letters van massief acrylaat",
+  "de": "Leuchtbuchstaben aus massivem Acryl",
+  "sv": "Ljusbokstäver i massiv akryl"
+ },
+ "intro": {
+  "en": "These letters are manufactured from solid acrylic in thicknesses of 8, 10, 20 or 30 mm.\n\nThe illuminated faces are available in opal white, with translucent vinyl finishes or coloured translucent acrylic.\n\nThe sides and backs can be non-illuminated and painted in any colour or illuminated in the same way as the faces, offering greater design flexibility and a variety of lighting effects.\n\nThe integrated LED components are encapsulated in protective resin or supplied without resin encapsulation for indoor applications.\n\nThe solid acrylic construction provides a slim profile, clean appearance and precise detailing, making these letters particularly suitable for modern signage and premium branding applications.",
+  "lv": "Burtus izgatavojam no 8, 10, 20 vai 30 mm bieza masīva akrila.\n\nIzgaismotajai priekšpusei var izvēlēties opālbaltu akrilu, gaismu caurlaidīgu vinila plēvi vai krāsainu, gaismu caurlaidīgu akrilu.\n\nSānus un aizmuguri var atstāt bez apgaismojuma un nokrāsot jebkurā krāsā vai izgaismot tāpat kā priekšpusi. Šādi iespējams panākt dažādus gaismas efektus un pielāgot burtus dizainam.\n\nIebūvētos LED komponentus pārklājam ar aizsargsveķiem. Burtiem, kas paredzēti lietošanai telpās, pieejams arī variants bez sveķu pārklājuma.\n\nMasīvais akrils ļauj veidot plānus burtus ar tīrām līnijām un precīzām detaļām. Tie ir īpaši piemēroti mūsdienīgām izkārtnēm un augstākās klases zīmolu vizuālajai identitātei.",
+  "ru": "Буквы изготавливаем из цельного акрила толщиной 8, 10, 20 или 30 мм.\n\nДля светящейся лицевой поверхности можно выбрать молочно-белый акрил, светопропускающую виниловую плёнку или цветной светопропускающий акрил.\n\nБорта и заднюю стенку можно оставить без подсветки и окрасить в любой цвет или подсветить так же, как лицевую поверхность. Сочетая эти варианты, можно добиться разных световых эффектов.\n\nВстроенные светодиоды заливаем защитной смолой. Для установки в помещении доступны и буквы без заливки.\n\nЦельный акрил позволяет сделать буквы тонкими, сохранить чёткие контуры и точно передать мелкие детали. Такие буквы особенно хорошо подходят для современных вывесок и оформления премиальных брендов.",
+  "nl": "We maken deze letters van massief acrylaat met een dikte van 8, 10, 20 of 30 mm.\n\nVoor de verlichte voorzijde kunt u kiezen uit opaalwit acrylaat, een afwerking met lichtdoorlatende vinylfolie of gekleurd lichtdoorlatend acrylaat.\n\nDe zijkanten en de achterzijde kunnen onverlicht blijven en in elke gewenste kleur worden gespoten. Ze kunnen ook net als de voorzijde worden verlicht. Zo kunt u het lichteffect afstemmen op het ontwerp.\n\nWe gieten de ingebouwde ledcomponenten in beschermende hars. Voor gebruik binnenshuis zijn de letters ook zonder hars verkrijgbaar.\n\nMassief acrylaat geeft de letters een slank profiel, strakke lijnen en nauwkeurige details. Daardoor zijn ze bijzonder geschikt voor moderne gevelreclame en de presentatie van hoogwaardige merken.",
+  "de": "Wir fertigen die Buchstaben aus massivem Acryl in den Stärken 8, 10, 20 oder 30 mm.\n\nFür die leuchtende Front stehen opalweißes Acryl, eine Beschichtung mit lichtdurchlässiger Vinylfolie oder farbiges, lichtdurchlässiges Acryl zur Auswahl.\n\nDie Seiten und die Rückwand können unbeleuchtet bleiben und in jeder gewünschten Farbe lackiert werden. Alternativ lassen sie sich wie die Front beleuchten. So können Sie die Lichtwirkung auf Ihr Design abstimmen.\n\nWir vergießen die integrierten LED-Komponenten zum Schutz mit Harz. Für den Innenbereich sind die Buchstaben auch ohne Harzverguss erhältlich.\n\nMassives Acryl ermöglicht ein schlankes Profil, klare Konturen und präzise Details. Die Buchstaben eignen sich besonders für moderne Beschilderungen und hochwertige Markenauftritte.",
+  "sv": "Vi tillverkar bokstäverna av massiv akryl med en tjocklek på 8, 10, 20 eller 30 mm.\n\nTill den belysta fronten kan du välja opalvit akryl, en yta med ljusgenomsläpplig vinylfolie eller färgad ljusgenomsläpplig akryl.\n\nSidorna och baksidan kan lämnas obelysta och lackeras i valfri färg eller belysas på samma sätt som fronten. Det ger större frihet i utformningen och möjlighet att skapa olika ljuseffekter.\n\nDe inbyggda LED-komponenterna gjuts in i skyddande harts. För inomhusbruk finns bokstäverna även utan ingjutning.\n\nMassiv akryl ger bokstäverna en tunn profil, rena linjer och exakta detaljer. De passar särskilt bra för moderna skyltar och profilering av exklusiva varumärken."
  },
  "light": "multi",
  "size": "50–1200 mm",
@@ -105,6 +113,24 @@
     "sv": "LED-komponenter"
    },
    "value": {
+    "en": "LED modules or LED strip, 3000–90000 K, RGB, RGBW",
+    "lv": "LED moduļi vai LED lente, 3000–90000 K, RGB, RGBW",
+    "ru": "Светодиодные модули или лента, 3000–90000 K, RGB, RGBW",
+    "nl": "Ledmodules of ledstrip, 3000–90000 K, RGB, RGBW",
+    "de": "LED-Module oder LED-Streifen, 3000–90000 K, RGB, RGBW",
+    "sv": "LED-moduler eller LED-list, 3000–90000 K, RGB, RGBW"
+   }
+  },
+  {
+   "label": {
+    "en": "Warranty",
+    "lv": "Garantija",
+    "ru": "Гарантия",
+    "nl": "Garantie",
+    "de": "Garantie",
+    "sv": "Garanti"
+   },
+   "value": {
     "en": "Body 10 years, LEDs 2 years, power supply 3 or 5 years.",
     "lv": "Korpuss 10 gadi, LED 2 gadi, barošanas bloks 3 vai 5 gadi.",
     "ru": "Корпус — 10 лет, LED — 2 года, блок питания — 3 или 5 лет.",
@@ -115,20 +141,23 @@
   }
  ],
  "note": {},
- "cover": "",
+ "cover": "rf27-p-a10-20-30-1",
  "video": "",
- "gallery": [],
+ "gallery": [
+  "rf27-p-a10-20-30-2",
+  "rf27-p-a10-20-30-3"
+ ],
  "seo": {
   "description": {
-   "en": "Profile A10/20/30 · Front-lit, front and side-lit, or front, side and halo-lit",
-   "lv": "Profile A10/20/30 · Priekšpuse, priekšpuse un sāni vai arī oreols",
-   "ru": "Profile A10/20/30 · Лицевая, лицевая и боковая или лицевая, боковая и контражурная подсветка",
-   "nl": "Profile A10/20/30 · Front, front en zijkanten of front en zijkanten met halo",
-   "de": "Profile A10/20/30 · Front, Front und Seiten oder Front und Seiten mit Halo",
-   "sv": "Profile A10/20/30 · Front, front och sidor eller front och sidor med halo"
+   "en": "Profile A10/20/30 – Solid Acrylic Illuminated Letters. Front-lit, front and side-lit, or front, side and halo-lit.",
+   "lv": "Profile A10/20/30 – Gaismas burti no masīva akrila. Priekšpuse, priekšpuse un sāni vai arī oreols.",
+   "ru": "Profile A10/20/30 – Световые буквы из цельного акрила. Лицевая, лицевая и боковая или лицевая, боковая и контражурная подсветка.",
+   "nl": "Profile A10/20/30 – Verlichte letters van massief acrylaat. Front, front en zijkanten of front en zijkanten met halo.",
+   "de": "Profile A10/20/30 – Leuchtbuchstaben aus massivem Acryl. Front, Front und Seiten oder Front und Seiten mit Halo.",
+   "sv": "Profile A10/20/30 – Ljusbokstäver i massiv akryl. Front, front och sidor eller front och sidor med halo."
   }
  },
- "updated": "2026-12-28T12:00:00",
+ "updated": "2026-12-30T14:05:04",
  "custom_depth": true,
  "diagram": ""
 }

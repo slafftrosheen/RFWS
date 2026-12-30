@@ -1217,3 +1217,10 @@ html:has(dialog:is(.lb,.cmdk,.cmp-dlg,.lg-immersive)[open]),html.nav-active{over
  .neon-photo img{max-width:100%;margin-inline:auto}
  .neon-copy .hero-act{flex-wrap:wrap}
 }
+
+/* Keep the cover visible before longer product descriptions on small screens. */
+@media (max-width:900px){
+ .prod:has(>.prod-txt>.prose>p:nth-of-type(4)){row-gap:0}
+ .prod:has(>.prod-txt>.prose>p:nth-of-type(4))>.prod-txt{display:contents}
+ .prod:has(>.prod-txt>.prose>p:nth-of-type(4))>.prod-img{grid-row:4;margin-bottom:20px;max-width:520px;justify-self:center}
+}
